@@ -87,6 +87,8 @@
   }
 
   &__cta {
+    max-width: var(--rpl-content-max-width);
+
     .rpl-card__upper & {
       margin: var(--rpl-sp-5) var(--rpl-sp-5) 0;
     }

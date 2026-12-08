@@ -37,3 +37,7 @@
     margin-bottom: 0;
   }
 }
+
+.rpl-page-component__title {
+  max-width: var(--rpl-content-max-width);
+}

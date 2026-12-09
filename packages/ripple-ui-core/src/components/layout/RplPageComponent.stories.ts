@@ -7,7 +7,7 @@ export default {
   title: 'Core/Layout/PageComponent',
   component: RplPageComponent,
   args: {
-    title: 'adsf adsf asdlkfj adsf as jkljj fadf dskjsdfhg skdfjg k skdjfg sdfkg jhkjhjk gdfs dfkjsgh ksjh'
+    title: 'This is a sample header. A really really super long extra stretched out sample header. Not what you would normally put in any normal sample header.'
   }
 } satisfies Meta<typeof RplPageComponent>
 

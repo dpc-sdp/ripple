@@ -474,8 +474,8 @@ importers:
         specifier: 1.6.9
         version: 1.6.9
       '@formkit/vue':
-        specifier: 1.6.9
-        version: 1.6.9(vue@3.5.39(typescript@5.9.3))
+        specifier: 2.10.0
+        version: 2.10.0(vue@3.5.39(typescript@5.9.3))
       '@nuxt/kit':
         specifier: 'catalog:'
         version: 4.4.8(magicast@0.5.3)
@@ -1550,17 +1550,17 @@ packages:
   '@formkit/core@2.1.0':
     resolution: {integrity: sha512-ifP8sRoH0ekwBVbu+u83zWGP+596Hg4ji2kBLiYKkPpM7oLJYg7ZSmQtj9PVn9hcFYQwUL5zA6VsZx6JwOl3pQ==}
 
-  '@formkit/dev@1.6.9':
-    resolution: {integrity: sha512-4ueBpZAOiKr8/LZnq3mNePCX4ZB1j1JuJscBEwugWMnDeDwCNo5XWBrng1ER/LlitTRQ3mtEBNy2Qpm0yAHlwA==}
+  '@formkit/core@2.10.0':
+    resolution: {integrity: sha512-84/mhXdC/iSf4prRsTDfG/bMU7NOkEZdLX+HBliIDrTnNwMzh5ePMWxa/aL05VfSkCXN+2f9o6FkMja7c3vPzw==}
 
-  '@formkit/dev@2.1.0':
-    resolution: {integrity: sha512-V30OsLcRFdmKsES0IEyHgnWnSlMQ6vymqYlShIr2H9Zskaqsg4soZ9ePnahwkj7aW3JR5drDy0JC9HhdcPJApQ==}
-
-  '@formkit/i18n@1.6.9':
-    resolution: {integrity: sha512-8NA5bALlspCBEwInuZVgBqgQr0lDfproZdmbs2LciQpGi2B15u74JCjAkEwaKlMs+qgf/ds3QcIgUv2ztyyVEA==}
+  '@formkit/dev@2.10.0':
+    resolution: {integrity: sha512-JXxDtlDsXOvF55NGj4p3PMAFv7GqWxgMxOx55wivPS/UCb7c+r1z3DEoKu68+MRSd4jD47FTO86Vp/u5MA5GIA==}
 
   '@formkit/i18n@2.1.0':
     resolution: {integrity: sha512-Z4Telo6Cl8hmnD55PzKh+RjP+Iqfrctfx0ZYqyaIR94D3Y9o0nQURLmhsaGsCoTMcD5fekcgCgINWmuQ0JRSbg==}
+
+  '@formkit/i18n@2.10.0':
+    resolution: {integrity: sha512-cR3lgCV4coh2XqHawZ2JJUod37NzWO8kQRu7V9wcqKKpWkqRlfqM3Olkvude/2n8Fmt7MloCkiU/YT2MNfT7QQ==}
 
   '@formkit/inputs@1.6.9':
     resolution: {integrity: sha512-k9gjV1e5F87NxSnu13JtKb30XYt6ndx2KGHZG8Xz0etoP75yJlMaeROHHPvlxdy2gZM6qH7Ex4it51W74Wh2Eg==}
@@ -1568,8 +1568,8 @@ packages:
   '@formkit/inputs@2.0.0':
     resolution: {integrity: sha512-RK5KRtMg3YHTCOZ0z83yzFTCb9im1n4gAq/YFUs51jzWthzOdpSSTTOpmQBYq2WhHehC4JZuCuDsVc7UasC3yw==}
 
-  '@formkit/inputs@2.1.0':
-    resolution: {integrity: sha512-Rk8ICP+1Co3wokcQ0eC8FWST41QCePIUKsEj0Cmzq/7eGgXtt1pqkQgxDfNDZCy78Lv3Cxutfzhx+a7yCwMekg==}
+  '@formkit/inputs@2.10.0':
+    resolution: {integrity: sha512-13vPsNd2RuLIBfN1+kZk+jGzaQeQQGU3rFjT6fuWDcH7gFtp8avmTtGcLkf8N91qvJcxjv8E8N5JljZlgu3VnQ==}
 
   '@formkit/nuxt@2.0.0':
     resolution: {integrity: sha512-pJVVMAjwCV+nqNsMUVcGr7K8WuhFckSubX/zVAj8eHx9s3m4soE111UTl7sKu5onujbhYFvQ6dyQKLmrFA/OLg==}
@@ -1579,31 +1579,14 @@ packages:
   '@formkit/observer@1.6.9':
     resolution: {integrity: sha512-p3MCmzp6jwzXIuV3gI9uTJTJl+sN5689C7qf7gdrS8jb1fbX1snKiTyWA8FXOrBXu+ne5z/sA/yBWqYFTSLy8A==}
 
-  '@formkit/observer@2.1.0':
-    resolution: {integrity: sha512-LRQHTRgs0Ens+Pv90gATXoywbMo3LrshPrxwgJRo64wQtreptzCWzyCCPuKp1L5rXox87D5rqAZ1zIo+XzG6QA==}
+  '@formkit/observer@2.10.0':
+    resolution: {integrity: sha512-U4zREJ3VvodaqMrmfpBvCM92pYEb5JVeiOZtDtx+Iz+tBrWldOKuU7mS4wXFM1jvvpRawsRNEy0j131Apf0NZA==}
 
-  '@formkit/rules@1.6.9':
-    resolution: {integrity: sha512-5Vu3JACKyws1kw02qF+024WkS7L9kYZ0lmdSpsaTqg5Wf7+InsxWXFYaG6vCzqIh4Lk9NeffIzq/xyGpGxf5uQ==}
+  '@formkit/rules@2.10.0':
+    resolution: {integrity: sha512-+n+ARmLN9YBpXHLzxS6hA9btc0BNHcOMwiISOmyDXKQCxUhWjM12bvLo6imN+feYFXNt9VGhR6Q9YDobevlj+w==}
 
-  '@formkit/rules@2.1.0':
-    resolution: {integrity: sha512-6DOa2iIYYnM2Pf359LtFfY5RLbNNPR97g+zSywLgIQEJ8HsYaaKIfLTs8x3Ktv9O6qg9B/EnJDFikNbnUKd2FQ==}
-
-  '@formkit/themes@1.6.9':
-    resolution: {integrity: sha512-/UD+MehQEdcCEadt73eIBGGAMEK8ODN0yq9r9299WvQxIELCOP2MbcxuWCV/g2Vd15Xhl8YFdn4KCzQi4X7QXA==}
-    peerDependencies:
-      tailwindcss: ^3.2.0
-      unocss: 0.x.x
-      windicss: ^3.0.0
-    peerDependenciesMeta:
-      tailwindcss:
-        optional: true
-      unocss:
-        optional: true
-      windicss:
-        optional: true
-
-  '@formkit/themes@2.1.0':
-    resolution: {integrity: sha512-LyP1vygx+tbbWydSPYfMAEUBnaIlSHvoLB2wjvNMpbRTea03hjFwXT9MX/O8TDtmjd489/LltBPtjmswTbOdGg==}
+  '@formkit/themes@2.10.0':
+    resolution: {integrity: sha512-io3FIBJUDvo1IiVM7mfSq3DFZ/EU07Eng3lmNFkBBhVaiaoIv0i615JQrtAVH7x39LSzRl4a6zvZRDwyz9skzQ==}
 
   '@formkit/utils@1.6.9':
     resolution: {integrity: sha512-vSFhB/Sm/A+SdwKdBi4WhJcdbePqSYRaB878Ol9HL8roTmmmgQpThvkv6EjLM6aRRP27Il5rS8XtIAIeh8vdTA==}
@@ -1611,19 +1594,17 @@ packages:
   '@formkit/utils@2.1.0':
     resolution: {integrity: sha512-yPGg0Uj0jp0N5h6AL+flJMRWksoZPtPu96Slb6i4GKraRKeJG6PbwCutWg9j6UiWqTsNX42Bz0Zsh9s6UxdziA==}
 
+  '@formkit/utils@2.10.0':
+    resolution: {integrity: sha512-F5jw8juwNZjk2UuHBJ0yn602jFwRFPqu1NyazITX674e64tPRQpsegsf5iT9qWV7wb/yzAJUdEm1Q2wn/08Xig==}
+
   '@formkit/validation@1.6.9':
     resolution: {integrity: sha512-9PGwN0ZDJt3hsrMyaL8KTG3diSQDik1OGogVG6/nFcZhWUycpeamFfXZSQ5pfzmwnvrTHsvyT0FtKitUnWWuPA==}
 
-  '@formkit/validation@2.1.0':
-    resolution: {integrity: sha512-l/d9ni7Fr+ISyuQDDaCJxXa3ypOdLGwHri8K2r6t52HAy5aX5RnVDpchfdencbSKfdygNc36b5gBPzgoZ4B2uw==}
+  '@formkit/validation@2.10.0':
+    resolution: {integrity: sha512-y2VLBIdI1zCjeW0KZxMHoAlwSd4OuVWEv5RbqQkE/Z2qu4t3P7Cq7ljxqNj578PAE9y08VALlhHP2MNtj5qTNw==}
 
-  '@formkit/vue@1.6.9':
-    resolution: {integrity: sha512-WrjAtEsKnFJzxQuATWsWKMpTAyJE15PUmRh9hwEAqgTDy2yMog1gxqxfZv3rEAdIdgXNp08tWmRVnQgDIF3vAQ==}
-    peerDependencies:
-      vue: ^3.4.0
-
-  '@formkit/vue@2.1.0':
-    resolution: {integrity: sha512-DwHUy36LbsGhqfYZThe79p0qCvbOrsK4af2FZMwlpWmj/Y9BCV2KJXSxGaZK9E0SMEGR6bbglA8Q4BpuaqzrpA==}
+  '@formkit/vue@2.10.0':
+    resolution: {integrity: sha512-BIL6lCS1MfvQ5SmQUdQwcN1jV96iLVpkhbQ2bBG9NmrZUSTXo02fnvEqG4JKHIK7vcKQC2O82qjZT0hAddSf8g==}
     peerDependencies:
       vue: ^3.4.0
 
@@ -9723,29 +9704,28 @@ snapshots:
 
   '@formkit/core@2.1.0':
     dependencies:
-      '@formkit/utils': 2.1.0
+      '@formkit/utils': 2.10.0
 
-  '@formkit/dev@1.6.9':
+  '@formkit/core@2.10.0':
     dependencies:
-      '@formkit/core': 1.6.9
-      '@formkit/utils': 1.6.9
+      '@formkit/utils': 2.10.0
 
-  '@formkit/dev@2.1.0':
+  '@formkit/dev@2.10.0':
     dependencies:
-      '@formkit/core': 2.1.0
-      '@formkit/utils': 2.1.0
-
-  '@formkit/i18n@1.6.9':
-    dependencies:
-      '@formkit/core': 1.6.9
-      '@formkit/utils': 1.6.9
-      '@formkit/validation': 1.6.9
+      '@formkit/core': 2.10.0
+      '@formkit/utils': 2.10.0
 
   '@formkit/i18n@2.1.0':
     dependencies:
-      '@formkit/core': 2.1.0
-      '@formkit/utils': 2.1.0
-      '@formkit/validation': 2.1.0
+      '@formkit/core': 2.10.0
+      '@formkit/utils': 2.10.0
+      '@formkit/validation': 2.10.0
+
+  '@formkit/i18n@2.10.0':
+    dependencies:
+      '@formkit/core': 2.10.0
+      '@formkit/utils': 2.10.0
+      '@formkit/validation': 2.10.0
 
   '@formkit/inputs@1.6.9':
     dependencies:
@@ -9757,16 +9737,16 @@ snapshots:
       '@formkit/core': 2.1.0
       '@formkit/utils': 2.1.0
 
-  '@formkit/inputs@2.1.0':
+  '@formkit/inputs@2.10.0':
     dependencies:
-      '@formkit/core': 2.1.0
-      '@formkit/utils': 2.1.0
+      '@formkit/core': 2.10.0
+      '@formkit/utils': 2.10.0
 
   '@formkit/nuxt@2.0.0(@nuxt/kit@4.4.8(magicast@0.5.3))(esbuild@0.28.1)(vite@6.4.3(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.32.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.39(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))':
     dependencies:
       '@formkit/core': 2.1.0
       '@formkit/i18n': 2.1.0
-      '@formkit/vue': 2.1.0(vue@3.5.39(typescript@5.9.3))
+      '@formkit/vue': 2.10.0(vue@3.5.39(typescript@5.9.3))
       '@nuxt/kit': 4.4.8(magicast@0.5.3)
       chokidar: 3.6.0
       pathe: 2.0.3
@@ -9784,34 +9764,26 @@ snapshots:
       '@formkit/core': 1.6.9
       '@formkit/utils': 1.6.9
 
-  '@formkit/observer@2.1.0':
+  '@formkit/observer@2.10.0':
     dependencies:
-      '@formkit/core': 2.1.0
-      '@formkit/utils': 2.1.0
+      '@formkit/core': 2.10.0
+      '@formkit/utils': 2.10.0
 
-  '@formkit/rules@1.6.9':
+  '@formkit/rules@2.10.0':
     dependencies:
-      '@formkit/core': 1.6.9
-      '@formkit/utils': 1.6.9
-      '@formkit/validation': 1.6.9
+      '@formkit/core': 2.10.0
+      '@formkit/utils': 2.10.0
+      '@formkit/validation': 2.10.0
 
-  '@formkit/rules@2.1.0':
+  '@formkit/themes@2.10.0':
     dependencies:
-      '@formkit/core': 2.1.0
-      '@formkit/utils': 2.1.0
-      '@formkit/validation': 2.1.0
-
-  '@formkit/themes@1.6.9':
-    dependencies:
-      '@formkit/core': 1.6.9
-
-  '@formkit/themes@2.1.0':
-    dependencies:
-      '@formkit/core': 2.1.0
+      '@formkit/core': 2.10.0
 
   '@formkit/utils@1.6.9': {}
 
   '@formkit/utils@2.1.0': {}
+
+  '@formkit/utils@2.10.0': {}
 
   '@formkit/validation@1.6.9':
     dependencies:
@@ -9819,40 +9791,23 @@ snapshots:
       '@formkit/observer': 1.6.9
       '@formkit/utils': 1.6.9
 
-  '@formkit/validation@2.1.0':
+  '@formkit/validation@2.10.0':
     dependencies:
-      '@formkit/core': 2.1.0
-      '@formkit/observer': 2.1.0
-      '@formkit/utils': 2.1.0
+      '@formkit/core': 2.10.0
+      '@formkit/observer': 2.10.0
+      '@formkit/utils': 2.10.0
 
-  '@formkit/vue@1.6.9(vue@3.5.39(typescript@5.9.3))':
+  '@formkit/vue@2.10.0(vue@3.5.39(typescript@5.9.3))':
     dependencies:
-      '@formkit/core': 1.6.9
-      '@formkit/dev': 1.6.9
-      '@formkit/i18n': 1.6.9
-      '@formkit/inputs': 1.6.9
-      '@formkit/observer': 1.6.9
-      '@formkit/rules': 1.6.9
-      '@formkit/themes': 1.6.9
-      '@formkit/utils': 1.6.9
-      '@formkit/validation': 1.6.9
-      vue: 3.5.39(typescript@5.9.3)
-    transitivePeerDependencies:
-      - tailwindcss
-      - unocss
-      - windicss
-
-  '@formkit/vue@2.1.0(vue@3.5.39(typescript@5.9.3))':
-    dependencies:
-      '@formkit/core': 2.1.0
-      '@formkit/dev': 2.1.0
-      '@formkit/i18n': 2.1.0
-      '@formkit/inputs': 2.1.0
-      '@formkit/observer': 2.1.0
-      '@formkit/rules': 2.1.0
-      '@formkit/themes': 2.1.0
-      '@formkit/utils': 2.1.0
-      '@formkit/validation': 2.1.0
+      '@formkit/core': 2.10.0
+      '@formkit/dev': 2.10.0
+      '@formkit/i18n': 2.10.0
+      '@formkit/inputs': 2.10.0
+      '@formkit/observer': 2.10.0
+      '@formkit/rules': 2.10.0
+      '@formkit/themes': 2.10.0
+      '@formkit/utils': 2.10.0
+      '@formkit/validation': 2.10.0
       vue: 3.5.39(typescript@5.9.3)
 
   '@hapi/address@5.1.1':

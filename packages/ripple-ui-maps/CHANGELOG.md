@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.50.1](https://github.com/dpc-sdp/ripple/compare/ripple-ui-maps-v2.50.0...ripple-ui-maps-v2.50.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update popup styling to properly scroll in full screen map ([#1462](https://github.com/dpc-sdp/ripple/issues/1462)) ([2e4d40e](https://github.com/dpc-sdp/ripple/commit/2e4d40e683a1dc12cb641d732aff7b9d3f9e1359))
+
 ## [2.50.0](https://github.com/dpc-sdp/ripple/compare/ripple-ui-maps-v2.49.2...ripple-ui-maps-v2.50.0) (2026-09-01)
 
 

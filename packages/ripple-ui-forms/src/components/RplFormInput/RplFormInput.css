@@ -41,7 +41,8 @@
   border-radius: var(--rpl-border-radius-2);
   background: var(--rpl-clr-neutral-100);
 
-  &:hover {
+  &:hover,
+  &:focus {
     border-color: var(--rpl-clr-dark);
   }
 
@@ -66,6 +67,7 @@
   &[type='date'] {
     color: inherit;
     min-height: var(--local-input-height);
+    appearance: none;
     -webkit-appearance: none;
 
     &::-webkit-date-and-time-value {

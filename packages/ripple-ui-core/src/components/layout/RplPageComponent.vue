@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import useEventContext from '../../composables/useEventContext'
+import useEventContext from '../../composables/useEventContext';
 
 export interface Props {
   id?: string
@@ -29,7 +29,7 @@ useEventContext({
   >
     <h2
       v-if="title"
-      class="rpl-type-h2 rpl-u-margin-b-2"
+      class="rpl-type-h2 rpl-u-margin-b-2 rpl-page-component__title"
       data-cy="page-component-title"
     >
       {{ title }}

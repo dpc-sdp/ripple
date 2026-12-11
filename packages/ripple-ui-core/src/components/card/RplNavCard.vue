@@ -93,11 +93,13 @@ const handleClick = () => {
       </div>
     </template>
     <template #title>
-      <h3 :class="titleClasses" data-cy="title">
-        <RplTextLink ref="_trigger" :url="url" @click="handleClick">
-          {{ title }}
-        </RplTextLink>
-      </h3>
+      <div class="rpl-card__title">
+        <h3 :class="titleClasses" data-cy="title">
+          <RplTextLink ref="_trigger" :url="url" @click="handleClick">
+            {{ title }}
+          </RplTextLink>
+        </h3>
+      </div>
     </template>
     <slot></slot>
     <template v-if="$slots.contentBottom" #contentBottom>

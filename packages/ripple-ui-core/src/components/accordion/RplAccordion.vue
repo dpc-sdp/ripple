@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { computed, ref, type Ref, provide, useSlots } from 'vue'
+import { computed, provide, ref, useSlots, type Ref } from 'vue'
 import { useExpandableState } from '../../composables/useExpandableState'
 import {
-  useRippleEvent,
-  rplEventPayload
+    rplEventPayload,
+    useRippleEvent
 } from '../../composables/useRippleEvent'
 import RplAccordionItem from './RplAccordionItem.vue'
 import type { AccordionItem } from './constants'

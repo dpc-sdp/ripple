@@ -774,6 +774,13 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 * **@dpc-sdp/ripple-ui-forms:** :building_construction: move storybook to project root, add forms ([578f8c9](https://github.com/dpc-sdp/ripple-framework/commit/578f8c92904e5f05f24ec1d8cb0646af13a32a43))
 * **@dpc-sdp/ripple-ui-forms:** :sparkles: change form validation to be on submit ([eedc937](https://github.com/dpc-sdp/ripple-framework/commit/eedc9373cb04817c94fd095d2c564e56140064c1))
 
+## [2.55.1](https://github.com/dpc-sdp/ripple/compare/ripple-ui-forms-v2.55.0...ripple-ui-forms-v2.55.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **@dpc-sdp/ripple-ui-forms:** updated input focus colour ([#1465](https://github.com/dpc-sdp/ripple/issues/1465)) ([129c424](https://github.com/dpc-sdp/ripple/commit/129c4244fdbaa05509426fc035bb496a46cd426d))
+
 ## [2.55.0](https://github.com/dpc-sdp/ripple/compare/ripple-ui-forms-v2.54.0...ripple-ui-forms-v2.55.0) (2026-10-26)
 
 

@@ -1303,6 +1303,13 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 * **@dpc-sdp/ripple-ui-core:** removed the unneeded 1px margin from the file icon ([f25b39e](https://github.com/dpc-sdp/ripple-framework/commit/f25b39ee9b586094a0e40d77b4cc565e99c68eaf))
 * **@dpc-sdp/ripple-ui-core:** revert content prop ([c79b30c](https://github.com/dpc-sdp/ripple-framework/commit/c79b30cf5cc665113458c59884e27719bf561726))
 
+## [2.57.1](https://github.com/dpc-sdp/ripple/compare/ripple-ui-core-v2.57.0...ripple-ui-core-v2.57.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **@dpc-sdp/ripple-ui-core:** updated title max width on page components ([#1464](https://github.com/dpc-sdp/ripple/issues/1464)) ([b981ac8](https://github.com/dpc-sdp/ripple/commit/b981ac8661fadd2ef4cc97041012ab42d05bd105))
+
 ## [2.57.0](https://github.com/dpc-sdp/ripple/compare/ripple-ui-core-v2.56.0...ripple-ui-core-v2.57.0) (2026-11-16)
 
 

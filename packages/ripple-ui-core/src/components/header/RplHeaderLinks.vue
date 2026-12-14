@@ -3,12 +3,10 @@ import RplList from '../list/RplList.vue'
 import RplButton from '../button/RplButton.vue'
 import RplTextLink from '../text-link/RplTextLink.vue'
 import RplIcon from '../icon/RplIcon.vue'
-import { IRplListItemArray } from '../list/constants'
-import { RplLink } from '../../lib/constants'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { IRplListItemArray } from '../list/constants'
+import type { RplLink } from '../../lib/constants'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 
 interface Props {
   title?: string

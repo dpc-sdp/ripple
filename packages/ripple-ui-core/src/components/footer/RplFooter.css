@@ -24,7 +24,7 @@
   @media (--rpl-bp-m) {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-gap: 0 var(--rpl-sp-6);
+    gap: 0 var(--rpl-sp-6);
   }
 
   @media (--rpl-bp-l) {
@@ -33,7 +33,7 @@
 
   @media (--rpl-bp-xl) {
     grid-template-columns: 1fr 1fr 1fr 1fr;
-    grid-gap: 0 var(--rpl-sp-8);
+    gap: 0 var(--rpl-sp-8);
   }
 
   .rpl-list__link {
@@ -76,7 +76,7 @@
 .rpl-footer-bottom {
   padding-top: var(--rpl-sp-6);
   display: grid;
-  grid-gap: var(--rpl-sp-4);
+  gap: var(--rpl-sp-4);
 
   @media (--rpl-bp-l) {
     display: flex;

@@ -1,13 +1,11 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { IRplVerticalNavItem } from './constants'
+import type { IRplVerticalNavItem } from './constants'
 import RplVerticalNavLink from './RplVerticalNavLink.vue'
 import RplVerticalNavToggle from './RplVerticalNavToggle.vue'
 import RplExpandable from '../expandable/RplExpandable.vue'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 
 interface Props {
   items: IRplVerticalNavItem[]

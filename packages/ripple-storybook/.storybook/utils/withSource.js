@@ -27,22 +27,19 @@ const propToSource = (key, val) => {
   }
 }
 
-function templateSourceCode(
+export function templateSourceCode(
   templateSource,
   args,
-  argTypes,
+  props,
   replacing = 'v-bind="args"'
 ) {
   const componentArgs = {}
-  for (const [k, t] of Object.entries(argTypes)) {
-    const val = args[k]
-    if (
-      typeof val !== 'undefined' &&
-      t.table &&
-      t.table.category === 'props' &&
-      val !== t.defaultValue
-    ) {
-      componentArgs[k] = val
+  for (const [key, val] of Object.entries(args)) {
+    const hasProp = Array.isArray(props)
+      ? props.includes(key)
+      : Object.hasOwn(props || {}, key)
+    if (hasProp && val !== undefined && val !== props?.[key]?.default) {
+      componentArgs[key] = val
     }
   }
 
@@ -100,7 +97,7 @@ export const withSource = (storyFn, context) => {
             code = context.args[context.parameters?.source]
           } else if (src) {
             // generate the source code based on the current args
-            code = templateSourceCode(src, context.args, context.argTypes)
+            code = templateSourceCode(src, context.args, context.component?.props)
           } else {
             const rawStory = originalStory()
             const propsString = Object.entries(rawStory.props || {})

@@ -5,9 +5,9 @@
       "transformGroup": "css",
       "transforms": [
         "attribute/cti",
-        "name/cti/kebab",
+        "name/kebab",
         "time/seconds",
-        "content/icon",
+        "html/icon",
         "size/pixels",
         "color/css"
       ],
@@ -16,6 +16,7 @@
         {
           "destination": "src/styles/generated/_vars.css",
           "format": "css/variables",
+          "filter": "excludeTheme",
           "options": {
             "fileHeader": "rplHeader",
             "outputReferences": true

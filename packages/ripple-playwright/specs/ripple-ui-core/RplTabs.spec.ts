@@ -1,5 +1,5 @@
-import { test, expect } from '@playwright/experimental-ct-vue'
-import RplTabs from '../../../ripple-ui-core/src/components/tabs/RplTabs.vue'
+import { test, expect } from '@playwright/test'
+import type { Default } from './RplTabs.story'
 
 const props = {
   tabs: [
@@ -12,40 +12,49 @@ const props = {
       key: 'two'
     }
   ],
-  mode: 'horizontal'
+  mode: 'horizontal' as const
 }
 
 test.describe(() => {
   test('mounts', async ({ mount }) => {
-    const component = await mount(RplTabs, { props })
-    await expect(component).toBeAttached()
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplTabs/Default',
+      props
+    )
+    await expect(component.getByRole('tablist')).toBeAttached()
   })
 
   test('switches tabs when clicked', async ({ mount }) => {
-    const calls: any[] = []
-
-    const component = await mount(RplTabs, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplTabs/Default',
+      {
         ...props,
-        activeTab: 'one',
-        [`onToggleTab`]: (...args) => calls.push(args[0])
+        activeTab: 'one'
       }
-    })
+    )
 
     await component.getByRole('tab', { name: 'Two' }).click()
 
-    expect(calls[0]).toEqual({
-      action: 'select',
-      id: 'two',
-      key: 'two',
-      text: 'Two'
-    })
+    await expect(component.getByTestId('toggle-calls')).toHaveValue(
+      JSON.stringify([
+        {
+          action: 'select',
+          id: 'two',
+          key: 'two',
+          text: 'Two'
+        }
+      ])
+    )
   })
 
   test('sets the correct default tab', async ({ mount }) => {
-    const component = await mount(RplTabs, {
-      props: { ...props, activeTab: 'two' }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplTabs/Default',
+      {
+        ...props,
+        activeTab: 'two'
+      }
+    )
 
     await expect(component.locator('.rpl-tab--active')).toContainText('Two')
   })

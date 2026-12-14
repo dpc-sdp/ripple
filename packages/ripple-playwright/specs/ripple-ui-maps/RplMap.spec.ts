@@ -1,5 +1,5 @@
-import { test, expect } from '@playwright/experimental-ct-vue'
-import MapWrapper from '../../playwright/MapWrapper.vue'
+import { test, expect } from '@playwright/test'
+import type { Default } from './RplMap.story'
 import featureData from '../../../ripple-ui-maps/src/components/map/__fixture__/features.json' with { type: 'json' }
 
 const baseProps = {
@@ -24,22 +24,24 @@ test.use({ viewport: { width: 1024, height: 768 } })
 
 test.describe(() => {
   test('mounts', async ({ mount }) => {
-    const component = await mount(MapWrapper, {
-      props: { mapProps: baseProps }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-maps/RplMap/Default',
+      { mapProps: baseProps }
+    )
 
-    expect(component.locator('.rpl-map canvas')).toBeAttached()
+    await expect(component.locator('.rpl-map canvas')).toBeAttached()
   })
 
   test('centers on active pin', async ({ mount, page }) => {
-    const component = await mount(MapWrapper, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-maps/RplMap/Default',
+      {
         mapProps: {
           ...baseProps,
           clusteringDistance: 0
         }
       }
-    })
+    )
 
     const map = component.locator('.rpl-map')
     const canvas = map.locator('canvas')
@@ -60,8 +62,9 @@ test.describe(() => {
   })
 
   test('can disable centering on active pin', async ({ mount, page }) => {
-    const component = await mount(MapWrapper, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-maps/RplMap/Default',
+      {
         mapProps: {
           ...baseProps,
           clusteringDistance: 0,
@@ -69,7 +72,7 @@ test.describe(() => {
         },
         provider: 'vicmap'
       }
-    })
+    )
 
     const map = component.locator('.rpl-map')
     const canvas = map.locator('canvas')

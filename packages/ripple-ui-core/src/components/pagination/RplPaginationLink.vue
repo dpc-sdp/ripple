@@ -1,10 +1,10 @@
 <script setup lang="ts">
 import RplIcon from '../icon/RplIcon.vue'
-import { RplIconNames, RplIconPlacement, RplIconSizes } from '../icon/constants'
+import type { RplIconNames, RplIconPlacement, RplIconSizes } from '../icon/constants'
 
 interface Props {
   iconName: (typeof RplIconNames)[number]
-  iconSize: (typeof RplIconSizes)[number]
+  iconSize?: (typeof RplIconSizes)[number]
   iconPlacement?: RplIconPlacement
 }
 

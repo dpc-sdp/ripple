@@ -6,7 +6,7 @@ const { sections, hideModulesSection } = useAppConfig()
 
 // The site is split into sections with separate sidebar navigations
 // E.g., If we on the page `/design-system/components/accordion`, then we just want the content for 'design-system'
-const sectionSlug = route.params.slug[0]
+const sectionSlug = route.params?.slug?.[0]
 
 const navigation = await useDocsNavigation([sectionSlug || 'design-system'])
 

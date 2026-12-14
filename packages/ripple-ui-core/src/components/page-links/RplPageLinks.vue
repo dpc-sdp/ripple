@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { RplLinkExtended } from '../../lib/constants'
+import type { RplLinkExtended } from '../../lib/constants'
 
 interface Props {
   prev?: RplLinkExtended

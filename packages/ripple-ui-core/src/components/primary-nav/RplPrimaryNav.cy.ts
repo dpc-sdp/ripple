@@ -7,6 +7,8 @@ import 'cypress-real-events'
 
 import type { mount } from 'cypress/vue'
 declare global {
+  // Cypress's global namespace is the supported augmentation point for Chainable.
+  // eslint-disable-next-line @typescript-eslint/no-namespace
   namespace Cypress {
     interface Chainable {
       mount: typeof mount

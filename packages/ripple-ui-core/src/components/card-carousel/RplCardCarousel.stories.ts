@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from '@storybook/vue3'
 import RplCardCarousel from './RplCardCarousel.vue'
 import RplPromoCard from '../card/RplPromoCard.vue'
 import { exampleKeyDatesCard, exampleCards } from './fixtures/sample'
-import { IRplCardCarouselItem } from './constants'
+import type { IRplCardCarouselItem } from './constants'
 
 type ExtendedCardCarousel = Partial<typeof RplCardCarousel> & {
   _items: any

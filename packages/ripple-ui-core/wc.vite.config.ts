@@ -7,25 +7,31 @@ import vue from '@vitejs/plugin-vue'
 export default defineConfig({
   resolve: {
     alias: {
-      '@': path.resolve(__dirname, './src')
+      '@': path.resolve(import.meta.dirname, './src')
     }
   },
-  plugins: [vue({ customElement: true })],
+  plugins: [
+    vue({
+      features: {
+        customElement: true
+      }
+    })
+  ],
   build: {
     emptyOutDir: false,
     outDir: 'dist/web-components',
     lib: {
-      entry: path.resolve(__dirname, 'src/web-components.ts'),
+      entry: path.resolve(import.meta.dirname, 'src/web-components.ts'),
       name: 'rpl',
       fileName: (f) => `rpl-wc.${f}.js`
     },
     sourcemap: false,
     target: 'esnext',
     minify: false,
-    rollupOptions: {
+    rolldownOptions: {
       external: ['vue'],
       output: {
-        inlineDynamicImports: true,
+        codeSplitting: false,
         globals: {
           vue: 'Vue'
         }

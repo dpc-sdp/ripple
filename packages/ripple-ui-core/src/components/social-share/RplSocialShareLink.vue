@@ -4,10 +4,8 @@ import RplIcon from '../icon/RplIcon.vue'
 import RplTextLink from '../text-link/RplTextLink.vue'
 import { RplSocialShareNetworks } from './constants'
 import { usePopupWindow } from '../../composables/usePopupWindow'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 
 interface Props {
   network: string

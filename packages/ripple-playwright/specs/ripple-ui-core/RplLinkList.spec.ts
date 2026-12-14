@@ -1,17 +1,21 @@
-import { test, expect } from '@playwright/experimental-ct-vue'
-import RplLinkList from '../../../ripple-ui-core/src/components/link-list/RplLinkList.vue'
-import RplLinkListItem from '../../../ripple-ui-core/src/components/link-list/RplLinkListItem.vue'
+import { test, expect } from '@playwright/test'
+import type { Default, Item } from './RplLinkList.story'
 
 test.describe(() => {
   test('mounts when empty', async ({ mount }) => {
-    const component = await mount(RplLinkList)
-    await expect(component).toBeAttached()
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplLinkList/Default'
+    )
+    await expect(component.locator('.rpl-link-list')).toBeAttached()
   })
 
   test('mounts with slot contents', async ({ mount }) => {
-    const component = await mount(RplLinkList, {
-      slots: { default: 'testSlotContents' }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplLinkList/Default',
+      {
+        content: 'testSlotContents'
+      }
+    )
 
     await expect(component.locator('.rpl-link-list')).toContainText(
       'testSlotContents'
@@ -20,10 +24,13 @@ test.describe(() => {
 })
 
 test('RplLinkListItem mounts', async ({ mount }) => {
-  const component = await mount(RplLinkListItem, {
-    props: { url: '/test/url' },
-    slots: { default: 'testSlotContents' }
-  })
+  const component = await mount<typeof Item>(
+    'ripple-ui-core/RplLinkList/Item',
+    {
+      url: '/test/url',
+      content: 'testSlotContents'
+    }
+  )
 
   await expect(component.locator('.rpl-link-list-item__link')).toContainText(
     'testSlotContents'

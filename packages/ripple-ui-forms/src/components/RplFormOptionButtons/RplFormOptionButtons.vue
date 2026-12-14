@@ -4,7 +4,7 @@ import { inject } from 'vue'
 import { useRippleEvent } from '@dpc-sdp/ripple-ui-core'
 import type { rplEventPayload } from '@dpc-sdp/ripple-ui-core'
 import { sanitisePIIField } from '../../lib/sanitisePII'
-import { IRplFormProvidedState } from '../../types'
+import type { IRplFormProvidedState } from '../../types'
 
 export interface Props {
   id: string
@@ -13,8 +13,8 @@ export interface Props {
   label?: string
   disabled?: boolean
   perfectSquares?: boolean
-  onChange: (value: string) => void
-  options: {
+  onChange?: (value: string) => void
+  options?: {
     id: string
     label: string
     disabled?: boolean

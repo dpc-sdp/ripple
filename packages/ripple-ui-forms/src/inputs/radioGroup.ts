@@ -1,4 +1,4 @@
-import { FormKitTypeDefinition } from '@formkit/core'
+import type { FormKitTypeDefinition } from '@formkit/core'
 import { createRplFormGroup, inputLibrary, rplFeatures } from './input-utils'
 
 export const radioGroup: FormKitTypeDefinition = {

@@ -16,12 +16,12 @@ export default defineContentConfig({
         description: z.string(),
         icon: z.string().optional(),
         label: z.string().optional(),
-        content: z.record(z.any()).optional(),
+        content: z.record(z.any(), z.any()).optional(),
         links: z
           .array(
             z.object({
               text: z.string(),
-              url: z.string().url()
+              url: z.url()
             })
           )
           .optional(),
@@ -40,11 +40,11 @@ export default defineContentConfig({
         name: z.string(),
         description: z.string(),
         packageName: z.string(),
-        sourceUrl: z.string().url(),
-        issuesUrl: z.string().url(),
+        sourceUrl: z.url(),
+        issuesUrl: z.url(),
         contributor: z.object({
           name: z.string(),
-          url: z.string().url()
+          url: z.url()
         }),
         meta: z.object({
           title: z.string(),

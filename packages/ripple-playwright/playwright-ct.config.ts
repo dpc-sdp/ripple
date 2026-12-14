@@ -1,7 +1,6 @@
-import { defineConfig, devices } from '@playwright/experimental-ct-vue'
-import vue from '@vitejs/plugin-vue'
-import path from 'node:path'
-import vitePlugins from '../ripple-ui-core/src/vite.plugins'
+import { defineConfig, devices } from '@playwright/test'
+
+const previewUrl = 'http://127.0.0.1:3101/playwright/index.html'
 
 export default defineConfig({
   testDir: './specs',
@@ -21,33 +20,15 @@ export default defineConfig({
   reporter: 'html',
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
-    /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
-    trace: 'on-first-retry',
-
-    /* Port to use for Playwright component endpoint. */
-    ctPort: 3100,
-    ctViteConfig: {
-      plugins: [vue(), ...vitePlugins],
-      publicDir: path.join(process.cwd(), 'playwright/public'),
-      resolve: {
-        alias: {
-          vue: 'vue/dist/vue.esm-bundler.js'
-        }
-      }
-    }
+    ...devices['Desktop Chrome'],
+    baseURL: previewUrl,
+    serviceWorkers: 'block',
+    reuseContext: true,
+    trace: 'on-first-retry'
   },
-  projects: [
-    {
-      testDir: './specs/ripple-ui-core',
-      use: { ...devices['Desktop Chrome'] }
-    },
-    {
-      testDir: './specs/ripple-ui-forms',
-      use: { ...devices['Desktop Chrome'] }
-    },
-    {
-      testDir: './specs/ripple-ui-maps',
-      use: { ...devices['Desktop Chrome'] }
-    }
-  ]
+  webServer: {
+    command: 'vite --config vite.config.ts',
+    url: previewUrl,
+    reuseExistingServer: false
+  }
 })

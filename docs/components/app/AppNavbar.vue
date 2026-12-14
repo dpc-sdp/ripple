@@ -16,7 +16,7 @@ const { activate: activateFocusTrap, deactivate: deactivateFocusTrap } =
 const route = useRoute()
 const { title, sections } = useAppConfig()
 
-const sectionSlug = route.params.slug[0]
+const sectionSlug = route.params?.slug?.[0]
 const sectionConfig: any = sections[sectionSlug as keyof typeof sections]
 
 const sectionTitle = sectionConfig?.title || title

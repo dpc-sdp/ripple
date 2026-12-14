@@ -1,10 +1,8 @@
 <script setup lang="ts">
 import { computed, useSlots } from 'vue'
 
-const StatsGridVariants = ['onLight', 'onDark']
-
 interface Props {
-  variant?: (typeof StatsGridVariants)[number]
+  variant?: 'onLight' | 'onDark'
 }
 
 withDefaults(defineProps<Props>(), {

@@ -1,15 +1,13 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
 import type { Ref } from 'vue'
-import { RplAlertTypes } from './constants'
+import { computed, ref } from 'vue'
+import type { RplAlertTypes } from './constants'
 import onResizeHeight from '../../composables/onResizeHeight'
-import { RplIconNames } from '../icon/constants'
+import type { RplIconNames } from '../icon/constants'
 import RplIcon from '../icon/RplIcon.vue'
 import RplTextLink from '../text-link/RplTextLink.vue'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 
 interface Props {
   variant?: RplAlertTypes

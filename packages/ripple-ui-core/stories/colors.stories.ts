@@ -1,4 +1,4 @@
-import { Meta, StoryObj } from '@storybook/vue3'
+import type { Meta, StoryObj } from '@storybook/vue3'
 import sbTokenTable from './components/token-table.vue'
 import sbTokenTableRow from './components/token-row.vue'
 import sbTokenTableCol from './components/token-col.vue'

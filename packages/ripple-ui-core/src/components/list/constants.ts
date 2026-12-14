@@ -1,4 +1,4 @@
-import { RplColorThemes } from '../../lib/constants'
+import type { RplColorThemes } from '../../lib/constants'
 
 export type RplListTypes = 'ul' | 'ol'
 

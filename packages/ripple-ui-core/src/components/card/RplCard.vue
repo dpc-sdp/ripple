@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { RplCardElements, RplCardTypes } from './constants'
+import type { RplCardElements, RplCardTypes } from './constants'
 
 interface Props {
   el?: (typeof RplCardElements)[number]

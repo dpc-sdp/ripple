@@ -1,18 +1,14 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import RplIcon from '../icon/RplIcon.vue'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 
 const emit = defineEmits<{
   (e: 'toggleTab', payload: rplEventPayload & { action: 'select' }): void
 }>()
 
 const { emitRplEvent } = useRippleEvent('rpl-tabs', emit)
-
-const RplTabsModes = ['horizontal', 'vertical']
 
 interface IRplTab {
   title: string
@@ -23,7 +19,7 @@ interface IRplTab {
 interface Props {
   tabs: Array<IRplTab>
   activeTab?: string | undefined
-  mode?: (typeof RplTabsModes)[number]
+  mode?: 'horizontal' | 'vertical'
 }
 
 const props = withDefaults(defineProps<Props>(), {

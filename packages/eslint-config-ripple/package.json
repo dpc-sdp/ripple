@@ -10,22 +10,24 @@
   },
   "main": "index.js",
   "exports": {
-    ".": "./index.js"
+    ".": "./index.js",
+    "./flat": "./flat.mjs"
   },
   "files": [
-    "index.js"
+    "index.js",
+    "flat.mjs"
   ],
   "dependencies": {
-    "@nuxt/eslint-config": "0.1.1",
-    "@typescript-eslint/eslint-plugin": "^6.2.0",
-    "@typescript-eslint/parser": "^6.2.0",
-    "vue-eslint-parser": "^9.3.1"
+    "@nuxt/eslint-config": "1.17.0",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
+    "vue-eslint-parser": "^10.5.1"
   },
   "devDependencies": {
-    "eslint": "^8.57.1",
+    "eslint": "^10.16.0",
     "eslint-junit": "^1.0.1"
   },
   "peerDependencies": {
-    "eslint": "^8.57.1"
+    "eslint": "^8.57.1 || ^9.0.0 || ^10.0.0"
   }
 }

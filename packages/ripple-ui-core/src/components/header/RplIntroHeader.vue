@@ -1,13 +1,11 @@
 <script setup lang="ts">
 import RplHeader from './RplHeader.vue'
-import { IRplHeaderLinksList } from './constants'
+import type { IRplHeaderLinksList } from './constants'
 import RplIcon from '../icon/RplIcon.vue'
 import RplHeaderLinks from './RplHeaderLinks.vue'
-import { RplIconNames } from '../icon/constants'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { RplIconNames } from '../icon/constants'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 
 interface Props {
   title: string

@@ -2,12 +2,8 @@
 import RplPaginationLink from './RplPaginationLink.vue'
 import { useStepNavigation } from '../../composables/useStepNavigation'
 import { computed, watch } from 'vue'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
-
-const RplPaginationVariants = ['complex', 'simple'] as const
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 
 interface Props {
   label?: string
@@ -16,7 +12,7 @@ interface Props {
   surroundingPages?: number
   contentType?: string
   showTally?: boolean
-  variant?: (typeof RplPaginationVariants)[number]
+  variant?: 'complex' | 'simple'
   prevLabel?: string
   nextLabel?: string
 }

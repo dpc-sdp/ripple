@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref, computed } from 'vue'
-import {
+import type {
   RplMediaEmbedTypes,
   RplMediaEmbedVariants,
   RplMediaEmbedSizes,
@@ -12,11 +12,9 @@ import RplModal from '../modal/RplModal.vue'
 import RplContent from '../content/RplContent.vue'
 import RplExpandable from '../expandable/RplExpandable.vue'
 import RplTextLink from '../text-link/RplTextLink.vue'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
-import { RplImageAspectOptions } from '../image/constants'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
+import type { RplImageAspectOptions } from '../image/constants'
 
 interface Props {
   type: RplMediaEmbedTypes

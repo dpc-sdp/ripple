@@ -1,5 +1,5 @@
-import { MaybeRef } from '@vueuse/shared'
 import { ref, watchEffect } from 'vue'
+import type { MaybeRef } from 'vue'
 
 export function useExpandable(_id: string, _isExpanded: MaybeRef<boolean>) {
   const id = ref(_id)

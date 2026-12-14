@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/vue3'
-import { ref, provide } from 'vue'
+import { ref, provide, computed } from 'vue'
 import { svgPlaceholder } from 'ripple-storybook/utils'
 import { RplAccordion } from '@dpc-sdp/ripple-ui-core/vue'
 import RplMap from './RplMap.vue'
@@ -10,7 +10,7 @@ import featureData from './__fixture__/largeset.json'
 import ExampleVectorLayer from './__fixture__/VectorLayer.example.vue'
 import '@dpc-sdp/ripple-ui-core/style/components'
 
-const Template = (args: any) => ({
+const Template = (storyArgs: any) => ({
   components: {
     RplMap,
     RplMapPopUpAccordion,
@@ -52,18 +52,23 @@ const Template = (args: any) => ({
         }
       })
     }
+    const args = computed(() => {
+      const { ...props } = storyArgs
+      return props
+    })
     return {
       getClusteredFeatures,
-      args
+      args,
+      storyArgs
     }
   },
   template: `
     <RplMap projection="EPSG:3857" v-bind="args">
       <template #map-provider>
-        <rpl-map-provider-esri v-if="args.provider === 'esri'" />
-        <rpl-map-provider-vic-map v-if="args.provider === 'vicmap'" />
+        <rpl-map-provider-esri v-if="storyArgs.provider === 'esri'" />
+        <rpl-map-provider-vic-map v-if="storyArgs.provider === 'vicmap'" />
       </template>
-      <template v-if="args.vectorLayers" #shapes="{ mapFeatures }">
+      <template v-if="storyArgs.vectorLayers" #shapes="{ mapFeatures }">
         <ExampleVectorLayer :results="mapFeatures" />
       </template>
       <template #popupTitle="{ selectedFeatures }">

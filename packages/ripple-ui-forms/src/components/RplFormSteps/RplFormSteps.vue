@@ -49,7 +49,7 @@
 import { ref } from 'vue'
 import { useMediaQuery } from '@vueuse/core'
 import type { BeforeStepChange } from '@formkit/addons'
-import { RplFormKitStepNode } from '../../types'
+import type { RplFormKitStepNode } from '../../types'
 
 interface Props {
   id: string

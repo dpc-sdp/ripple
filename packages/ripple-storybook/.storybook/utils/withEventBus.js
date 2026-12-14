@@ -1,7 +1,7 @@
 import { provide } from 'vue'
 import { rplEventBus } from '@dpc-sdp/ripple-ui-core'
 
-export default function withEventBus(story, context) {
+export default function withEventBus(story) {
   return {
     components: { story },
     setup() {

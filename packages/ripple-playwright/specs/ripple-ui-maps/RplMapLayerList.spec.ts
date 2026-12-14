@@ -1,5 +1,5 @@
-import { test, expect } from '@playwright/experimental-ct-vue'
-import RplMapLayerList from '../../../ripple-ui-maps/src/components/layer-list/RplMapLayerList.vue'
+import { test, expect } from '@playwright/test'
+import type { Default } from './RplMapLayerList.story'
 
 const baseProps = {
   title: 'Test title',
@@ -11,18 +11,20 @@ const baseProps = {
 
 test.describe(() => {
   test('title can be customised', async ({ mount }) => {
-    const component = await mount(RplMapLayerList, {
-      props: { ...baseProps }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-maps/RplMapLayerList/Default',
+      { ...baseProps }
+    )
     await expect(component.locator('.rpl-map-layer-list__trigger')).toHaveText(
       'Test title'
     )
   })
 
   test('can open the list to view layers', async ({ mount }) => {
-    const component = await mount(RplMapLayerList, {
-      props: { ...baseProps }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-maps/RplMapLayerList/Default',
+      { ...baseProps }
+    )
 
     await expect(component.locator('.rpl-map-layer-list')).not.toBeVisible()
     await component.locator('.rpl-map-layer-list__trigger').click()

@@ -1,4 +1,5 @@
-import { computed, Comment, Fragment, Text, ComputedRef, VNode } from 'vue'
+import type { ComputedRef, VNode } from 'vue'
+import { computed, Comment, Fragment, Text } from 'vue'
 
 /**
  * Originally copied from this github comment https://github.com/vuejs/core/issues/4733#issuecomment-1537108585

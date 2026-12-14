@@ -1,5 +1,5 @@
-import { test, expect } from '@playwright/experimental-ct-vue'
-import RplPagination from '../../../ripple-ui-core/src/components/pagination/RplPagination.vue'
+import { test, expect } from '@playwright/test'
+import type { Default } from './RplPagination.story'
 
 const props = {
   totalPages: 3,
@@ -13,12 +13,18 @@ const prev = `Go to previous ${props.contentType}`
 
 test.describe(() => {
   test('mounts', async ({ mount }) => {
-    const component = await mount(RplPagination as any, { props })
-    await expect(component).toBeAttached()
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplPagination/Default',
+      props
+    )
+    await expect(component.locator('.rpl-pagination')).toBeAttached()
   })
 
   test('navigate to the next page', async ({ mount }) => {
-    const component = await mount(RplPagination as any, { props })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplPagination/Default',
+      props
+    )
 
     await expect(component.locator(current)).toContainText('1')
     await component.getByLabel(next).click()
@@ -26,9 +32,10 @@ test.describe(() => {
   })
 
   test('navigate to the previous page', async ({ mount }) => {
-    const component = await mount(RplPagination as any, {
-      props: { ...props, currentPage: 3 }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplPagination/Default',
+      { ...props, currentPage: 3 }
+    )
 
     await expect(component.locator(current)).toContainText('3')
     await component.getByLabel(prev).click()
@@ -36,9 +43,10 @@ test.describe(() => {
   })
 
   test('hide and show next/prev buttons', async ({ mount }) => {
-    const component = await mount(RplPagination as any, {
-      props: { ...props, totalPages: 2 }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplPagination/Default',
+      { ...props, totalPages: 2 }
+    )
 
     await expect(component.getByLabel(next)).toBeAttached()
     await expect(component.getByLabel(prev)).not.toBeAttached()

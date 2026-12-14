@@ -59,7 +59,7 @@ const handleUpload = (props.customScenario === 'progress-bar') ?
       setTimeout(() => {
         onUpdate(100)
         resolve({ ref: 'file-1-sever-ref', status: 'success' })
-      }, 200)
+      }, 300)
     })
   } :
   async (

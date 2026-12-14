@@ -2,10 +2,8 @@
 import { ref } from 'vue'
 import RplButton from '../../../button/RplButton.vue'
 import { usePrimaryNavFocus } from '../../../../composables/usePrimaryNavFocus'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../../../composables/useRippleEvent'
+import { useRippleEvent } from '../../../../composables/useRippleEvent'
 
 interface Props {
   url?: string

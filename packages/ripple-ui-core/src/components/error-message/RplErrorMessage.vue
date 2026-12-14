@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { RplLink } from '../../lib/constants'
+import type { RplLink } from '../../lib/constants'
 import RplButton from '../button/RplButton.vue'
 
 interface Props {

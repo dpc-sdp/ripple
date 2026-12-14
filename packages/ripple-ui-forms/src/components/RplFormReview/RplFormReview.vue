@@ -1,9 +1,12 @@
 <script setup lang="ts">
 import { computed, inject } from 'vue'
-import { FormKitSchemaNode } from '@formkit/core'
+import type { FormKitSchemaNode } from '@formkit/core'
 import { isValid, parse } from 'date-fns'
 import { formatDate } from '@dpc-sdp/ripple-ui-core'
-import { IRplFormProvidedState, RplFormKitStepNode } from '../../types'
+import type {
+  IRplFormProvidedState,
+  RplFormKitStepNode
+} from '../../types'
 
 interface Props {
   title?: string
@@ -102,7 +105,7 @@ const items = computed<FormReviewItem[]>(() => {
     values = form.stepsId ? values[form.stepsId] || values : values
 
     const stepItems = (form?.schema || []).filter(
-      (item) => (<RplFormKitStepNode>item).$step
+      (item) => (item as RplFormKitStepNode).$step
     ) as RplFormKitStepNode[]
 
     const stepItemsProcessed = stepItems.map((step) => {

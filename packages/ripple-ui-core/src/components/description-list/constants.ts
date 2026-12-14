@@ -1,5 +1,5 @@
-import { RplIconNames } from '../icon/constants'
-import { RplColorThemes } from '../../lib/constants'
+import type { RplIconNames } from '../icon/constants'
+import type { RplColorThemes } from '../../lib/constants'
 
 export type IRplDescriptionListItem = {
   term: string

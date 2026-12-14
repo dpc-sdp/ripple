@@ -72,7 +72,7 @@ import LargePinIcon from './../../assets/icons/icon-pin-large.svg?component'
 
 interface Props {
   featureId?: string
-  isOpen: boolean
+  isOpen?: boolean
   isArea?: boolean
   pinColor?: string
   type?: 'standalone' | 'popover' | 'sidebar' | 'layerlist'

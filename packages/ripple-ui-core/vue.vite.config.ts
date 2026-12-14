@@ -1,14 +1,14 @@
 import { defineConfig } from 'vite'
 import path from 'node:path'
 import vue from '@vitejs/plugin-vue'
-import vitePlugins from './src/vite.plugins'
+import vitePlugins from './src/vite.plugins.ts'
 
 // https://vitejs.dev/config/
 // https://vitejs.dev/guide/build.html#library-mode
 export default defineConfig({
   resolve: {
     alias: {
-      '@': path.resolve(__dirname, './src'),
+      '@': path.resolve(import.meta.dirname, './src'),
       vue: 'vue/dist/vue.esm-bundler.js'
     }
   },
@@ -16,7 +16,7 @@ export default defineConfig({
   build: {
     emptyOutDir: false,
     lib: {
-      entry: path.resolve(__dirname, 'src/components.ts'),
+      entry: path.resolve(import.meta.dirname, 'src/components.ts'),
       name: 'rpl',
       formats: ['es'],
       fileName: (f) => `rpl-vue.${f}.js`
@@ -26,10 +26,10 @@ export default defineConfig({
     target: 'esnext',
     // Leave minification for now whilst we are non prod
     minify: false,
-    rollupOptions: {
+    rolldownOptions: {
       external: ['vue'],
       output: {
-        inlineDynamicImports: true,
+        codeSplitting: false,
         globals: {
           vue: 'Vue'
         }

@@ -1,4 +1,4 @@
-import { FormKitNode, FormKitPlaceholderNode } from '@formkit/core'
+import type { FormKitNode, FormKitPlaceholderNode } from '@formkit/core'
 
 // Get field labels instead of values
 const getFieldLabel = (

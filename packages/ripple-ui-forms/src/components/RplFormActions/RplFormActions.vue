@@ -4,7 +4,7 @@ import { computed, inject, onMounted, ref } from 'vue'
 import { useRippleEvent } from '@dpc-sdp/ripple-ui-core'
 import type { rplEventPayload } from '@dpc-sdp/ripple-ui-core'
 import { getCaptchaElementId } from '../../utils/getCaptchaElementId'
-import { IRplFormProvidedState } from '../../types'
+import type { IRplFormProvidedState } from '../../types'
 
 interface Props {
   id: string

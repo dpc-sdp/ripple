@@ -48,7 +48,7 @@ interface Props {
 defineProps<Props>()
 
 const route = useRoute()
-const sectionSlug = route.params.slug[0]
+const sectionSlug = route.params?.slug?.[0]
 const isModuleSection = sectionSlug === 'framework'
 const packageName = route.params.slug[2].replace('@dpc-sdp-', '@dpc-sdp/')
 

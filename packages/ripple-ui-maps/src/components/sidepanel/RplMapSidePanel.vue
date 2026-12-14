@@ -57,7 +57,8 @@
 import { ref, nextTick } from 'vue'
 import { RplButton, RplIcon, RplPagination } from '@dpc-sdp/ripple-ui-core/vue'
 import RplMapSidePanelCount from './RplMapSidePanelCount.vue'
-import { rplEventPayload, useRippleEvent } from '@dpc-sdp/ripple-ui-core'
+import type { rplEventPayload } from '@dpc-sdp/ripple-ui-core'
+import { useRippleEvent } from '@dpc-sdp/ripple-ui-core'
 
 interface Props {
   el?: string

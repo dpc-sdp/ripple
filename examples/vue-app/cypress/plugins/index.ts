@@ -1,4 +1,3 @@
-/* eslint-env node */
 // ***********************************************************
 // This example plugins/index.ts can be used to load plugins
 //

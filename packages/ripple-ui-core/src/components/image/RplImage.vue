@@ -1,14 +1,30 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { distanceAsPercentage } from '../../lib/helpers'
-import { IRplImageType } from './constants'
+import type { IRplImageFocalPoint, RplImageAspect, RplImageFit, RplImagePriority } from './constants'
 
-interface Props extends IRplImageType {}
+interface Props {
+  src: string
+  alt?: string
+  title?: string
+  width?: number
+  height?: number
+  sizes?: string
+  srcSet?: string
+  circle?: boolean
+  focalPoint?: IRplImageFocalPoint
+  aspect?: RplImageAspect
+  fit?: (typeof RplImageFit)[number]
+  priority?: (typeof RplImagePriority)[number]
+}
 
 const props = withDefaults(defineProps<Props>(), {
   height: undefined,
   width: undefined,
+  alt: undefined,
+  title: undefined,
   sizes: undefined,
+  srcSet: undefined,
   circle: false,
   focalPoint: undefined,
   aspect: undefined,

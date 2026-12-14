@@ -3,6 +3,7 @@ let mapAccentColor: string = ''
 </script>
 
 <script setup lang="ts">
+/* eslint-disable import/first */
 import { RplIcon } from '@dpc-sdp/ripple-ui-core/vue'
 import type {
   IRplMapFeature,
@@ -18,7 +19,7 @@ import {
   watch,
   nextTick
 } from 'vue'
-import { Map } from 'ol'
+import type { Map } from 'ol'
 import { Zoom } from 'ol/control'
 import { Point } from 'ol/geom'
 import Icon from 'ol/style/Icon'
@@ -41,6 +42,7 @@ import {
 } from './utils'
 import { useRippleEvent } from '@dpc-sdp/ripple-ui-core'
 import type { rplEventPayload } from '@dpc-sdp/ripple-ui-core'
+/* eslint-enable import/first */
 
 interface Props {
   id?: string
@@ -50,7 +52,11 @@ interface Props {
   initialZoom?: number
   maxZoom?: number
   initialCenter?: [number, number]
-  pinStyle?: Function
+  pinStyle?: (
+    feature: IRplMapFeature,
+    icon?: typeof Icon,
+    markerIconDefaultSrc?: string
+  ) => string | Icon
   centerActivePin?: boolean
   mapHeight?: number
   popupType?: 'sidebar' | 'popover' | 'sidepanel'
@@ -490,7 +496,7 @@ const trackMapPosition = ({ target }) => {
         v-if="animateClusters && mapFeatures && mapFeatures.length > 0"
       >
         <slot name="features" :features="mapFeatures">
-          <ol-animated-clusterlayer
+          <ol-animated-cluster-layer
             title="clusterLayer"
             :animationDuration="300"
             :distance="clusteringDistance"
@@ -500,7 +506,7 @@ const trackMapPosition = ({ target }) => {
             <slot name="pin">
               <RplMapCluster :pinStyle="pinStyle"></RplMapCluster>
             </slot>
-          </ol-animated-clusterlayer>
+          </ol-animated-cluster-layer>
         </slot>
       </ol-vector-layer>
       <ol-vector-layer

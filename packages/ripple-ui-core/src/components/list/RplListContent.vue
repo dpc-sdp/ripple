@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import RplIcon from '../icon/RplIcon.vue'
-import { RplIconNames, RplIconPlacement } from '../icon/constants'
-import { RplColorThemes } from '../../lib/constants'
+import type { RplIconNames, RplIconPlacement } from '../icon/constants'
+import type { RplColorThemes } from '../../lib/constants'
 
 export interface Props {
   iconName?: (typeof RplIconNames)[number]

@@ -2,7 +2,7 @@
 import { computed, useSlots } from 'vue'
 import RplHeader from './RplHeader.vue'
 import RplImage from '../image/RplImage.vue'
-import {
+import type {
   IRplHeaderLinkExtended,
   IRplHeaderLinksList,
   RplHeaderThemes
@@ -10,13 +10,11 @@ import {
 import RplHeaderLinks from './RplHeaderLinks.vue'
 import RplHeaderGraphic from './RplHeaderGraphic.vue'
 import RplHeaderActions from './RplHeaderActions.vue'
-import { RplLink } from '../../lib/constants'
-import { IRplImageType, RplImageAspect } from '../image/constants'
+import type { RplLink } from '../../lib/constants'
+import type { IRplImageType, RplImageAspect } from '../image/constants'
 import useEmptySlotCheck from '../../composables/useEmptySlotCheck'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 import { RplButtonVariants } from '../button/constants'
 
 interface Props {

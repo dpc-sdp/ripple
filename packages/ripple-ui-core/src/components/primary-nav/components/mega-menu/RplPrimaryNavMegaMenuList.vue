@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import RplPrimaryNavMegaMenuAction from './RplPrimaryNavMegaMenuAction.vue'
-import {
+import type {
   IRplPrimaryNavItem,
   IRplPrimaryNavActiveItems,
   RplPrimaryNavToggleItemOptions

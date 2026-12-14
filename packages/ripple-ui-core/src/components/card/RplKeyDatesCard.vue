@@ -1,17 +1,15 @@
 <script setup lang="ts">
-import { RplCardElements, IRplCardItem } from './constants'
+import type { RplCardElements, IRplCardItem } from './constants'
 import { useAccessibleContainer } from '../../composables/useAccessibleContainer'
 import RplCard from './RplCard.vue'
 import RplTextLink from '../text-link/RplTextLink.vue'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 
 interface Props {
   ctaTitle: string
   el?: (typeof RplCardElements)[number]
-  items: IRplCardItem[]
+  items?: IRplCardItem[]
   title?: string
   url?: string
 }

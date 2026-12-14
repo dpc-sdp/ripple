@@ -1,5 +1,5 @@
-import { test, expect } from '@playwright/experimental-ct-vue'
-import AutocompleteWrapper from '../../playwright/AutocompleteWrapper.vue'
+import { test, expect } from '@playwright/test'
+import type { Default } from './RplFormAutocomplete.story'
 
 const baseProps = {
   id: 'autocomplete',
@@ -20,9 +20,10 @@ test.describe(() => {
   test('renders with placeholder and correct initial state', async ({
     mount
   }) => {
-    const component = await mount(AutocompleteWrapper, {
-      props: baseProps
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormAutocomplete/Default',
+      baseProps
+    )
 
     await expect(component.locator(_.input)).toHaveAttribute(
       'placeholder',
@@ -35,14 +36,15 @@ test.describe(() => {
   test('has basic display options that can be configured', async ({
     mount
   }) => {
-    const component = await mount(AutocompleteWrapper, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormAutocomplete/Default',
+      {
         ...baseProps,
         disabled: true,
         iconPosition: 'left',
         placeholder: 'Search to start'
       }
-    })
+    )
 
     await expect(component.locator(_.input)).toBeDisabled()
     await expect(component.locator(_.input)).toHaveAttribute(
@@ -58,9 +60,10 @@ test.describe(() => {
     mount,
     page
   }) => {
-    const component = await mount(AutocompleteWrapper, {
-      props: baseProps
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormAutocomplete/Default',
+      baseProps
+    )
 
     await component.locator(_.input).focus()
     await page.keyboard.press('a')
@@ -81,12 +84,13 @@ test.describe(() => {
     mount,
     page
   }) => {
-    const component = await mount(AutocompleteWrapper, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormAutocomplete/Default',
+      {
         ...baseProps,
         showNoResults: true
-      } as any
-    })
+      }
+    )
 
     await component.getByRole('combobox').focus()
     await page.keyboard.press('x')
@@ -101,16 +105,12 @@ test.describe(() => {
   })
 
   test('allows selecting an option on click', async ({ mount, page }) => {
-    const selectCalls: any[] = []
-    const changeCalls: any[] = []
-
-    const component = await mount(AutocompleteWrapper, {
-      props: {
-        ...baseProps,
-        onSelectOption: (val: any) => selectCalls.push(val),
-        onChange: (val: any) => changeCalls.push(val)
-      } as any
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormAutocomplete/Default',
+      {
+        ...baseProps
+      }
+    )
 
     // In this component combobox is an input
     await component.getByRole('combobox').focus()
@@ -120,22 +120,21 @@ test.describe(() => {
     await expect(component.locator(_.menu)).not.toBeAttached()
     await expect(component.getByRole('combobox')).toHaveValue('Apple')
 
-    expect(selectCalls).toHaveLength(1)
-    expect(selectCalls[0]).toEqual({ id: 'apple', label: 'Apple' })
+    await expect(component.getByTestId('select-calls')).toHaveValue(
+      JSON.stringify([{ id: 'apple', label: 'Apple' }])
+    )
   })
 
   test('allows for navigation and option selection via keyboard', async ({
     mount,
     page
   }) => {
-    const selectCalls: any[] = []
-
-    const component = await mount(AutocompleteWrapper, {
-      props: {
-        ...baseProps,
-        onSelectOption: (val: any) => selectCalls.push(val)
-      } as any
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormAutocomplete/Default',
+      {
+        ...baseProps
+      }
+    )
 
     await component.getByRole('combobox').focus()
     await page.keyboard.press('a')
@@ -160,14 +159,16 @@ test.describe(() => {
     await expect(component.locator(_.menu)).not.toBeAttached()
     await expect(component.getByRole('combobox')).toHaveValue('Apple')
 
-    expect(selectCalls).toHaveLength(1)
-    expect(selectCalls[0]).toEqual({ id: 'apple', label: 'Apple' })
+    await expect(component.getByTestId('select-calls')).toHaveValue(
+      JSON.stringify([{ id: 'apple', label: 'Apple' }])
+    )
   })
 
   test('can close the menu via the escape key', async ({ mount, page }) => {
-    const component = await mount(AutocompleteWrapper, {
-      props: baseProps
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormAutocomplete/Default',
+      baseProps
+    )
 
     await component.locator(_.input).fill('a')
     await expect(component.locator(_.menu)).toBeVisible()
@@ -180,14 +181,12 @@ test.describe(() => {
     mount,
     page
   }) => {
-    const changeCalls: any[] = []
-
-    const component = await mount(AutocompleteWrapper, {
-      props: {
-        ...baseProps,
-        onChange: (val: any) => changeCalls.push(val)
-      } as any
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormAutocomplete/Default',
+      {
+        ...baseProps
+      }
+    )
 
     await component.getByRole('combobox').focus()
     await page.keyboard.type('apple')
@@ -200,24 +199,24 @@ test.describe(() => {
     await expect(component.locator(_.input)).toHaveValue('')
     await expect(component.locator(_.clear)).not.toBeAttached()
 
-    expect(changeCalls).toContainEqual(null)
+    await expect
+      .poll(async () =>
+        JSON.parse(await component.getByTestId('change-calls').inputValue())
+      )
+      .toContainEqual(null)
   })
 
   test('emits onChange for every keystroke in free text mode', async ({
     mount,
     page
   }) => {
-    const changeCalls: any[] = []
-
-    const component = await mount(AutocompleteWrapper, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormAutocomplete/Default',
+      {
         ...baseProps,
-        isFreeText: true,
-        onChange: (val) => {
-          changeCalls.push(val)
-        }
-      } as any
-    })
+        isFreeText: true
+      }
+    )
 
     await component.getByRole('combobox').focus()
     await page.keyboard.press('a')
@@ -226,28 +225,28 @@ test.describe(() => {
 
     await expect(component.locator(_.clear)).not.toBeAttached()
 
-    expect(changeCalls).toContainEqual('a')
-    expect(changeCalls).toContainEqual('ab')
-    expect(changeCalls).toContainEqual('abc')
+    await expect
+      .poll(async () =>
+        JSON.parse(await component.getByTestId('change-calls').inputValue())
+      )
+      .toEqual(expect.arrayContaining(['a', 'ab', 'abc']))
   })
 
   test('can include an action button that emits the action event when clicked', async ({
     mount
   }) => {
-    const actionCalls: any[] = []
-
-    const component = await mount(AutocompleteWrapper, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormAutocomplete/Default',
+      {
         ...baseProps,
         showAction: true,
-        actionLabel: 'Add new fruit',
-        onActionClick: () => actionCalls.push(true)
-      } as any
-    })
+        actionLabel: 'Add new fruit'
+      }
+    )
 
     await component.getByRole('button', { name: 'Add new fruit' }).click()
 
-    expect(actionCalls).toHaveLength(1)
+    await expect(component.getByTestId('action-calls')).toHaveValue('1')
   })
 
   // Playwright can't serialise function params from the spec, so the scenario
@@ -256,15 +255,13 @@ test.describe(() => {
     mount,
     page
   }) => {
-    const changeCalls: any[] = []
-
-    const component = await mount(AutocompleteWrapper, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormAutocomplete/Default',
+      {
         ...baseProps,
-        customScenario: 'label-value',
-        onChange: (val) => changeCalls.push(val)
-      } as any
-    })
+        customScenario: 'label-value'
+      }
+    )
 
     await component.getByRole('combobox').focus()
     await page.keyboard.type('au')
@@ -274,24 +271,31 @@ test.describe(() => {
       .filter({ hasText: 'Country: Australia' })
       .click()
 
-    await expect(component.getByRole('combobox')).toHaveValue('Country - Australia')
+    await expect(component.getByRole('combobox')).toHaveValue(
+      'Country - Australia'
+    )
 
-    expect(changeCalls).toContainEqual({
-      code: 'au',
-      name: 'Australia'
-    })
+    await expect
+      .poll(async () =>
+        JSON.parse(await component.getByTestId('change-calls').inputValue())
+      )
+      .toContainEqual({
+        code: 'au',
+        name: 'Australia'
+      })
   })
 
   // Playwright can't serialise function params from the spec, so the scenario
   // can be found in the wrapper component code as 'no-results-slot'
   test('can render with a custom no results slot', async ({ mount, page }) => {
-    const component = await mount(AutocompleteWrapper, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormAutocomplete/Default',
+      {
         ...baseProps,
         customScenario: 'no-results-slot',
         showNoResults: true
-      } as any
-    })
+      }
+    )
 
     await component.getByRole('combobox').focus()
     await page.keyboard.type('xyz')
@@ -304,12 +308,13 @@ test.describe(() => {
   // Playwright can't serialise function params from the spec, so the scenario
   // can be found in the wrapper component code as 'suggestions-slot'
   test('can render with a custom suggestion slot', async ({ mount, page }) => {
-    const component = await mount(AutocompleteWrapper, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormAutocomplete/Default',
+      {
         ...baseProps,
         customScenario: 'suggestions-slot'
       }
-    })
+    )
 
     await component.getByRole('combobox').focus()
     await page.keyboard.press('o')

@@ -6,21 +6,23 @@ import path from 'path'
 export default defineConfig({
   resolve: {
     alias: {
-      '@': path.resolve(__dirname, './src')
+      '@': path.resolve(import.meta.dirname, './src')
     }
   },
   build: {
     emptyOutDir: false,
     cssCodeSplit: true,
     lib: {
-      entry: path.resolve(__dirname, 'src/styles/global.css'),
+      entry: path.resolve(import.meta.dirname, 'src/styles/global.css'),
       fileName: (f) => `delete.${f}.js`,
       formats: ['es']
     },
-    rollupOptions: {
+    rolldownOptions: {
       output: {
         assetFileNames: (assetInfo) =>
-          assetInfo.name === 'style.css' ? 'global.css' : assetInfo.name
+          assetInfo.names[0] === 'style.css'
+            ? 'global.css'
+            : (assetInfo.names[0] ?? '[name][extname]')
       }
     }
   }

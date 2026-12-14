@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { IRplDescriptionListItem } from '../description-list/constants'
+import type { IRplDescriptionListItem } from '../description-list/constants'
 import RplImage from '../image/RplImage.vue'
 import RplDescriptionList from '../description-list/RplDescriptionList.vue'
-import { IRplImageType } from '../image/constants'
+import type { IRplImageType } from '../image/constants'
 
 interface Props {
   image: IRplImageType

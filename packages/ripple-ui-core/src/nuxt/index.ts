@@ -1,3 +1,4 @@
+import type { NuxtModule } from '@nuxt/schema'
 import {
   defineNuxtModule,
   createResolver,
@@ -9,25 +10,13 @@ import {
 import vitePlugins from '../vite.plugins'
 import { getIcons } from './lib/icons'
 
-export default defineNuxtModule({
+const rippleUiCoreModule: NuxtModule = defineNuxtModule({
   meta: {
     name: 'ripple-ui-core',
     configKey: 'ripple'
   },
   defaults: {
     iconPath: 'assets/icons'
-  },
-  hooks: {
-    'vite:extendConfig'(viteInlineConfig) {
-      // Add external assets
-      if (viteInlineConfig.build?.rollupOptions) {
-        if (Array.isArray(viteInlineConfig.build.rollupOptions?.external)) {
-          viteInlineConfig.build.rollupOptions?.external?.push(/assets\/fonts/)
-        } else if (!viteInlineConfig.build.rollupOptions?.external) {
-          viteInlineConfig.build.rollupOptions.external = [/assets\/fonts/]
-        }
-      }
-    }
   },
   async setup(_options, nuxt) {
     const { resolve } = createResolver(import.meta.url)
@@ -56,6 +45,13 @@ export default defineNuxtModule({
 
     // Add vite plugins
     addVitePlugin(vitePlugins)
+    // Serve the packaged fonts in development and copy them into production output.
+    nuxt.hook('nitro:init', (nitro) => {
+      nitro.options.publicAssets.push({
+        dir: resolve('../../dist/assets/fonts'),
+        baseURL: '/assets/fonts/'
+      })
+    })
 
     console.info('Added ripple-ui-core components')
     // Plugin adds runtime setup tasks, eg: event bus
@@ -70,10 +66,11 @@ export default defineNuxtModule({
         features: {
           'custom-properties': false
         }
-      },
-      'postcss-each': {}
+      }
     }
     // Adds Ripple UI Core global styles
     nuxt.options.css.push('@dpc-sdp/ripple-ui-core/style')
   }
 })
+
+export default rippleUiCoreModule

@@ -19,7 +19,7 @@ type PageData = {
 const route = useRoute()
 
 const routePath = computed(() => {
-  return route.path.replace(/\/$/, '')
+  return route.path.replace(/\/$/, '') || '/'
 })
 
 const { data: page } = await useAsyncData<PageData | null>(

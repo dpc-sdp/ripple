@@ -5,11 +5,14 @@ jobs:
     timeout-minutes: 20
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v6
-    - uses: pnpm/action-setup@v6
-    - uses: actions/setup-node@v6
+    - uses: actions/checkout@v7
       with:
-        always-auth: true
+        fetch-depth: 0
+    - uses: pnpm/action-setup@v6
+      with:
+        run_install: false
+    - uses: actions/setup-node@v7
+      with:
         registry-url: https://npm.pkg.github.com/
         node-version: 24
         scope: "@dpc-sdp"
@@ -20,7 +23,7 @@ jobs:
       run: pnpm -F @dpc-sdp/ripple-playwright exec playwright install --with-deps chromium
     - name: Run Playwright tests
       run: pnpm test-ct
-    - uses: actions/upload-artifact@v4
+    - uses: actions/upload-artifact@v7
       if: ${{ !cancelled() }}
       with:
         name: playwright-report

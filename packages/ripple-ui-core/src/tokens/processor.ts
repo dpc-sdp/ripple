@@ -1,36 +1,69 @@
 import { readFileSync } from 'node:fs'
 import StyleDictionary from 'style-dictionary'
+import type {
+  DesignToken,
+  DesignTokens,
+  Dictionary,
+  TransformedToken
+} from 'style-dictionary/types'
+import { getReferences } from 'style-dictionary/utils'
 import yaml from 'yaml'
 
 const baseConfig = JSON.parse(
   readFileSync(new URL('./config.json', import.meta.url), 'utf-8')
 )
+baseConfig.platforms.css.files[0].options.outputReferences = (
+  token: TransformedToken,
+  { dictionary, usesDtcg }: { dictionary: Dictionary; usesDtcg?: boolean }
+) => {
+  const originalValue = usesDtcg ? token.original.$value : token.original.value
+  const references = getReferences(
+    originalValue,
+    dictionary.unfilteredTokens ?? dictionary.tokens,
+    { usesDtcg }
+  )
+
+  return references.every((reference) =>
+    dictionary.allTokens.some(
+      (outputToken) => outputToken.name === reference.name
+    )
+  )
+}
 
 StyleDictionary.registerTransform({
   name: 'size/pixels',
   type: 'value',
-  matcher: (token) => ['sp', 'bp'].includes(token.attributes?.category || ''),
-  transformer: (token) => `${token.value}px`
+  filter: (token) =>
+    typeof token.attributes?.category === 'string' &&
+    ['sp', 'bp'].includes(token.attributes.category),
+  transform: (token) => `${token.value}px`
 })
 
 StyleDictionary.registerTransform({
   name: 'gradient',
   type: 'value',
-  matcher: (token) => ['gradient'].includes(token.attributes?.category || ''),
-  transformer: (token) => `${token.value}px`
+  filter: (token) =>
+    typeof token.attributes?.category === 'string' &&
+    ['gradient'].includes(token.attributes.category),
+  transform: (token) => `${token.value}px`
 })
 
 StyleDictionary.registerFilter({
   name: 'validToken',
-  matcher: (token) =>
+  filter: (token) =>
     ['dimension', 'string', 'number', 'color'].includes(token.type)
 })
 
 StyleDictionary.registerFilter({
   name: 'isColor',
-  matcher: (token) => {
+  filter: (token) => {
     return token.attributes?.category === 'clr'
   }
+})
+
+StyleDictionary.registerFilter({
+  name: 'excludeTheme',
+  filter: (token) => token.attributes?.category !== 'theme'
 })
 
 StyleDictionary.registerFileHeader({
@@ -45,14 +78,38 @@ StyleDictionary.registerFileHeader({
   }
 })
 
-const StyleDictionaryExtended = StyleDictionary.extend({
-  ...baseConfig,
-  parsers: [
-    {
-      pattern: /\.yaml$/,
-      parse: ({ contents }) => yaml.parse(contents)
-    }
-  ]
+function normalizeYamlTokens(value: unknown): DesignToken | DesignTokens {
+  if (value === null || typeof value !== 'object' || Array.isArray(value)) {
+    return { value }
+  }
+
+  const tokens = value as Record<string, unknown>
+  if ('value' in tokens || '$value' in tokens) {
+    return tokens as DesignToken
+  }
+
+  return Object.fromEntries(
+    Object.entries(tokens).map(([key, token]) => [
+      key,
+      normalizeYamlTokens(token)
+    ])
+  ) as DesignTokens
+}
+
+StyleDictionary.registerParser({
+  name: 'yaml',
+  pattern: /\.yaml$/,
+  parser: ({ contents, filePath }) => {
+    const tokens = yaml.parse(contents)
+    return filePath && /[\\/]theme\.yaml$/.test(filePath)
+      ? normalizeYamlTokens(tokens)
+      : tokens
+  }
 })
 
-StyleDictionaryExtended.buildAllPlatforms()
+const styleDictionary = new StyleDictionary({
+  ...baseConfig,
+  parsers: ['yaml']
+})
+
+await styleDictionary.buildAllPlatforms()

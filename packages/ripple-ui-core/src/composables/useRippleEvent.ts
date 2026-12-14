@@ -1,5 +1,5 @@
 import { inject } from 'vue'
-import rplEventBus from './../lib/eventbus'
+import type rplEventBus from './../lib/eventbus'
 import useEventContext from '../composables/useEventContext'
 
 export type rplEventPayload = {

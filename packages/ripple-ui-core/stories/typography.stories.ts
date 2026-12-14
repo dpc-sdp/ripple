@@ -1,4 +1,4 @@
-import { Meta, StoryObj } from '@storybook/vue3'
+import type { Meta, StoryObj } from '@storybook/vue3'
 import { RplTypeStyles } from './constants'
 import sbTokenTable from './components/token-table.vue'
 import sbTokenTableRow from './components/token-row.vue'

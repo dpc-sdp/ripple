@@ -1,9 +1,3 @@
-<script lang="ts">
-export default {
-  inheritAttrs: false
-}
-</script>
-
 <script setup lang="ts">
 import { computed, inject, ref, watch } from 'vue'
 import { useDebounceFn } from '@vueuse/core'
@@ -11,14 +5,18 @@ import useFormkitFriendlyEventEmitter from '../../composables/useFormkitFriendly
 import { useRippleEvent } from '@dpc-sdp/ripple-ui-core'
 import type { rplEventPayload } from '@dpc-sdp/ripple-ui-core'
 import { sanitisePIIField } from '../../lib/sanitisePII'
-import { IRplFormProvidedState } from '../../types.js'
+import type { IRplFormProvidedState } from '../../types.js'
+
+defineOptions({
+  inheritAttrs: false
+})
 
 interface Props {
   id: string
   disabled?: boolean
   className?: string
-  value: string
-  onChange: (value: string | string[]) => void
+  value?: string
+  onChange?: (value: string | string[]) => void
   type?: string
   mode?: 'alt'
   name: string

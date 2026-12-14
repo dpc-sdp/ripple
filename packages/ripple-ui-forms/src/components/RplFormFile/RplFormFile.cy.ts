@@ -89,7 +89,7 @@ describe('RplFormFile', () => {
     cy.get(_.errors).should('contain', 'There is a limit of 1 file.')
     cy.get(_.items).should('have.length', 0)
 
-    expect(handleUpload).to.not.have.been.called
+    cy.then(() => expect(handleUpload).to.not.have.been.called)
   })
 
   it('choosing a single single file will replace the first', () => {
@@ -140,7 +140,7 @@ describe('RplFormFile', () => {
       .should('contain', 'The selected file must be a JPG or PNG')
       .should('have.attr', 'data-status', 'invalid')
 
-    expect(handleUpload).to.not.have.been.calledOnce
+    cy.then(() => expect(handleUpload).to.have.been.calledOnce)
   })
 
   it('limit allowed files types to allowedTypes using only extension', () => {
@@ -177,7 +177,7 @@ describe('RplFormFile', () => {
       .should('contain', 'Test 4.webp')
       .should('contain', 'The selected file must be a JPG, PNG or GIF')
 
-    expect(handleUpload).to.not.have.been.calledTwice
+    cy.then(() => expect(handleUpload).to.have.been.calledTwice)
   })
 
   it('allows customisation of the placeholder text', () => {

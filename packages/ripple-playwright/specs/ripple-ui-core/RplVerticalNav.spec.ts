@@ -1,5 +1,5 @@
-import { test, expect } from '@playwright/experimental-ct-vue'
-import RplVerticalNav from '../../../ripple-ui-core/src/components/vertical-nav/RplVerticalNav.vue'
+import { test, expect } from '@playwright/test'
+import type { Default } from './RplVerticalNav.story'
 import {
   verticalNavExample1,
   verticalNavExample2,
@@ -13,14 +13,20 @@ const props = {
 
 test.describe(() => {
   test('mounts', async ({ mount }) => {
-    const component = await mount(RplVerticalNav, { props })
-    await expect(component).toBeAttached()
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplVerticalNav/Default',
+      props
+    )
+    await expect(component.locator('.rpl-vertical-nav')).toBeAttached()
   })
 
   test('top level items are highlighted when active and child items are displayed', async ({
     mount
   }) => {
-    const component = await mount(RplVerticalNav, { props })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplVerticalNav/Default',
+      props
+    )
 
     const item = component.locator('.rpl-vertical-nav__list-item').first()
     const toggle = item.locator('.rpl-vertical-nav__toggle')
@@ -41,9 +47,10 @@ test.describe(() => {
   test('deeply nested item is highlighted when active, and the parent items are expanded (toggleLevels: 3)', async ({
     mount
   }) => {
-    const component = await mount(RplVerticalNav, {
-      props: { ...props, items: verticalNavExample3, toggleLevels: 3 }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplVerticalNav/Default',
+      { ...props, items: verticalNavExample3, toggleLevels: 3 }
+    )
 
     const link = component.getByRole('link', { name: 'NESTED_ACTIVE_TEST' })
     const toggle = component.getByLabel('Toggle NESTED_ACTIVE_TEST menu')
@@ -59,9 +66,10 @@ test.describe(() => {
   test('deeply nested item is highlighted when active, and the parent items are expanded (toggleLevels: 2)', async ({
     mount
   }) => {
-    const component = await mount(RplVerticalNav, {
-      props: { ...props, items: verticalNavExample3, toggleLevels: 2 }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplVerticalNav/Default',
+      { ...props, items: verticalNavExample3, toggleLevels: 2 }
+    )
 
     const link = component.getByRole('link', { name: 'NESTED_ACTIVE_TEST' })
     const item = link.locator('..')
@@ -80,9 +88,10 @@ test.describe(() => {
   test('a deeply nested item is highlighted when active, and the parent items are expanded (toggleLevels: 1)', async ({
     mount
   }) => {
-    const component = await mount(RplVerticalNav, {
-      props: { ...props, items: verticalNavExample3, toggleLevels: 1 }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplVerticalNav/Default',
+      { ...props, items: verticalNavExample3, toggleLevels: 1 }
+    )
 
     const link = component.getByRole('link', { name: 'NESTED_ACTIVE_TEST' })
     const item = link.locator('..')
@@ -101,9 +110,10 @@ test.describe(() => {
   test('a deeply nested item is highlighted when active, and the parent items are expanded (toggleLevels: 0)', async ({
     mount
   }) => {
-    const component = await mount(RplVerticalNav, {
-      props: { ...props, items: verticalNavExample3, toggleLevels: 0 }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplVerticalNav/Default',
+      { ...props, items: verticalNavExample3, toggleLevels: 0 }
+    )
 
     const link = component.getByRole('link', { name: 'NESTED_ACTIVE_TEST' })
     const item = link.locator('..')
@@ -116,9 +126,10 @@ test.describe(() => {
   })
 
   test('toggles the display of top level nav items', async ({ mount }) => {
-    const component = await mount(RplVerticalNav, {
-      props: { ...props, items: verticalNavExample2 }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplVerticalNav/Default',
+      { ...props, items: verticalNavExample2 }
+    )
 
     const item = component.locator('.rpl-vertical-nav__list-item').first()
 
@@ -131,9 +142,10 @@ test.describe(() => {
   })
 
   test('toggles the display of nav items to 3 levels', async ({ mount }) => {
-    const component = await mount(RplVerticalNav, {
-      props: { ...props, items: verticalNavExample2, toggleLevels: 3 }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplVerticalNav/Default',
+      { ...props, items: verticalNavExample2, toggleLevels: 3 }
+    )
 
     const item = component.locator('.rpl-vertical-nav__list-item').first()
 

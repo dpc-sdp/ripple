@@ -1,5 +1,5 @@
-import { test, expect } from '@playwright/experimental-ct-vue'
-import RplBreadcrumbs from '../../../ripple-ui-core/src/components/breadcrumbs/RplBreadcrumbs.vue'
+import { test, expect } from '@playwright/test'
+import type { Default } from './RplBreadcrumbs.story'
 import { bpMin } from '../../../ripple-ui-core/src/lib/breakpoints'
 
 const items = [
@@ -14,12 +14,18 @@ test.use({ viewport: { width: bpMin.xl, height: 1000 } })
 
 test.describe(() => {
   test('mounts', async ({ mount }) => {
-    const component = await mount(RplBreadcrumbs, { props: { items } })
-    await expect(component).toBeAttached()
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplBreadcrumbs/Default',
+      { items }
+    )
+    await expect(component.locator('.rpl-breadcrumbs')).toBeAttached()
   })
 
   test('displays all breadcrumbs', async ({ mount }) => {
-    const component = await mount(RplBreadcrumbs, { props: { items } })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplBreadcrumbs/Default',
+      { items }
+    )
     await expect(
       component.locator(
         '.rpl-breadcrumbs__item:not(.rpl-breadcrumbs__item--collapsed)'
@@ -28,9 +34,10 @@ test.describe(() => {
   })
 
   test('collapsed breadcrumbs can be toggled', async ({ mount }) => {
-    const component = await mount(RplBreadcrumbs, {
-      props: { items, collapse: true }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplBreadcrumbs/Default',
+      { items, collapse: true }
+    )
 
     await expect(
       component.locator(
@@ -50,9 +57,10 @@ test.describe(() => {
   test(`a custom number can be set to manage collapsed breadcrumbs (won't collapse)`, async ({
     mount
   }) => {
-    const component = await mount(RplBreadcrumbs, {
-      props: { items, collapse: true, displayBeforeCollapse: 4 }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplBreadcrumbs/Default',
+      { items, collapse: true, displayBeforeCollapse: 4 }
+    )
 
     await expect(
       component.locator(
@@ -60,7 +68,7 @@ test.describe(() => {
       )
     ).toHaveCount(4)
 
-    expect(
+    await expect(
       component.locator('.rpl-breadcrumbs__collapse-link-trigger')
     ).not.toBeAttached()
   })
@@ -68,13 +76,14 @@ test.describe(() => {
   test(`a custom number can be set to manage collapsed breadcrumbs (will collapse)`, async ({
     mount
   }) => {
-    const component = await mount(RplBreadcrumbs, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplBreadcrumbs/Default',
+      {
         items: [...items, { text: 'Another item', url: '#' }],
         collapse: true,
         displayBeforeCollapse: 4
       }
-    })
+    )
 
     await expect(
       component.locator(

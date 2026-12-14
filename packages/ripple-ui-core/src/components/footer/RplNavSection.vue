@@ -1,14 +1,12 @@
 <script setup lang="ts">
 import RplList from '../list/RplList.vue'
-import { INavSectionItem } from './constants'
+import type { INavSectionItem } from './constants'
 import RplIcon from '../icon/RplIcon.vue'
 import RplExpandable from '../expandable/RplExpandable.vue'
 import { computed, ref } from 'vue'
 import { useExpandable } from '../../composables/useExpandable'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 import RplTextLink from '../text-link/RplTextLink.vue'
 
 interface Props {

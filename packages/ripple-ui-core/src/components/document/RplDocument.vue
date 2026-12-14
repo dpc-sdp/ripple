@@ -1,8 +1,6 @@
 <script setup lang="ts">
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 import { useSlotContent } from '../../composables/useSlotContent'
 
 interface Props {

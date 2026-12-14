@@ -17,6 +17,20 @@ const moreLabel = '.rpl-form-dropdown__more-label'
 const tagItem = '.rpl-form-dropdown__multi-value-tag-item:not([aria-hidden])'
 
 describe('RplFormDropDown', () => {
+  beforeEach(() => {
+    // Overflow counts depend on font metrics, not the operating system's fallback font.
+    cy.document().then(async (document) => {
+      const fonts = await Promise.all([
+        document.fonts.load('16px VIC'),
+        document.fonts.load('bold 16px VIC')
+      ])
+
+      fonts.forEach((loaded) => {
+        expect(loaded, 'VIC font loaded').to.have.length(1)
+      })
+    })
+  })
+
   it('mounts', () => {
     cy.mount(RplFormDropDown, { props })
 
@@ -71,17 +85,17 @@ describe('RplFormDropDown', () => {
   })
 
   it('correctly displays the number of hidden selected options', () => {
-    cy.viewport(960, 680)
+    cy.viewport(980, 680)
     cy.mount(RplFormDropDown, { props: { ...props, multiple: true } })
     cy.get(input).click()
     cy.get(option).click({ multiple: true })
     cy.get(moreLabel).contains('+2 more')
 
-    cy.viewport(746, 680)
+    cy.viewport(748, 680)
     cy.get(moreLabel).contains('+5 more')
 
-    cy.viewport(480, 680)
-    cy.get(moreLabel).contains('+8 more')
+    cy.viewport(490, 680)
+    cy.get(moreLabel).contains('+9 more')
 
     cy.viewport(370, 680)
     cy.get(moreLabel).contains('+10 more')
@@ -304,7 +318,7 @@ describe('RplFormDropDown', () => {
         rect.bottom <= windowHeight &&
         rect.right <= windowWidth
 
-      expect(isVisible).to.be.true
+      cy.wrap(isVisible).should('be.true')
     })
 
     // The full tag list is displayed while the dropdown is open
@@ -377,7 +391,7 @@ describe('RplFormDropDown', () => {
     cy.viewport(746, 680)
     cy.get(moreLabel).contains('+10 more')
 
-    cy.viewport(480, 680)
+    cy.viewport(500, 680)
     cy.get(moreLabel).contains('+12 more')
 
     cy.viewport(370, 680)
@@ -385,6 +399,8 @@ describe('RplFormDropDown', () => {
   })
 
   it('options can be managed via the tag list', () => {
+    cy.viewport(520, 680)
+
     cy.mount(RplFormDropDown, {
       props: {
         ...props,

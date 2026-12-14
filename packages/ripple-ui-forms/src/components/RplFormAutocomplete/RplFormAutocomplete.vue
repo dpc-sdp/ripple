@@ -1,14 +1,15 @@
-<script lang="ts">
-export default { inheritAttrs: false }
-</script>
-
 <script setup lang="ts">
-import { ref, watch, nextTick, computed, Ref, inject } from 'vue'
+import type { Ref } from 'vue'
+import { ref, watch, nextTick, computed, inject } from 'vue'
 import { onClickOutside } from '@vueuse/core'
 import { type rplEventPayload, useRippleEvent } from '@dpc-sdp/ripple-ui-core'
 import useFormkitFriendlyEventEmitter from '../../composables/useFormkitFriendlyEventEmitter'
 import { sanitisePIIField } from '../../lib/sanitisePII'
-import { IRplFormProvidedState } from '../../types'
+import type { IRplFormProvidedState } from '../../types'
+
+defineOptions({
+  inheritAttrs: false
+})
 
 interface Props {
   id: string
@@ -48,7 +49,7 @@ const props = withDefaults(defineProps<Props>(), {
   maxItemsDisplayed: 6,
   placeholder: '',
   getOptionId: (opt) => opt.id,
-  isOptionSelectable: (opt) => true,
+  isOptionSelectable: () => true,
   isFreeText: false,
   iconPosition: 'none',
   getSuggestions: () => Promise.resolve([]),
@@ -65,8 +66,7 @@ const props = withDefaults(defineProps<Props>(), {
 
 const emit = defineEmits<{
   (e: 'onChange', value: string | null): void
-  (e: 'onBlur'): void
-  (e: 'onActionClick'): void
+  (e: 'onBlur' | 'onActionClick'): void
   (e: 'onSelectOption', value: any): void
   (e: 'update', payload: rplEventPayload & { action: 'update' }): void
 }>()
@@ -301,7 +301,7 @@ const getSuggestions = async (input: string): Promise<any[]> => {
 
   try {
     return await props.getSuggestions(input)
-  } catch (e) {
+  } catch {
     return []
   } finally {
     gettingSuggestions.value = false

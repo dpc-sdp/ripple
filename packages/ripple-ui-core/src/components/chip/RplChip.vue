@@ -1,13 +1,9 @@
 <script setup lang="ts">
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
-
-const RplChipVariants = ['default', 'reverse']
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 
 interface Props {
-  variant?: (typeof RplChipVariants)[number]
+  variant?: 'default' | 'reverse'
   label?: string
   url?: string
   index?: number

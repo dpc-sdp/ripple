@@ -1,5 +1,5 @@
 import type { IRplCardItem } from '../card/constants'
-import { IRplImageType } from '../image/constants'
+import type { IRplImageType } from '../image/constants'
 
 export interface IRplCardCarouselMeta {
   topic?: string

@@ -1,20 +1,20 @@
 {
   "extends": "./tsconfig.build.json",
   "compilerOptions": {
-    "esModuleInterop": false,
     "allowSyntheticDefaultImports": true,
+    "allowImportingTsExtensions": true,
     "skipLibCheck": true,
     "target": "esnext",
     "module": "esnext",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "noImplicitAny": false,
     "strict": false,
     "allowJs": true,
+    "noEmit": true,
     "noUnusedLocals": true,
     "jsx": "preserve",
     "resolveJsonModule": true,
-    "baseUrl": "./packages",
-    "types": ["vite/client"],
+    "types": ["vite/client"]
   },
   "exclude": ["**/*.stories.ts", "**/*.stories.mdx"]
 }

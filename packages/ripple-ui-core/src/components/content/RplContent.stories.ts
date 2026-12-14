@@ -121,7 +121,7 @@ export const FileAllProps: Story = {
             <svg role="presentation"><use xlink:href="#icon-document-lined"></use></svg>
           </span>
           <div class="rpl-document__content">
-            <span class="rpl-document__name rpl-type-p rpl-type-weight-bold rpl-u-focusable-inline"">This is an example of a document title</span>
+            <span class="rpl-document__name rpl-type-p rpl-type-weight-bold rpl-u-focusable-inline">This is an example of a document title</span>
             <div class="rpl-document__info rpl-type-label-small">
               <span class="rpl-file__meta">PDF</span>
               <span class="rpl-file__meta">1.5 mb</span>

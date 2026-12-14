@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { IRplListItemArray } from '../list/constants'
+import type { IRplListItemArray } from '../list/constants'
 import RplList from '../list/RplList.vue'
 
 interface Props {
-  items: IRplListItemArray[]
+  items?: IRplListItemArray[]
 }
 
 withDefaults(defineProps<Props>(), {

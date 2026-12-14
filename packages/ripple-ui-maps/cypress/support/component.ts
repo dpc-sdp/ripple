@@ -18,6 +18,8 @@ import registerRplMapsPlugin from '@dpc-sdp/ripple-ui-maps/plugin'
 import RplFauxMap from './components/RplFauxMap.vue'
 
 declare global {
+  // Cypress's global namespace is the supported augmentation point for Chainable.
+  // eslint-disable-next-line @typescript-eslint/no-namespace
   namespace Cypress {
     interface Chainable {
       /**

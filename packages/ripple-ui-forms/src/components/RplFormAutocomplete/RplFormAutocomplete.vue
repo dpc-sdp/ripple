@@ -65,6 +65,7 @@ const props = withDefaults(defineProps<Props>(), {
 
 const emit = defineEmits<{
   (e: 'onChange', value: string | null): void
+  (e: 'onBlur'): void
   (e: 'onActionClick'): void
   (e: 'onSelectOption', value: any): void
   (e: 'update', payload: rplEventPayload & { action: 'update' }): void
@@ -172,6 +173,8 @@ const handleInputFocus = async () => {
 
 const handleBlur = () => {
   isInputFocused.value = false
+
+  useFormkitFriendlyEventEmitter(props, emit, 'onBlur')
 }
 
 const handleClear = async () => {
@@ -185,9 +188,10 @@ const handleClear = async () => {
 }
 
 const handleArrowDown = () => {
-  const currentActiveIndex = suggestions.value?.findIndex(
-    (opt) => props.getOptionId(opt) === activeOptionId.value
-  ) ?? -1
+  const currentActiveIndex =
+    suggestions.value?.findIndex(
+      (opt) => props.getOptionId(opt) === activeOptionId.value
+    ) ?? -1
 
   if (currentActiveIndex < 0) {
     const defaultId = getDefaultActiveId()
@@ -202,9 +206,10 @@ const handleArrowDown = () => {
 }
 
 const handleArrowUp = () => {
-  const currentActiveIndex = suggestions.value?.findIndex(
-    (opt) => props.getOptionId(opt) === activeOptionId.value
-  ) ?? -1
+  const currentActiveIndex =
+    suggestions.value?.findIndex(
+      (opt) => props.getOptionId(opt) === activeOptionId.value
+    ) ?? -1
 
   if (currentActiveIndex < 0) {
     const defaultId = getDefaultActiveId()

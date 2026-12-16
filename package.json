@@ -40,7 +40,7 @@
   "devDependencies": {
     "@awmottaz/prettier-plugin-void-html": "^1.5.0",
     "@bahmutov/cypress-esbuild-preprocessor": "^2.2.0",
-    "@commitlint/cli": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.2.4",
     "@cypress/vite-dev-server": "^5.0.5",
     "@dpc-sdp/eslint-config-ripple": "workspace:*",

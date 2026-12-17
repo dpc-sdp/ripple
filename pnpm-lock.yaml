@@ -152,13 +152,13 @@ importers:
         version: 9.1.7
       postcss-nested:
         specifier: ^6.0.1
-        version: 6.2.0(postcss@8.5.34)
+        version: 6.2.0(postcss@8.5.35)
       postcss-normalize:
         specifier: ^13.0.1
-        version: 13.0.1(browserslist@4.28.5)(postcss@8.5.34)
+        version: 13.0.1(browserslist@4.28.5)(postcss@8.5.35)
       postcss-preset-env:
         specifier: ^8.1.0
-        version: 8.5.1(postcss@8.5.34)
+        version: 8.5.1(postcss@8.5.35)
       start-server-and-test:
         specifier: ^3.0.2
         version: 3.0.11
@@ -204,7 +204,7 @@ importers:
         version: link:../../packages/ripple-ui-core
       nuxt:
         specifier: ^4.4.8
-        version: 4.4.8(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.7))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.7))(@parcel/watcher@2.5.6)(@types/node@20.19.43)(@vue/compiler-sfc@3.5.45)(cac@6.7.14)(db0@0.3.4)(esbuild@0.28.1)(eslint@8.57.1)(ioredis@5.11.1)(lightningcss@1.32.0)(magicast@0.5.3)(meow@14.1.0)(optionator@0.9.4)(rolldown@1.1.5)(rollup-plugin-visualizer@7.0.1(rolldown@1.1.5)(rollup@4.62.2))(rollup@4.62.2)(stylelint@17.16.0(typescript@5.9.3))(terser@5.51.4)(typescript@5.9.3)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@3.3.7(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))(yaml@2.9.0)
+        version: 4.4.8(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.7))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.7))(@parcel/watcher@2.5.6)(@types/node@20.19.43)(@vue/compiler-sfc@3.5.45)(cac@6.7.14)(db0@0.3.4)(esbuild@0.28.1)(eslint@8.57.1)(ioredis@5.11.1)(lightningcss@1.32.0)(magicast@0.5.3)(meow@14.1.0)(optionator@0.9.4)(rolldown@1.1.5)(rollup-plugin-visualizer@7.0.1(rolldown@1.1.5)(rollup@4.62.2))(rollup@4.62.2)(stylelint@17.16.0(typescript@5.9.3))(terser@5.51.4)(typescript@5.9.3)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@3.3.7(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))(yaml@2.9.0)
       vue:
         specifier: ^3.5.38
         version: 3.5.39(typescript@5.9.3)
@@ -393,16 +393,16 @@ importers:
         version: 8.0.1
       postcss-each:
         specifier: ^1.1.0
-        version: 1.1.0(postcss@8.5.34)
+        version: 1.1.0(postcss@8.5.35)
       postcss-nested:
         specifier: ^6.0.1
-        version: 6.2.0(postcss@8.5.34)
+        version: 6.2.0(postcss@8.5.35)
       postcss-normalize:
         specifier: ^13.0.1
-        version: 13.0.1(browserslist@4.28.5)(postcss@8.5.34)
+        version: 13.0.1(browserslist@4.28.5)(postcss@8.5.35)
       postcss-preset-env:
         specifier: ^8.1.0
-        version: 8.5.1(postcss@8.5.34)
+        version: 8.5.1(postcss@8.5.35)
       svgo:
         specifier: '>=3.3.3'
         version: 4.0.1
@@ -424,7 +424,7 @@ importers:
         version: 3.5.45
       autoprefixer:
         specifier: ^10.4.14
-        version: 10.5.2(postcss@8.5.34)
+        version: 10.5.2(postcss@8.5.35)
       eslint-config-prettier:
         specifier: ^10.1.8
         version: 10.1.8(eslint@8.57.1)
@@ -462,14 +462,14 @@ importers:
         specifier: workspace:*
         version: link:../ripple-ui-core
       '@formkit/addons':
-        specifier: 1.6.9
-        version: 1.6.9
+        specifier: 2.10.0
+        version: 2.10.0
       '@formkit/inputs':
         specifier: 2.0.0
         version: 2.0.0
       '@formkit/nuxt':
         specifier: 2.0.0
-        version: 2.0.0(@nuxt/kit@4.4.8(magicast@0.5.3))(esbuild@0.28.1)(vite@6.4.3(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.32.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.39(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))
+        version: 2.0.0(@nuxt/kit@4.4.8(magicast@0.5.3))(esbuild@0.28.1)(vite@6.4.3(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.32.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.39(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))
       '@formkit/validation':
         specifier: 1.6.9
         version: 1.6.9
@@ -497,13 +497,13 @@ importers:
         version: 1.1.2
       postcss-nested:
         specifier: ^6.0.1
-        version: 6.2.0(postcss@8.5.34)
+        version: 6.2.0(postcss@8.5.35)
       postcss-normalize:
         specifier: ^13.0.1
-        version: 13.0.1(browserslist@4.28.5)(postcss@8.5.34)
+        version: 13.0.1(browserslist@4.28.5)(postcss@8.5.35)
       postcss-preset-env:
         specifier: ^8.1.0
-        version: 8.5.1(postcss@8.5.34)
+        version: 8.5.1(postcss@8.5.35)
       rimraf:
         specifier: 'catalog:'
         version: 6.1.3
@@ -521,7 +521,7 @@ importers:
         version: 5.1.1(vue@3.5.39(typescript@5.9.3))
       vue-loader:
         specifier: ^17.0.0
-        version: 17.4.2(vue@3.5.39(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))
+        version: 17.4.2(vue@3.5.39(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))
       vue-tsc:
         specifier: 'catalog:'
         version: 3.3.7(typescript@5.9.3)
@@ -548,16 +548,16 @@ importers:
         version: 4.0.38(ol@10.9.0)
       postcss-each:
         specifier: ^1.1.0
-        version: 1.1.0(postcss@8.5.34)
+        version: 1.1.0(postcss@8.5.35)
       postcss-nested:
         specifier: ^6.0.1
-        version: 6.2.0(postcss@8.5.34)
+        version: 6.2.0(postcss@8.5.35)
       postcss-normalize:
         specifier: ^13.0.1
-        version: 13.0.1(browserslist@4.28.5)(postcss@8.5.34)
+        version: 13.0.1(browserslist@4.28.5)(postcss@8.5.35)
       postcss-preset-env:
         specifier: ^8.1.0
-        version: 8.5.1(postcss@8.5.34)
+        version: 8.5.1(postcss@8.5.35)
       vue:
         specifier: ^3.5.38
         version: 3.5.39(typescript@5.9.3)
@@ -576,7 +576,7 @@ importers:
         version: 3.5.45
       autoprefixer:
         specifier: ^10.4.14
-        version: 10.5.2(postcss@8.5.34)
+        version: 10.5.2(postcss@8.5.35)
       rimraf:
         specifier: 'catalog:'
         version: 6.1.3
@@ -1546,8 +1546,8 @@ packages:
     resolution: {integrity: sha512-d9zaMRSTIKDLhctzH12MtXvJKSSUhaHcjV+2Z+GK+EEY7XKpP5yR4x+N3TAcHTcu963nIr+TMcCb4DBCYX1z6Q==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
 
-  '@formkit/addons@1.6.9':
-    resolution: {integrity: sha512-Qfq789kpQ5EYqFl6QPE32vMCs0qivbvR50NNRwUadC2hgfGcayKe8Gc43G8neW6HHPjmyzkHQHLknLxHrGni3Q==}
+  '@formkit/addons@2.10.0':
+    resolution: {integrity: sha512-otEs+bc8kjn1jz1LOw5A4kJbxw2E6PSusWBpcHaDUYuTWN9EdLWqlMsuPHAI00WNZzbkJ9j2E33yI3uQmLe8EA==}
 
   '@formkit/auto-animate@0.11.0':
     resolution: {integrity: sha512-UgxBCHi9eh+PvDbuh+E8tLuqIjhewypZ6ueDFSu8cf3BjdGmTUcrt0AGQzKzoZ/TADlX0vS1xQftZpKx084Wpw==}
@@ -1557,6 +1557,9 @@ packages:
 
   '@formkit/core@2.1.0':
     resolution: {integrity: sha512-ifP8sRoH0ekwBVbu+u83zWGP+596Hg4ji2kBLiYKkPpM7oLJYg7ZSmQtj9PVn9hcFYQwUL5zA6VsZx6JwOl3pQ==}
+
+  '@formkit/core@2.10.0':
+    resolution: {integrity: sha512-84/mhXdC/iSf4prRsTDfG/bMU7NOkEZdLX+HBliIDrTnNwMzh5ePMWxa/aL05VfSkCXN+2f9o6FkMja7c3vPzw==}
 
   '@formkit/dev@1.6.9':
     resolution: {integrity: sha512-4ueBpZAOiKr8/LZnq3mNePCX4ZB1j1JuJscBEwugWMnDeDwCNo5XWBrng1ER/LlitTRQ3mtEBNy2Qpm0yAHlwA==}
@@ -1576,8 +1579,8 @@ packages:
   '@formkit/inputs@2.0.0':
     resolution: {integrity: sha512-RK5KRtMg3YHTCOZ0z83yzFTCb9im1n4gAq/YFUs51jzWthzOdpSSTTOpmQBYq2WhHehC4JZuCuDsVc7UasC3yw==}
 
-  '@formkit/inputs@2.1.0':
-    resolution: {integrity: sha512-Rk8ICP+1Co3wokcQ0eC8FWST41QCePIUKsEj0Cmzq/7eGgXtt1pqkQgxDfNDZCy78Lv3Cxutfzhx+a7yCwMekg==}
+  '@formkit/inputs@2.10.0':
+    resolution: {integrity: sha512-13vPsNd2RuLIBfN1+kZk+jGzaQeQQGU3rFjT6fuWDcH7gFtp8avmTtGcLkf8N91qvJcxjv8E8N5JljZlgu3VnQ==}
 
   '@formkit/nuxt@2.0.0':
     resolution: {integrity: sha512-pJVVMAjwCV+nqNsMUVcGr7K8WuhFckSubX/zVAj8eHx9s3m4soE111UTl7sKu5onujbhYFvQ6dyQKLmrFA/OLg==}
@@ -1618,6 +1621,9 @@ packages:
 
   '@formkit/utils@2.1.0':
     resolution: {integrity: sha512-yPGg0Uj0jp0N5h6AL+flJMRWksoZPtPu96Slb6i4GKraRKeJG6PbwCutWg9j6UiWqTsNX42Bz0Zsh9s6UxdziA==}
+
+  '@formkit/utils@2.10.0':
+    resolution: {integrity: sha512-F5jw8juwNZjk2UuHBJ0yn602jFwRFPqu1NyazITX674e64tPRQpsegsf5iT9qWV7wb/yzAJUdEm1Q2wn/08Xig==}
 
   '@formkit/validation@1.6.9':
     resolution: {integrity: sha512-9PGwN0ZDJt3hsrMyaL8KTG3diSQDik1OGogVG6/nFcZhWUycpeamFfXZSQ5pfzmwnvrTHsvyT0FtKitUnWWuPA==}
@@ -3699,8 +3705,8 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
-  acorn@8.19.0:
-    resolution: {integrity: sha512-oJlA3XiRm7Cyk6qFD2Jn8ak9B7jSy0qy00ADO3+8dpT0LSjFihQYv4C02LFCSYJV3Q37xYwwRy5m+IpIiUzqWw==}
+  acorn@8.19.2:
+    resolution: {integrity: sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==}
     engines: {node: '>=0.4.0'}
     hasBin: true
 
@@ -6143,8 +6149,8 @@ packages:
   minimisted@2.0.1:
     resolution: {integrity: sha512-1oPjfuLQa2caorJUM8HV8lGgWCc0qqAO1MNv/k05G4qslmsndV/5WdNZrqCiyqiz3wohia2Ij2B7w2Dr7/IyrA==}
 
-  minimizer-webpack-plugin@5.16.0:
-    resolution: {integrity: sha512-jUhMjI2Bmz5M4QGZUfPSIoowY9fIl+bFqGm4ZKadKrEreK2JDVaqtBwPcwincRvWg4b0lawKzdcb8Ag/4+WLwg==}
+  minimizer-webpack-plugin@5.16.1:
+    resolution: {integrity: sha512-GTAiZx8Bhk8J2chYwvErMUKUvXc1JFs4FVgCAYpI7KJjlM/Eyd2iuLbbtK/wJ2CaP28Bpj3ALMglESW930wE1g==}
     engines: {node: '>= 10.13.0'}
     peerDependencies:
       '@minify-html/node': '*'
@@ -7039,8 +7045,8 @@ packages:
     resolution: {integrity: sha512-LJlKCCAUFKOuZxipUdYw1NzIITEsPcgyOG9LkvRJvuKj/bRzbuRY0ARXvL0pWGpsZvn8jku+LMep2eU0seHp8g==}
     engines: {node: ^10 || ^12 || >=14}
 
-  postcss@8.5.34:
-    resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
+  postcss@8.5.35:
+    resolution: {integrity: sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==}
     engines: {node: ^10 || ^12 || >=14}
 
   powershell-utils@0.1.0:
@@ -8660,8 +8666,8 @@ packages:
   webidl-conversions@3.0.1:
     resolution: {integrity: sha512-2JAn3z8AR6rjK8Sm8orRC0h/bcl/DqL7tRPdGZ4I1CjdF+EaMLmYxBHyXuKL849eucPFhvBoxMsflfOb8kxaeQ==}
 
-  webpack-sources@3.7.1:
-    resolution: {integrity: sha512-mcxs7A2LsEdwsNqQburqS4QHPR2Ca3NGplUakn6J5GPQvnVZ4oD4IM4FJcT3f8AVN2e2EsjuIVxKj4rorHvyuQ==}
+  webpack-sources@3.8.0:
+    resolution: {integrity: sha512-b4GEBcvmxmkU8v5be9hcdtEKgV7TvtToOhCR/RZN2yqA5M02lAH00v1f7JzUhhmgcsrXFQXOYIeyHzdhHzItvQ==}
     engines: {node: '>=10.13.0'}
 
   webpack-virtual-modules@0.6.2:
@@ -9284,148 +9290,148 @@ snapshots:
 
   '@csstools/normalize.css@12.1.1': {}
 
-  '@csstools/postcss-cascade-layers@3.0.1(postcss@8.5.34)':
+  '@csstools/postcss-cascade-layers@3.0.1(postcss@8.5.35)':
     dependencies:
       '@csstools/selector-specificity': 2.2.0(postcss-selector-parser@6.1.4)
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 6.1.4
 
-  '@csstools/postcss-color-function@2.2.3(postcss@8.5.34)':
+  '@csstools/postcss-color-function@2.2.3(postcss@8.5.35)':
     dependencies:
       '@csstools/css-color-parser': 1.6.3(@csstools/css-parser-algorithms@2.7.1(@csstools/css-tokenizer@2.4.1))(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-parser-algorithms': 2.7.1(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-tokenizer': 2.4.1
-      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-color-mix-function@1.0.3(postcss@8.5.34)':
+  '@csstools/postcss-color-mix-function@1.0.3(postcss@8.5.35)':
     dependencies:
       '@csstools/css-color-parser': 1.6.3(@csstools/css-parser-algorithms@2.7.1(@csstools/css-tokenizer@2.4.1))(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-parser-algorithms': 2.7.1(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-tokenizer': 2.4.1
-      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-font-format-keywords@2.0.2(postcss@8.5.34)':
+  '@csstools/postcss-font-format-keywords@2.0.2(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  '@csstools/postcss-gradients-interpolation-method@3.0.6(postcss@8.5.34)':
+  '@csstools/postcss-gradients-interpolation-method@3.0.6(postcss@8.5.35)':
     dependencies:
       '@csstools/css-color-parser': 1.6.3(@csstools/css-parser-algorithms@2.7.1(@csstools/css-tokenizer@2.4.1))(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-parser-algorithms': 2.7.1(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-tokenizer': 2.4.1
-      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-hwb-function@2.2.2(postcss@8.5.34)':
+  '@csstools/postcss-hwb-function@2.2.2(postcss@8.5.35)':
     dependencies:
       '@csstools/css-color-parser': 1.6.3(@csstools/css-parser-algorithms@2.7.1(@csstools/css-tokenizer@2.4.1))(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-parser-algorithms': 2.7.1(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-tokenizer': 2.4.1
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-ic-unit@2.0.4(postcss@8.5.34)':
+  '@csstools/postcss-ic-unit@2.0.4(postcss@8.5.35)':
     dependencies:
-      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  '@csstools/postcss-is-pseudo-class@3.2.1(postcss@8.5.34)':
+  '@csstools/postcss-is-pseudo-class@3.2.1(postcss@8.5.35)':
     dependencies:
       '@csstools/selector-specificity': 2.2.0(postcss-selector-parser@6.1.4)
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 6.1.4
 
-  '@csstools/postcss-logical-float-and-clear@1.0.1(postcss@8.5.34)':
+  '@csstools/postcss-logical-float-and-clear@1.0.1(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-logical-resize@1.0.1(postcss@8.5.34)':
+  '@csstools/postcss-logical-resize@1.0.1(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  '@csstools/postcss-logical-viewport-units@1.0.3(postcss@8.5.34)':
+  '@csstools/postcss-logical-viewport-units@1.0.3(postcss@8.5.35)':
     dependencies:
       '@csstools/css-tokenizer': 2.4.1
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-media-minmax@1.1.8(postcss@8.5.34)':
+  '@csstools/postcss-media-minmax@1.1.8(postcss@8.5.35)':
     dependencies:
       '@csstools/css-calc': 1.2.4(@csstools/css-parser-algorithms@2.7.1(@csstools/css-tokenizer@2.4.1))(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-parser-algorithms': 2.7.1(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-tokenizer': 2.4.1
       '@csstools/media-query-list-parser': 2.1.13(@csstools/css-parser-algorithms@2.7.1(@csstools/css-tokenizer@2.4.1))(@csstools/css-tokenizer@2.4.1)
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-media-queries-aspect-ratio-number-values@1.0.4(postcss@8.5.34)':
+  '@csstools/postcss-media-queries-aspect-ratio-number-values@1.0.4(postcss@8.5.35)':
     dependencies:
       '@csstools/css-parser-algorithms': 2.7.1(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-tokenizer': 2.4.1
       '@csstools/media-query-list-parser': 2.1.13(@csstools/css-parser-algorithms@2.7.1(@csstools/css-tokenizer@2.4.1))(@csstools/css-tokenizer@2.4.1)
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-nested-calc@2.0.2(postcss@8.5.34)':
+  '@csstools/postcss-nested-calc@2.0.2(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  '@csstools/postcss-normalize-display-values@2.0.1(postcss@8.5.34)':
+  '@csstools/postcss-normalize-display-values@2.0.1(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  '@csstools/postcss-oklab-function@2.2.3(postcss@8.5.34)':
+  '@csstools/postcss-oklab-function@2.2.3(postcss@8.5.35)':
     dependencies:
       '@csstools/css-color-parser': 1.6.3(@csstools/css-parser-algorithms@2.7.1(@csstools/css-tokenizer@2.4.1))(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-parser-algorithms': 2.7.1(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-tokenizer': 2.4.1
-      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-progressive-custom-properties@2.3.0(postcss@8.5.34)':
+  '@csstools/postcss-progressive-custom-properties@2.3.0(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  '@csstools/postcss-relative-color-syntax@1.0.2(postcss@8.5.34)':
+  '@csstools/postcss-relative-color-syntax@1.0.2(postcss@8.5.35)':
     dependencies:
       '@csstools/css-color-parser': 1.6.3(@csstools/css-parser-algorithms@2.7.1(@csstools/css-tokenizer@2.4.1))(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-parser-algorithms': 2.7.1(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-tokenizer': 2.4.1
-      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-scope-pseudo-class@2.0.2(postcss@8.5.34)':
+  '@csstools/postcss-scope-pseudo-class@2.0.2(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 6.1.4
 
-  '@csstools/postcss-stepped-value-functions@2.1.1(postcss@8.5.34)':
+  '@csstools/postcss-stepped-value-functions@2.1.1(postcss@8.5.35)':
     dependencies:
       '@csstools/css-calc': 1.2.4(@csstools/css-parser-algorithms@2.7.1(@csstools/css-tokenizer@2.4.1))(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-parser-algorithms': 2.7.1(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-tokenizer': 2.4.1
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-text-decoration-shorthand@2.2.4(postcss@8.5.34)':
+  '@csstools/postcss-text-decoration-shorthand@2.2.4(postcss@8.5.35)':
     dependencies:
       '@csstools/color-helpers': 2.1.0
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  '@csstools/postcss-trigonometric-functions@2.1.1(postcss@8.5.34)':
+  '@csstools/postcss-trigonometric-functions@2.1.1(postcss@8.5.35)':
     dependencies:
       '@csstools/css-calc': 1.2.4(@csstools/css-parser-algorithms@2.7.1(@csstools/css-tokenizer@2.4.1))(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-parser-algorithms': 2.7.1(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-tokenizer': 2.4.1
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-unset-value@2.0.1(postcss@8.5.34)':
+  '@csstools/postcss-unset-value@2.0.1(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
   '@csstools/selector-resolve-nested@4.0.2(postcss-selector-parser@7.1.6)':
     dependencies:
@@ -9439,9 +9445,9 @@ snapshots:
     dependencies:
       postcss-selector-parser: 7.1.6
 
-  '@csstools/utilities@1.0.0(postcss@8.5.34)':
+  '@csstools/utilities@1.0.0(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
   '@cypress/request@4.0.1':
     dependencies:
@@ -9731,12 +9737,12 @@ snapshots:
 
   '@eslint/js@8.57.1': {}
 
-  '@formkit/addons@1.6.9':
+  '@formkit/addons@2.10.0':
     dependencies:
       '@formkit/auto-animate': 0.11.0
-      '@formkit/core': 1.6.9
-      '@formkit/inputs': 1.6.9
-      '@formkit/utils': 1.6.9
+      '@formkit/core': 2.10.0
+      '@formkit/inputs': 2.10.0
+      '@formkit/utils': 2.10.0
 
   '@formkit/auto-animate@0.11.0': {}
 
@@ -9746,7 +9752,11 @@ snapshots:
 
   '@formkit/core@2.1.0':
     dependencies:
-      '@formkit/utils': 2.1.0
+      '@formkit/utils': 2.10.0
+
+  '@formkit/core@2.10.0':
+    dependencies:
+      '@formkit/utils': 2.10.0
 
   '@formkit/dev@1.6.9':
     dependencies:
@@ -9755,8 +9765,8 @@ snapshots:
 
   '@formkit/dev@2.1.0':
     dependencies:
-      '@formkit/core': 2.1.0
-      '@formkit/utils': 2.1.0
+      '@formkit/core': 2.10.0
+      '@formkit/utils': 2.10.0
 
   '@formkit/i18n@1.6.9':
     dependencies:
@@ -9766,8 +9776,8 @@ snapshots:
 
   '@formkit/i18n@2.1.0':
     dependencies:
-      '@formkit/core': 2.1.0
-      '@formkit/utils': 2.1.0
+      '@formkit/core': 2.10.0
+      '@formkit/utils': 2.10.0
       '@formkit/validation': 2.1.0
 
   '@formkit/inputs@1.6.9':
@@ -9780,12 +9790,12 @@ snapshots:
       '@formkit/core': 2.1.0
       '@formkit/utils': 2.1.0
 
-  '@formkit/inputs@2.1.0':
+  '@formkit/inputs@2.10.0':
     dependencies:
-      '@formkit/core': 2.1.0
-      '@formkit/utils': 2.1.0
+      '@formkit/core': 2.10.0
+      '@formkit/utils': 2.10.0
 
-  '@formkit/nuxt@2.0.0(@nuxt/kit@4.4.8(magicast@0.5.3))(esbuild@0.28.1)(vite@6.4.3(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.32.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.39(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))':
+  '@formkit/nuxt@2.0.0(@nuxt/kit@4.4.8(magicast@0.5.3))(esbuild@0.28.1)(vite@6.4.3(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.32.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.39(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))':
     dependencies:
       '@formkit/core': 2.1.0
       '@formkit/i18n': 2.1.0
@@ -9794,7 +9804,7 @@ snapshots:
       chokidar: 3.6.0
       pathe: 2.0.3
       unplugin: 2.3.11
-      unplugin-formkit: 0.2.13(esbuild@0.28.1)(vite@6.4.3(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.32.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))
+      unplugin-formkit: 0.2.13(esbuild@0.28.1)(vite@6.4.3(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.32.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))
     transitivePeerDependencies:
       - esbuild
       - rollup
@@ -9809,8 +9819,8 @@ snapshots:
 
   '@formkit/observer@2.1.0':
     dependencies:
-      '@formkit/core': 2.1.0
-      '@formkit/utils': 2.1.0
+      '@formkit/core': 2.10.0
+      '@formkit/utils': 2.10.0
 
   '@formkit/rules@1.6.9':
     dependencies:
@@ -9820,8 +9830,8 @@ snapshots:
 
   '@formkit/rules@2.1.0':
     dependencies:
-      '@formkit/core': 2.1.0
-      '@formkit/utils': 2.1.0
+      '@formkit/core': 2.10.0
+      '@formkit/utils': 2.10.0
       '@formkit/validation': 2.1.0
 
   '@formkit/themes@1.6.9':
@@ -9830,11 +9840,13 @@ snapshots:
 
   '@formkit/themes@2.1.0':
     dependencies:
-      '@formkit/core': 2.1.0
+      '@formkit/core': 2.10.0
 
   '@formkit/utils@1.6.9': {}
 
   '@formkit/utils@2.1.0': {}
+
+  '@formkit/utils@2.10.0': {}
 
   '@formkit/validation@1.6.9':
     dependencies:
@@ -9844,9 +9856,9 @@ snapshots:
 
   '@formkit/validation@2.1.0':
     dependencies:
-      '@formkit/core': 2.1.0
+      '@formkit/core': 2.10.0
       '@formkit/observer': 2.1.0
-      '@formkit/utils': 2.1.0
+      '@formkit/utils': 2.10.0
 
   '@formkit/vue@1.6.9(vue@3.5.39(typescript@5.9.3))':
     dependencies:
@@ -9867,14 +9879,14 @@ snapshots:
 
   '@formkit/vue@2.1.0(vue@3.5.39(typescript@5.9.3))':
     dependencies:
-      '@formkit/core': 2.1.0
+      '@formkit/core': 2.10.0
       '@formkit/dev': 2.1.0
       '@formkit/i18n': 2.1.0
-      '@formkit/inputs': 2.1.0
+      '@formkit/inputs': 2.10.0
       '@formkit/observer': 2.1.0
       '@formkit/rules': 2.1.0
       '@formkit/themes': 2.1.0
-      '@formkit/utils': 2.1.0
+      '@formkit/utils': 2.10.0
       '@formkit/validation': 2.1.0
       vue: 3.5.39(typescript@5.9.3)
 
@@ -10238,7 +10250,7 @@ snapshots:
     transitivePeerDependencies:
       - magicast
 
-  '@nuxt/nitro-server@4.4.8(0072c239ad86a853b19920d674ecc3d8)':
+  '@nuxt/nitro-server@4.4.8(7a91c353e9d5ad83cf818c2e9055b28b)':
     dependencies:
       '@nuxt/devalue': 2.0.2
       '@nuxt/kit': 4.4.8(magicast@0.5.3)
@@ -10252,11 +10264,11 @@ snapshots:
       escape-string-regexp: 5.0.0
       exsolve: 1.1.0
       h3: 1.15.11
-      impound: 1.1.5(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))
+      impound: 1.1.5(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))
       klona: 2.0.6
       mocked-exports: 0.1.1
-      nitropack: 2.13.4(oxc-parser@0.133.0)(rolldown@1.1.5)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))
-      nuxt: 4.4.8(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.7))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.7))(@parcel/watcher@2.5.6)(@types/node@20.19.43)(@vue/compiler-sfc@3.5.45)(cac@6.7.14)(db0@0.3.4)(esbuild@0.28.1)(eslint@8.57.1)(ioredis@5.11.1)(lightningcss@1.32.0)(magicast@0.5.3)(meow@14.1.0)(optionator@0.9.4)(rolldown@1.1.5)(rollup-plugin-visualizer@7.0.1(rolldown@1.1.5)(rollup@4.62.2))(rollup@4.62.2)(stylelint@17.16.0(typescript@5.9.3))(terser@5.51.4)(typescript@5.9.3)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@3.3.7(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))(yaml@2.9.0)
+      nitropack: 2.13.4(oxc-parser@0.133.0)(rolldown@1.1.5)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))
+      nuxt: 4.4.8(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.7))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.7))(@parcel/watcher@2.5.6)(@types/node@20.19.43)(@vue/compiler-sfc@3.5.45)(cac@6.7.14)(db0@0.3.4)(esbuild@0.28.1)(eslint@8.57.1)(ioredis@5.11.1)(lightningcss@1.32.0)(magicast@0.5.3)(meow@14.1.0)(optionator@0.9.4)(rolldown@1.1.5)(rollup-plugin-visualizer@7.0.1(rolldown@1.1.5)(rollup@4.62.2))(rollup@4.62.2)(stylelint@17.16.0(typescript@5.9.3))(terser@5.51.4)(typescript@5.9.3)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@3.3.7(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))(yaml@2.9.0)
       nypm: 0.6.8
       ohash: 2.0.11
       pathe: 2.0.3
@@ -10411,7 +10423,7 @@ snapshots:
       rc9: 3.0.1
       std-env: 4.2.0
 
-  '@nuxt/vite-builder@4.4.8(b462e46d56947fe4d9a2ad6d71e0e29d)':
+  '@nuxt/vite-builder@4.4.8(6d4a75b59a96fb3e6a38ce60e1d9bc0d)':
     dependencies:
       '@nuxt/kit': 4.4.8(magicast@0.5.3)
       '@rollup/plugin-replace': 6.0.3(rollup@4.62.2)
@@ -10429,7 +10441,7 @@ snapshots:
       magic-string: 0.30.21
       mlly: 1.8.2
       mocked-exports: 0.1.1
-      nuxt: 4.4.8(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.7))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.7))(@parcel/watcher@2.5.6)(@types/node@20.19.43)(@vue/compiler-sfc@3.5.45)(cac@6.7.14)(db0@0.3.4)(esbuild@0.28.1)(eslint@8.57.1)(ioredis@5.11.1)(lightningcss@1.32.0)(magicast@0.5.3)(meow@14.1.0)(optionator@0.9.4)(rolldown@1.1.5)(rollup-plugin-visualizer@7.0.1(rolldown@1.1.5)(rollup@4.62.2))(rollup@4.62.2)(srvx@0.11.21)(stylelint@17.16.0(typescript@5.9.3))(terser@5.51.4)(typescript@5.9.3)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@3.3.7(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.32))(yaml@2.9.0)
+      nuxt: 4.4.8(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.7))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.7))(@parcel/watcher@2.5.6)(@types/node@20.19.43)(@vue/compiler-sfc@3.5.45)(cac@6.7.14)(db0@0.3.4)(esbuild@0.28.1)(eslint@8.57.1)(ioredis@5.11.1)(lightningcss@1.32.0)(magicast@0.5.3)(meow@14.1.0)(optionator@0.9.4)(rolldown@1.1.5)(rollup-plugin-visualizer@7.0.1(rolldown@1.1.5)(rollup@4.62.2))(rollup@4.62.2)(stylelint@17.16.0(typescript@5.9.3))(terser@5.51.4)(typescript@5.9.3)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@3.3.7(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))(yaml@2.9.0)
       nypm: 0.6.8
       pathe: 2.0.3
       pkg-types: 2.3.1
@@ -10470,7 +10482,7 @@ snapshots:
       - vue-tsc
       - yaml
 
-  '@nuxt/vite-builder@4.4.8(d0551eed4d8cfd302fd1e6d017d29574)':
+  '@nuxt/vite-builder@4.4.8(b462e46d56947fe4d9a2ad6d71e0e29d)':
     dependencies:
       '@nuxt/kit': 4.4.8(magicast@0.5.3)
       '@rollup/plugin-replace': 6.0.3(rollup@4.62.2)
@@ -10488,7 +10500,7 @@ snapshots:
       magic-string: 0.30.21
       mlly: 1.8.2
       mocked-exports: 0.1.1
-      nuxt: 4.4.8(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.7))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.7))(@parcel/watcher@2.5.6)(@types/node@20.19.43)(@vue/compiler-sfc@3.5.45)(cac@6.7.14)(db0@0.3.4)(esbuild@0.28.1)(eslint@8.57.1)(ioredis@5.11.1)(lightningcss@1.32.0)(magicast@0.5.3)(meow@14.1.0)(optionator@0.9.4)(rolldown@1.1.5)(rollup-plugin-visualizer@7.0.1(rolldown@1.1.5)(rollup@4.62.2))(rollup@4.62.2)(stylelint@17.16.0(typescript@5.9.3))(terser@5.51.4)(typescript@5.9.3)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@3.3.7(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))(yaml@2.9.0)
+      nuxt: 4.4.8(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.7))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.7))(@parcel/watcher@2.5.6)(@types/node@20.19.43)(@vue/compiler-sfc@3.5.45)(cac@6.7.14)(db0@0.3.4)(esbuild@0.28.1)(eslint@8.57.1)(ioredis@5.11.1)(lightningcss@1.32.0)(magicast@0.5.3)(meow@14.1.0)(optionator@0.9.4)(rolldown@1.1.5)(rollup-plugin-visualizer@7.0.1(rolldown@1.1.5)(rollup@4.62.2))(rollup@4.62.2)(srvx@0.11.21)(stylelint@17.16.0(typescript@5.9.3))(terser@5.51.4)(typescript@5.9.3)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@3.3.7(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.32))(yaml@2.9.0)
       nypm: 0.6.8
       pathe: 2.0.3
       pkg-types: 2.3.1
@@ -12300,9 +12312,9 @@ snapshots:
     dependencies:
       acorn: 8.17.0
 
-  acorn-import-phases@1.0.4(acorn@8.19.0):
+  acorn-import-phases@1.0.4(acorn@8.19.2):
     dependencies:
-      acorn: 8.19.0
+      acorn: 8.19.2
 
   acorn-jsx@5.3.2(acorn@8.17.0):
     dependencies:
@@ -12316,7 +12328,7 @@ snapshots:
 
   acorn@8.17.0: {}
 
-  acorn@8.19.0: {}
+  acorn@8.19.2: {}
 
   agent-base@6.0.2:
     dependencies:
@@ -12472,13 +12484,13 @@ snapshots:
       postcss: 8.5.32
       postcss-value-parser: 4.2.0
 
-  autoprefixer@10.5.2(postcss@8.5.34):
+  autoprefixer@10.5.2(postcss@8.5.35):
     dependencies:
       browserslist: 4.28.5
       caniuse-lite: 1.0.30001803
       fraction.js: 5.3.4
       picocolors: 1.1.1
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
   available-typed-arrays@1.0.7:
@@ -12939,17 +12951,17 @@ snapshots:
     optionalDependencies:
       srvx: 0.11.21
 
-  css-blank-pseudo@5.0.2(postcss@8.5.34):
+  css-blank-pseudo@5.0.2(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 6.1.4
 
   css-functions-list@3.3.3: {}
 
-  css-has-pseudo@5.0.2(postcss@8.5.34):
+  css-has-pseudo@5.0.2(postcss@8.5.35):
     dependencies:
       '@csstools/selector-specificity': 2.2.0(postcss-selector-parser@6.1.4)
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 6.1.4
       postcss-value-parser: 4.2.0
 
@@ -12958,9 +12970,9 @@ snapshots:
       utrie: 1.0.2
     optional: true
 
-  css-prefers-color-scheme@8.0.2(postcss@8.5.34):
+  css-prefers-color-scheme@8.0.2(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
   css-select@4.3.0:
     dependencies:
@@ -14259,12 +14271,12 @@ snapshots:
       - vite
       - webpack
 
-  impound@1.1.5(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34)):
+  impound@1.1.5(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35)):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       es-module-lexer: 2.3.0
       pathe: 2.0.3
-      unplugin: 3.3.0(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))
+      unplugin: 3.3.0(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))
       unplugin-utils: 0.3.2
     transitivePeerDependencies:
       - '@farmfe/core'
@@ -14751,12 +14763,12 @@ snapshots:
       - vite
       - webpack
 
-  magic-regexp@0.11.0(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34)):
+  magic-regexp@0.11.0(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35)):
     dependencies:
       magic-string: 0.30.21
       regexp-tree: 0.1.27
       type-level-regexp: 0.1.17
-      unplugin: 3.3.0(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))
+      unplugin: 3.3.0(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rspack/core'
@@ -15160,7 +15172,7 @@ snapshots:
     dependencies:
       minimist: 1.2.8
 
-  minimizer-webpack-plugin@5.16.0(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.32)(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.32)):
+  minimizer-webpack-plugin@5.16.1(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.32)(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.32)):
     dependencies:
       jest-worker: 27.5.1
       schema-utils: 4.8.7(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.32))
@@ -15172,16 +15184,16 @@ snapshots:
       postcss: 8.5.32
     optional: true
 
-  minimizer-webpack-plugin@5.16.0(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34)(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34)):
+  minimizer-webpack-plugin@5.16.1(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35)(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35)):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.7(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))
+      schema-utils: 4.8.7(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))
       terser: 5.51.4
-      webpack: 5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34)
+      webpack: 5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35)
     optionalDependencies:
       esbuild: 0.28.1
       lightningcss: 1.32.0
-      postcss: 8.5.34
+      postcss: 8.5.35
 
   minipass@7.1.3: {}
 
@@ -15333,7 +15345,7 @@ snapshots:
       - vite
       - webpack
 
-  nitropack@2.13.4(oxc-parser@0.133.0)(rolldown@1.1.5)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34)):
+  nitropack@2.13.4(oxc-parser@0.133.0)(rolldown@1.1.5)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35)):
     dependencies:
       '@cloudflare/kv-asset-handler': 0.4.2
       '@rollup/plugin-alias': 6.0.0(rollup@4.62.2)
@@ -15398,7 +15410,7 @@ snapshots:
       uncrypto: 0.1.3
       unctx: 2.5.0
       unenv: 2.0.0-rc.24
-      unimport: 6.3.0(esbuild@0.28.1)(oxc-parser@0.133.0)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))
+      unimport: 6.3.0(esbuild@0.28.1)(oxc-parser@0.133.0)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))
       unplugin-utils: 0.3.2
       unstorage: 1.17.5(db0@0.3.4)(ioredis@5.11.1)
       untyped: 2.0.0
@@ -15654,16 +15666,16 @@ snapshots:
       - xml2js
       - yaml
 
-  nuxt@4.4.8(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.7))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.7))(@parcel/watcher@2.5.6)(@types/node@20.19.43)(@vue/compiler-sfc@3.5.45)(cac@6.7.14)(db0@0.3.4)(esbuild@0.28.1)(eslint@8.57.1)(ioredis@5.11.1)(lightningcss@1.32.0)(magicast@0.5.3)(meow@14.1.0)(optionator@0.9.4)(rolldown@1.1.5)(rollup-plugin-visualizer@7.0.1(rolldown@1.1.5)(rollup@4.62.2))(rollup@4.62.2)(stylelint@17.16.0(typescript@5.9.3))(terser@5.51.4)(typescript@5.9.3)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@3.3.7(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))(yaml@2.9.0):
+  nuxt@4.4.8(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.7))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.7))(@parcel/watcher@2.5.6)(@types/node@20.19.43)(@vue/compiler-sfc@3.5.45)(cac@6.7.14)(db0@0.3.4)(esbuild@0.28.1)(eslint@8.57.1)(ioredis@5.11.1)(lightningcss@1.32.0)(magicast@0.5.3)(meow@14.1.0)(optionator@0.9.4)(rolldown@1.1.5)(rollup-plugin-visualizer@7.0.1(rolldown@1.1.5)(rollup@4.62.2))(rollup@4.62.2)(stylelint@17.16.0(typescript@5.9.3))(terser@5.51.4)(typescript@5.9.3)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@3.3.7(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))(yaml@2.9.0):
     dependencies:
       '@dxup/nuxt': 0.4.1(magicast@0.5.3)(typescript@5.9.3)
       '@nuxt/cli': 3.36.1(@nuxt/schema@4.4.8)(cac@6.7.14)(magicast@0.5.3)
       '@nuxt/devtools': 3.2.4(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.39(typescript@5.9.3))
       '@nuxt/kit': 4.4.8(magicast@0.5.3)
-      '@nuxt/nitro-server': 4.4.8(0072c239ad86a853b19920d674ecc3d8)
+      '@nuxt/nitro-server': 4.4.8(7a91c353e9d5ad83cf818c2e9055b28b)
       '@nuxt/schema': 4.4.8
       '@nuxt/telemetry': 2.8.0(@nuxt/kit@4.4.8(magicast@0.5.3))
-      '@nuxt/vite-builder': 4.4.8(d0551eed4d8cfd302fd1e6d017d29574)
+      '@nuxt/vite-builder': 4.4.8(6d4a75b59a96fb3e6a38ce60e1d9bc0d)
       '@unhead/vue': 2.1.15(vue@3.5.39(typescript@5.9.3))
       '@vue/shared': 3.5.39
       chokidar: 3.6.0
@@ -15677,7 +15689,7 @@ snapshots:
       exsolve: 1.1.0
       hookable: 6.1.1
       ignore: 7.0.6
-      impound: 1.1.5(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))
+      impound: 1.1.5(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))
       jiti: 2.7.0
       klona: 2.0.6
       knitwork: 1.3.0
@@ -15691,7 +15703,7 @@ snapshots:
       oxc-minify: 0.133.0
       oxc-parser: 0.133.0
       oxc-transform: 0.133.0
-      oxc-walker: 1.0.0(esbuild@0.28.1)(oxc-parser@0.133.0)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))
+      oxc-walker: 1.0.0(esbuild@0.28.1)(oxc-parser@0.133.0)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))
       pathe: 2.0.3
       perfect-debounce: 2.1.0
       picomatch: 4.0.5
@@ -15706,12 +15718,12 @@ snapshots:
       uncrypto: 0.1.3
       unctx: 2.5.0
       unhead: 2.1.15
-      unimport: 6.3.0(esbuild@0.28.1)(oxc-parser@0.133.0)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))
-      unplugin: 3.3.0(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))
+      unimport: 6.3.0(esbuild@0.28.1)(oxc-parser@0.133.0)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))
+      unplugin: 3.3.0(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))
       unrouting: 0.1.7
       untyped: 2.0.0
       vue: 3.5.39(typescript@5.9.3)
-      vue-router: 5.1.0(@vue/compiler-sfc@3.5.45)(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.39(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))
+      vue-router: 5.1.0(@vue/compiler-sfc@3.5.45)(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.39(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))
     optionalDependencies:
       '@parcel/watcher': 2.5.6
       '@types/node': 20.19.43
@@ -16022,9 +16034,9 @@ snapshots:
       - vite
       - webpack
 
-  oxc-walker@1.0.0(esbuild@0.28.1)(oxc-parser@0.133.0)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34)):
+  oxc-walker@1.0.0(esbuild@0.28.1)(oxc-parser@0.133.0)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35)):
     dependencies:
-      magic-regexp: 0.11.0(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))
+      magic-regexp: 0.11.0(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))
     optionalDependencies:
       oxc-parser: 0.133.0
       rolldown: 1.1.5
@@ -16202,15 +16214,15 @@ snapshots:
 
   possible-typed-array-names@1.1.0: {}
 
-  postcss-attribute-case-insensitive@6.0.3(postcss@8.5.34):
+  postcss-attribute-case-insensitive@6.0.3(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 6.1.4
 
-  postcss-browser-comments@6.0.2(browserslist@4.28.5)(postcss@8.5.34):
+  postcss-browser-comments@6.0.2(browserslist@4.28.5)(postcss@8.5.35):
     dependencies:
       browserslist: 4.28.5
-      postcss: 8.5.34
+      postcss: 8.5.35
 
   postcss-calc@10.1.1(postcss@8.5.32):
     dependencies:
@@ -16218,26 +16230,26 @@ snapshots:
       postcss-selector-parser: 7.1.4
       postcss-value-parser: 4.2.0
 
-  postcss-clamp@4.1.0(postcss@8.5.34):
+  postcss-clamp@4.1.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-color-functional-notation@5.1.0(postcss@8.5.34):
+  postcss-color-functional-notation@5.1.0(postcss@8.5.35):
     dependencies:
-      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-color-hex-alpha@9.0.4(postcss@8.5.34):
+  postcss-color-hex-alpha@9.0.4(postcss@8.5.35):
     dependencies:
-      '@csstools/utilities': 1.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/utilities': 1.0.0(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-color-rebeccapurple@8.0.2(postcss@8.5.34):
+  postcss-color-rebeccapurple@8.0.2(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
   postcss-colormin@8.0.1(postcss@8.5.32):
@@ -16254,34 +16266,34 @@ snapshots:
       postcss: 8.5.32
       postcss-value-parser: 4.2.0
 
-  postcss-custom-media@9.1.5(postcss@8.5.34):
+  postcss-custom-media@9.1.5(postcss@8.5.35):
     dependencies:
       '@csstools/cascade-layer-name-parser': 1.0.13(@csstools/css-parser-algorithms@2.7.1(@csstools/css-tokenizer@2.4.1))(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-parser-algorithms': 2.7.1(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-tokenizer': 2.4.1
       '@csstools/media-query-list-parser': 2.1.13(@csstools/css-parser-algorithms@2.7.1(@csstools/css-tokenizer@2.4.1))(@csstools/css-tokenizer@2.4.1)
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-custom-properties@13.3.12(postcss@8.5.34):
+  postcss-custom-properties@13.3.12(postcss@8.5.35):
     dependencies:
       '@csstools/cascade-layer-name-parser': 1.0.13(@csstools/css-parser-algorithms@2.7.1(@csstools/css-tokenizer@2.4.1))(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-parser-algorithms': 2.7.1(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-tokenizer': 2.4.1
-      '@csstools/utilities': 1.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/utilities': 1.0.0(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-custom-selectors@7.1.12(postcss@8.5.34):
+  postcss-custom-selectors@7.1.12(postcss@8.5.35):
     dependencies:
       '@csstools/cascade-layer-name-parser': 1.0.13(@csstools/css-parser-algorithms@2.7.1(@csstools/css-tokenizer@2.4.1))(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-parser-algorithms': 2.7.1(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-tokenizer': 2.4.1
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 6.1.4
 
-  postcss-dir-pseudo-class@7.0.2(postcss@8.5.34):
+  postcss-dir-pseudo-class@7.0.2(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 6.1.4
 
   postcss-discard-comments@8.0.1(postcss@8.5.32):
@@ -16301,62 +16313,62 @@ snapshots:
     dependencies:
       postcss: 8.5.32
 
-  postcss-double-position-gradients@4.0.4(postcss@8.5.34):
+  postcss-double-position-gradients@4.0.4(postcss@8.5.35):
     dependencies:
-      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-each@1.1.0(postcss@8.5.34):
+  postcss-each@1.1.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
-      postcss-simple-vars: 6.0.3(postcss@8.5.34)
+      postcss: 8.5.35
+      postcss-simple-vars: 6.0.3(postcss@8.5.35)
 
-  postcss-focus-visible@8.0.2(postcss@8.5.34):
+  postcss-focus-visible@8.0.2(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 6.1.4
 
-  postcss-focus-within@7.0.2(postcss@8.5.34):
+  postcss-focus-within@7.0.2(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 6.1.4
 
-  postcss-font-variant@5.0.0(postcss@8.5.34):
+  postcss-font-variant@5.0.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-gap-properties@4.0.1(postcss@8.5.34):
+  postcss-gap-properties@4.0.1(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
   postcss-html@1.8.1:
     dependencies:
       htmlparser2: 8.0.2
       js-tokens: 9.0.1
-      postcss: 8.5.34
-      postcss-safe-parser: 6.0.0(postcss@8.5.34)
+      postcss: 8.5.35
+      postcss-safe-parser: 6.0.0(postcss@8.5.35)
 
-  postcss-image-set-function@5.0.2(postcss@8.5.34):
+  postcss-image-set-function@5.0.2(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-initial@4.0.1(postcss@8.5.34):
+  postcss-initial@4.0.1(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-lab-function@5.2.3(postcss@8.5.34):
+  postcss-lab-function@5.2.3(postcss@8.5.35):
     dependencies:
       '@csstools/css-color-parser': 1.6.3(@csstools/css-parser-algorithms@2.7.1(@csstools/css-tokenizer@2.4.1))(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-parser-algorithms': 2.7.1(@csstools/css-tokenizer@2.4.1)
       '@csstools/css-tokenizer': 2.4.1
-      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  postcss-logical@6.2.0(postcss@8.5.34):
+  postcss-logical@6.2.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
   postcss-merge-longhand@8.0.1(postcss@8.5.32):
@@ -16400,15 +16412,15 @@ snapshots:
       postcss: 8.5.32
       postcss-selector-parser: 7.1.4
 
-  postcss-nested@6.2.0(postcss@8.5.34):
+  postcss-nested@6.2.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 6.1.4
 
-  postcss-nesting@11.3.0(postcss@8.5.34):
+  postcss-nesting@11.3.0(postcss@8.5.35):
     dependencies:
       '@csstools/selector-specificity': 2.2.0(postcss-selector-parser@6.1.4)
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 6.1.4
 
   postcss-normalize-charset@8.0.1(postcss@8.5.32):
@@ -16456,17 +16468,17 @@ snapshots:
       postcss: 8.5.32
       postcss-value-parser: 4.2.0
 
-  postcss-normalize@13.0.1(browserslist@4.28.5)(postcss@8.5.34):
+  postcss-normalize@13.0.1(browserslist@4.28.5)(postcss@8.5.35):
     dependencies:
       '@csstools/normalize.css': 12.1.1
       browserslist: 4.28.5
-      postcss: 8.5.34
-      postcss-browser-comments: 6.0.2(browserslist@4.28.5)(postcss@8.5.34)
+      postcss: 8.5.35
+      postcss-browser-comments: 6.0.2(browserslist@4.28.5)(postcss@8.5.35)
       sanitize.css: 13.0.0
 
-  postcss-opacity-percentage@2.0.0(postcss@8.5.34):
+  postcss-opacity-percentage@2.0.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
   postcss-ordered-values@8.0.1(postcss@8.5.32):
     dependencies:
@@ -16474,83 +16486,83 @@ snapshots:
       postcss: 8.5.32
       postcss-value-parser: 4.2.0
 
-  postcss-overflow-shorthand@4.0.1(postcss@8.5.34):
+  postcss-overflow-shorthand@4.0.1(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-page-break@3.0.4(postcss@8.5.34):
+  postcss-page-break@3.0.4(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-place@8.0.1(postcss@8.5.34):
+  postcss-place@8.0.1(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-preset-env@8.5.1(postcss@8.5.34):
+  postcss-preset-env@8.5.1(postcss@8.5.35):
     dependencies:
-      '@csstools/postcss-cascade-layers': 3.0.1(postcss@8.5.34)
-      '@csstools/postcss-color-function': 2.2.3(postcss@8.5.34)
-      '@csstools/postcss-color-mix-function': 1.0.3(postcss@8.5.34)
-      '@csstools/postcss-font-format-keywords': 2.0.2(postcss@8.5.34)
-      '@csstools/postcss-gradients-interpolation-method': 3.0.6(postcss@8.5.34)
-      '@csstools/postcss-hwb-function': 2.2.2(postcss@8.5.34)
-      '@csstools/postcss-ic-unit': 2.0.4(postcss@8.5.34)
-      '@csstools/postcss-is-pseudo-class': 3.2.1(postcss@8.5.34)
-      '@csstools/postcss-logical-float-and-clear': 1.0.1(postcss@8.5.34)
-      '@csstools/postcss-logical-resize': 1.0.1(postcss@8.5.34)
-      '@csstools/postcss-logical-viewport-units': 1.0.3(postcss@8.5.34)
-      '@csstools/postcss-media-minmax': 1.1.8(postcss@8.5.34)
-      '@csstools/postcss-media-queries-aspect-ratio-number-values': 1.0.4(postcss@8.5.34)
-      '@csstools/postcss-nested-calc': 2.0.2(postcss@8.5.34)
-      '@csstools/postcss-normalize-display-values': 2.0.1(postcss@8.5.34)
-      '@csstools/postcss-oklab-function': 2.2.3(postcss@8.5.34)
-      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.34)
-      '@csstools/postcss-relative-color-syntax': 1.0.2(postcss@8.5.34)
-      '@csstools/postcss-scope-pseudo-class': 2.0.2(postcss@8.5.34)
-      '@csstools/postcss-stepped-value-functions': 2.1.1(postcss@8.5.34)
-      '@csstools/postcss-text-decoration-shorthand': 2.2.4(postcss@8.5.34)
-      '@csstools/postcss-trigonometric-functions': 2.1.1(postcss@8.5.34)
-      '@csstools/postcss-unset-value': 2.0.1(postcss@8.5.34)
-      autoprefixer: 10.5.2(postcss@8.5.34)
+      '@csstools/postcss-cascade-layers': 3.0.1(postcss@8.5.35)
+      '@csstools/postcss-color-function': 2.2.3(postcss@8.5.35)
+      '@csstools/postcss-color-mix-function': 1.0.3(postcss@8.5.35)
+      '@csstools/postcss-font-format-keywords': 2.0.2(postcss@8.5.35)
+      '@csstools/postcss-gradients-interpolation-method': 3.0.6(postcss@8.5.35)
+      '@csstools/postcss-hwb-function': 2.2.2(postcss@8.5.35)
+      '@csstools/postcss-ic-unit': 2.0.4(postcss@8.5.35)
+      '@csstools/postcss-is-pseudo-class': 3.2.1(postcss@8.5.35)
+      '@csstools/postcss-logical-float-and-clear': 1.0.1(postcss@8.5.35)
+      '@csstools/postcss-logical-resize': 1.0.1(postcss@8.5.35)
+      '@csstools/postcss-logical-viewport-units': 1.0.3(postcss@8.5.35)
+      '@csstools/postcss-media-minmax': 1.1.8(postcss@8.5.35)
+      '@csstools/postcss-media-queries-aspect-ratio-number-values': 1.0.4(postcss@8.5.35)
+      '@csstools/postcss-nested-calc': 2.0.2(postcss@8.5.35)
+      '@csstools/postcss-normalize-display-values': 2.0.1(postcss@8.5.35)
+      '@csstools/postcss-oklab-function': 2.2.3(postcss@8.5.35)
+      '@csstools/postcss-progressive-custom-properties': 2.3.0(postcss@8.5.35)
+      '@csstools/postcss-relative-color-syntax': 1.0.2(postcss@8.5.35)
+      '@csstools/postcss-scope-pseudo-class': 2.0.2(postcss@8.5.35)
+      '@csstools/postcss-stepped-value-functions': 2.1.1(postcss@8.5.35)
+      '@csstools/postcss-text-decoration-shorthand': 2.2.4(postcss@8.5.35)
+      '@csstools/postcss-trigonometric-functions': 2.1.1(postcss@8.5.35)
+      '@csstools/postcss-unset-value': 2.0.1(postcss@8.5.35)
+      autoprefixer: 10.5.2(postcss@8.5.35)
       browserslist: 4.28.5
-      css-blank-pseudo: 5.0.2(postcss@8.5.34)
-      css-has-pseudo: 5.0.2(postcss@8.5.34)
-      css-prefers-color-scheme: 8.0.2(postcss@8.5.34)
+      css-blank-pseudo: 5.0.2(postcss@8.5.35)
+      css-has-pseudo: 5.0.2(postcss@8.5.35)
+      css-prefers-color-scheme: 8.0.2(postcss@8.5.35)
       cssdb: 7.11.2
-      postcss: 8.5.34
-      postcss-attribute-case-insensitive: 6.0.3(postcss@8.5.34)
-      postcss-clamp: 4.1.0(postcss@8.5.34)
-      postcss-color-functional-notation: 5.1.0(postcss@8.5.34)
-      postcss-color-hex-alpha: 9.0.4(postcss@8.5.34)
-      postcss-color-rebeccapurple: 8.0.2(postcss@8.5.34)
-      postcss-custom-media: 9.1.5(postcss@8.5.34)
-      postcss-custom-properties: 13.3.12(postcss@8.5.34)
-      postcss-custom-selectors: 7.1.12(postcss@8.5.34)
-      postcss-dir-pseudo-class: 7.0.2(postcss@8.5.34)
-      postcss-double-position-gradients: 4.0.4(postcss@8.5.34)
-      postcss-focus-visible: 8.0.2(postcss@8.5.34)
-      postcss-focus-within: 7.0.2(postcss@8.5.34)
-      postcss-font-variant: 5.0.0(postcss@8.5.34)
-      postcss-gap-properties: 4.0.1(postcss@8.5.34)
-      postcss-image-set-function: 5.0.2(postcss@8.5.34)
-      postcss-initial: 4.0.1(postcss@8.5.34)
-      postcss-lab-function: 5.2.3(postcss@8.5.34)
-      postcss-logical: 6.2.0(postcss@8.5.34)
-      postcss-nesting: 11.3.0(postcss@8.5.34)
-      postcss-opacity-percentage: 2.0.0(postcss@8.5.34)
-      postcss-overflow-shorthand: 4.0.1(postcss@8.5.34)
-      postcss-page-break: 3.0.4(postcss@8.5.34)
-      postcss-place: 8.0.1(postcss@8.5.34)
-      postcss-pseudo-class-any-link: 8.0.2(postcss@8.5.34)
-      postcss-replace-overflow-wrap: 4.0.0(postcss@8.5.34)
-      postcss-selector-not: 7.0.2(postcss@8.5.34)
+      postcss: 8.5.35
+      postcss-attribute-case-insensitive: 6.0.3(postcss@8.5.35)
+      postcss-clamp: 4.1.0(postcss@8.5.35)
+      postcss-color-functional-notation: 5.1.0(postcss@8.5.35)
+      postcss-color-hex-alpha: 9.0.4(postcss@8.5.35)
+      postcss-color-rebeccapurple: 8.0.2(postcss@8.5.35)
+      postcss-custom-media: 9.1.5(postcss@8.5.35)
+      postcss-custom-properties: 13.3.12(postcss@8.5.35)
+      postcss-custom-selectors: 7.1.12(postcss@8.5.35)
+      postcss-dir-pseudo-class: 7.0.2(postcss@8.5.35)
+      postcss-double-position-gradients: 4.0.4(postcss@8.5.35)
+      postcss-focus-visible: 8.0.2(postcss@8.5.35)
+      postcss-focus-within: 7.0.2(postcss@8.5.35)
+      postcss-font-variant: 5.0.0(postcss@8.5.35)
+      postcss-gap-properties: 4.0.1(postcss@8.5.35)
+      postcss-image-set-function: 5.0.2(postcss@8.5.35)
+      postcss-initial: 4.0.1(postcss@8.5.35)
+      postcss-lab-function: 5.2.3(postcss@8.5.35)
+      postcss-logical: 6.2.0(postcss@8.5.35)
+      postcss-nesting: 11.3.0(postcss@8.5.35)
+      postcss-opacity-percentage: 2.0.0(postcss@8.5.35)
+      postcss-overflow-shorthand: 4.0.1(postcss@8.5.35)
+      postcss-page-break: 3.0.4(postcss@8.5.35)
+      postcss-place: 8.0.1(postcss@8.5.35)
+      postcss-pseudo-class-any-link: 8.0.2(postcss@8.5.35)
+      postcss-replace-overflow-wrap: 4.0.0(postcss@8.5.35)
+      postcss-selector-not: 7.0.2(postcss@8.5.35)
       postcss-value-parser: 4.2.0
 
-  postcss-pseudo-class-any-link@8.0.2(postcss@8.5.34):
+  postcss-pseudo-class-any-link@8.0.2(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 6.1.4
 
   postcss-reduce-initial@8.0.1(postcss@8.5.32):
@@ -16564,21 +16576,21 @@ snapshots:
       postcss: 8.5.32
       postcss-value-parser: 4.2.0
 
-  postcss-replace-overflow-wrap@4.0.0(postcss@8.5.34):
+  postcss-replace-overflow-wrap@4.0.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-safe-parser@6.0.0(postcss@8.5.34):
+  postcss-safe-parser@6.0.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
   postcss-safe-parser@7.1.0(postcss@8.5.30):
     dependencies:
       postcss: 8.5.30
 
-  postcss-selector-not@7.0.2(postcss@8.5.34):
+  postcss-selector-not@7.0.2(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 6.1.4
 
   postcss-selector-parser@6.1.4:
@@ -16596,9 +16608,9 @@ snapshots:
       cssesc: 3.0.0
       util-deprecate: 1.0.2
 
-  postcss-simple-vars@6.0.3(postcss@8.5.34):
+  postcss-simple-vars@6.0.3(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
   postcss-svgo@8.0.1(postcss@8.5.32):
     dependencies:
@@ -16631,7 +16643,7 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.2
 
-  postcss@8.5.34:
+  postcss@8.5.35:
     dependencies:
       nanoid: 3.3.20
       picocolors: 1.1.1
@@ -17117,14 +17129,14 @@ snapshots:
       webpack: 5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.32)
     optional: true
 
-  schema-utils@4.8.7(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34)):
+  schema-utils@4.8.7(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35)):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
       ajv-formats: 3.0.1(ajv@8.20.0)
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34)
+      webpack: 5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35)
 
   scule@1.3.0: {}
 
@@ -17698,7 +17710,7 @@ snapshots:
   terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
-      acorn: 8.19.0
+      acorn: 8.19.2
       commander: 2.20.3
       source-map-support: 0.5.21
 
@@ -17927,7 +17939,7 @@ snapshots:
       - vite
       - webpack
 
-  unimport@6.3.0(esbuild@0.28.1)(oxc-parser@0.133.0)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34)):
+  unimport@6.3.0(esbuild@0.28.1)(oxc-parser@0.133.0)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35)):
     dependencies:
       acorn: 8.17.0
       escape-string-regexp: 5.0.0
@@ -17941,7 +17953,7 @@ snapshots:
       scule: 1.3.0
       strip-literal: 3.1.0
       tinyglobby: 0.2.17
-      unplugin: 3.3.0(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))
+      unplugin: 3.3.0(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))
       unplugin-utils: 0.3.2
     optionalDependencies:
       oxc-parser: 0.133.0
@@ -17994,14 +18006,14 @@ snapshots:
 
   universalify@2.0.1: {}
 
-  unplugin-formkit@0.2.13(esbuild@0.28.1)(vite@6.4.3(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.32.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34)):
+  unplugin-formkit@0.2.13(esbuild@0.28.1)(vite@6.4.3(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.32.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35)):
     dependencies:
       pathe: 1.1.2
       unplugin: 1.16.1
     optionalDependencies:
       esbuild: 0.28.1
       vite: 6.4.3(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.32.0)(terser@5.51.4)(yaml@2.9.0)
-      webpack: 5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34)
+      webpack: 5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35)
 
   unplugin-utils@0.3.2:
     dependencies:
@@ -18032,7 +18044,7 @@ snapshots:
       vite: 8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
       webpack: 5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.32)
 
-  unplugin@3.3.0(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34)):
+  unplugin@3.3.0(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       picomatch: 4.0.5
@@ -18042,7 +18054,7 @@ snapshots:
       rolldown: 1.1.5
       rollup: 4.62.2
       vite: 8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
-      webpack: 5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34)
+      webpack: 5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35)
 
   unrouting@0.1.7:
     dependencies:
@@ -18379,12 +18391,12 @@ snapshots:
     dependencies:
       vue: 3.5.39(typescript@5.9.3)
 
-  vue-loader@17.4.2(vue@3.5.39(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34)):
+  vue-loader@17.4.2(vue@3.5.39(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35)):
     dependencies:
       chalk: 4.1.2
       hash-sum: 2.0.0
       watchpack: 2.5.2
-      webpack: 5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34)
+      webpack: 5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35)
     optionalDependencies:
       vue: 3.5.39(typescript@5.9.3)
 
@@ -18431,7 +18443,7 @@ snapshots:
       - unloader
       - webpack
 
-  vue-router@5.1.0(@vue/compiler-sfc@3.5.45)(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.39(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34)):
+  vue-router@5.1.0(@vue/compiler-sfc@3.5.45)(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.39(typescript@5.9.3))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35)):
     dependencies:
       '@babel/generator': 8.0.0
       '@vue-macros/common': 3.1.2(vue@3.5.39(typescript@5.9.3))
@@ -18447,7 +18459,7 @@ snapshots:
       picomatch: 4.0.5
       scule: 1.3.0
       tinyglobby: 0.2.17
-      unplugin: 3.3.0(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))
+      unplugin: 3.3.0(esbuild@0.28.1)(rolldown@1.1.5)(rollup@4.62.2)(vite@8.1.4(@types/node@20.19.43)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))
       unplugin-utils: 0.3.2
       vue: 3.5.39(typescript@5.9.3)
       yaml: 2.9.0
@@ -18530,7 +18542,7 @@ snapshots:
 
   webidl-conversions@3.0.1: {}
 
-  webpack-sources@3.7.1: {}
+  webpack-sources@3.8.0: {}
 
   webpack-virtual-modules@0.6.2: {}
 
@@ -18541,8 +18553,8 @@ snapshots:
       '@webassemblyjs/ast': 1.14.1
       '@webassemblyjs/wasm-edit': 1.14.1
       '@webassemblyjs/wasm-parser': 1.14.1
-      acorn: 8.19.0
-      acorn-import-phases: 1.0.4(acorn@8.19.0)
+      acorn: 8.19.2
+      acorn-import-phases: 1.0.4(acorn@8.19.2)
       browserslist: 4.28.5
       chrome-trace-event: 1.0.4
       enhanced-resolve: 5.27.2
@@ -18552,12 +18564,12 @@ snapshots:
       graceful-fs: 4.2.12
       loader-runner: 4.3.2
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.16.0(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.32)(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.32))
+      minimizer-webpack-plugin: 5.16.1(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.32)(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.32))
       neo-async: 2.6.2
       schema-utils: 4.8.7(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.32))
       tapable: 2.3.6
       watchpack: 2.6.4
-      webpack-sources: 3.7.1
+      webpack-sources: 3.8.0
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
@@ -18577,15 +18589,15 @@ snapshots:
       - uglify-js
     optional: true
 
-  webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34):
+  webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35):
     dependencies:
       '@types/estree': 1.0.11
       '@types/json-schema': 7.0.15
       '@webassemblyjs/ast': 1.14.1
       '@webassemblyjs/wasm-edit': 1.14.1
       '@webassemblyjs/wasm-parser': 1.14.1
-      acorn: 8.19.0
-      acorn-import-phases: 1.0.4(acorn@8.19.0)
+      acorn: 8.19.2
+      acorn-import-phases: 1.0.4(acorn@8.19.2)
       browserslist: 4.28.5
       chrome-trace-event: 1.0.4
       enhanced-resolve: 5.27.2
@@ -18595,12 +18607,12 @@ snapshots:
       graceful-fs: 4.2.12
       loader-runner: 4.3.2
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.16.0(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34)(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))
+      minimizer-webpack-plugin: 5.16.1(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35)(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))
       neo-async: 2.6.2
-      schema-utils: 4.8.7(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.34))
+      schema-utils: 4.8.7(webpack@5.108.4(esbuild@0.28.1)(lightningcss@1.32.0)(postcss@8.5.35))
       tapable: 2.3.6
       watchpack: 2.6.4
-      webpack-sources: 3.7.1
+      webpack-sources: 3.8.0
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'

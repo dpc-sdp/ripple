@@ -1,5 +1,5 @@
-import { test, expect } from '@playwright/experimental-ct-vue'
-import DropdownWrapper from '../../playwright/DropdownWrapper.vue'
+import { test, expect } from '@playwright/test'
+import type { Default } from './RplFormDropdown.story'
 import { RplFormDropdownOptions } from '../../../ripple-ui-forms/src/components/RplFormDropdown/fixtures/sample'
 
 const baseProps = {
@@ -30,12 +30,18 @@ const clickNTimes = async (component, n: number = 13) => {
 
 test.describe(() => {
   test('mounts', async ({ mount }) => {
-    const component = await mount(DropdownWrapper, { props: baseProps })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      baseProps
+    )
     await expect(component.locator('.rpl-form-dropdown')).toBeVisible()
   })
 
   test('can be toggled open and closed', async ({ mount }) => {
-    const component = await mount(DropdownWrapper, { props: baseProps })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      baseProps
+    )
 
     await component.locator(selectors.input).click()
     await expect(component.locator(selectors.menu)).toBeVisible()
@@ -45,7 +51,10 @@ test.describe(() => {
   })
 
   test('allows for single options to be selected', async ({ mount }) => {
-    const component = await mount(DropdownWrapper, { props: baseProps })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      baseProps
+    )
 
     await component.locator(selectors.input).click()
     await component.getByRole('option', { name: 'Apple', exact: true }).click()
@@ -59,9 +68,10 @@ test.describe(() => {
   })
 
   test('allows for multiple options to be selected', async ({ mount }) => {
-    const component = await mount(DropdownWrapper, {
-      props: { ...baseProps, multiple: true }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      { ...baseProps, multiple: true }
+    )
 
     await component.locator(selectors.input).click()
     await component.getByRole('option', { name: 'Apple', exact: true }).click()
@@ -74,14 +84,17 @@ test.describe(() => {
   test('selected options are displayed in the order which they were selected', async ({
     mount
   }) => {
-    const component = await mount(DropdownWrapper, {
-      props: { ...baseProps, multiple: true }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      { ...baseProps, multiple: true }
+    )
 
     await component.locator(selectors.input).click()
     await component.getByRole('option', { name: 'Apple', exact: true }).click()
     await component.getByRole('option', { name: 'Grapes', exact: true }).click()
-    await component.getByRole('option', { name: 'Apricots', exact: true }).click()
+    await component
+      .getByRole('option', { name: 'Apricots', exact: true })
+      .click()
     await component.getByRole('option', { name: 'Orange', exact: true }).click()
 
     const inputText = await component.locator(selectors.input).innerText()
@@ -92,12 +105,15 @@ test.describe(() => {
     test.use({ viewport: { width: 960, height: 680 } })
 
     test('displays correct count at 960px', async ({ mount }) => {
-      const component = await mount(DropdownWrapper, {
-        props: { ...baseProps, multiple: true }
-      })
+      const component = await mount<typeof Default>(
+        'ripple-ui-forms/RplFormDropdown/Default',
+        { ...baseProps, multiple: true }
+      )
 
       await clickNTimes(component)
-      await expect(component.locator(selectors.moreLabel)).toContainText('+3 more')
+      await expect(component.locator(selectors.moreLabel)).toContainText(
+        '+3 more'
+      )
     })
   })
 
@@ -105,12 +121,15 @@ test.describe(() => {
     test.use({ viewport: { width: 746, height: 680 } })
 
     test('displays correct count at 746px', async ({ mount }) => {
-      const component = await mount(DropdownWrapper, {
-        props: { ...baseProps, multiple: true }
-      })
+      const component = await mount<typeof Default>(
+        'ripple-ui-forms/RplFormDropdown/Default',
+        { ...baseProps, multiple: true }
+      )
 
       await clickNTimes(component)
-      await expect(component.locator(selectors.moreLabel)).toContainText('+5 more')
+      await expect(component.locator(selectors.moreLabel)).toContainText(
+        '+5 more'
+      )
     })
   })
 
@@ -118,12 +137,15 @@ test.describe(() => {
     test.use({ viewport: { width: 480, height: 680 } })
 
     test('displays correct count at 480px', async ({ mount }) => {
-      const component = await mount(DropdownWrapper, {
-        props: { ...baseProps, multiple: true }
-      })
+      const component = await mount<typeof Default>(
+        'ripple-ui-forms/RplFormDropdown/Default',
+        { ...baseProps, multiple: true }
+      )
 
       await clickNTimes(component)
-      await expect(component.locator(selectors.moreLabel)).toContainText('+9 more')
+      await expect(component.locator(selectors.moreLabel)).toContainText(
+        '+9 more'
+      )
     })
   })
 
@@ -131,17 +153,26 @@ test.describe(() => {
     test.use({ viewport: { width: 370, height: 680 } })
 
     test('displays correct count at 370px', async ({ mount }) => {
-      const component = await mount(DropdownWrapper, {
-        props: { ...baseProps, multiple: true }
-      })
+      const component = await mount<typeof Default>(
+        'ripple-ui-forms/RplFormDropdown/Default',
+        { ...baseProps, multiple: true }
+      )
 
       await clickNTimes(component)
-      await expect(component.locator(selectors.moreLabel)).toContainText('+10 more')
+      await expect(component.locator(selectors.moreLabel)).toContainText(
+        '+10 more'
+      )
     })
   })
 
-  test('can be "searched" by typing from the input', async ({ mount, page }) => {
-    const component = await mount(DropdownWrapper, { props: baseProps })
+  test('can be "searched" by typing from the input', async ({
+    mount,
+    page
+  }) => {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      baseProps
+    )
 
     await component.locator(selectors.input).focus()
     await page.keyboard.type('b')
@@ -152,8 +183,14 @@ test.describe(() => {
     await expect(page.locator(':focus')).toContainText('Blueberries')
   })
 
-  test('can be "searched" by typing from an option', async ({ mount, page }) => {
-    const component = await mount(DropdownWrapper, { props: baseProps })
+  test('can be "searched" by typing from an option', async ({
+    mount,
+    page
+  }) => {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      baseProps
+    )
 
     await component.locator(selectors.input).click()
     await component.locator(selectors.option).first().focus()
@@ -169,7 +206,10 @@ test.describe(() => {
     mount,
     page
   }) => {
-    const component = await mount(DropdownWrapper, { props: baseProps })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      baseProps
+    )
 
     await component.locator(selectors.input).focus()
     await page.keyboard.type('a')
@@ -189,7 +229,10 @@ test.describe(() => {
   })
 
   test('can be navigated using the keyboard', async ({ mount, page }) => {
-    const component = await mount(DropdownWrapper, { props: baseProps })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      baseProps
+    )
 
     const input = component.locator(selectors.input)
     await input.focus()
@@ -217,9 +260,10 @@ test.describe(() => {
 
   /* Searchable dropdowns (single) */
   test('single select can be searched', async ({ mount, page }) => {
-    const component = await mount(DropdownWrapper, {
-      props: { ...baseProps, searchable: true }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      { ...baseProps, searchable: true }
+    )
 
     await component.locator(selectors.input).click()
 
@@ -243,9 +287,10 @@ test.describe(() => {
   test('selecting a single option populates the search input', async ({
     mount
   }) => {
-    const component = await mount(DropdownWrapper, {
-      props: { ...baseProps, searchable: true }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      { ...baseProps, searchable: true }
+    )
 
     await component.locator(selectors.input).click()
     await component.getByRole('option', { name: 'Orange', exact: true }).click()
@@ -264,9 +309,10 @@ test.describe(() => {
   test('a partially cleared selected input with be restored when dropdown is closed', async ({
     mount
   }) => {
-    const component = await mount(DropdownWrapper, {
-      props: { ...baseProps, searchable: true }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      { ...baseProps, searchable: true }
+    )
 
     await component.locator(selectors.input).click()
     await component.getByRole('option', { name: 'Lemon', exact: true }).click()
@@ -298,9 +344,10 @@ test.describe(() => {
   test('a completely cleared selected input will remove the selected value', async ({
     mount
   }) => {
-    const component = await mount(DropdownWrapper, {
-      props: { ...baseProps, searchable: true }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      { ...baseProps, searchable: true }
+    )
 
     await component.locator(selectors.input).click()
     await component.getByRole('option', { name: 'Lemon', exact: true }).click()
@@ -315,23 +362,27 @@ test.describe(() => {
   })
 
   test('a no results message is displayed', async ({ mount, page }) => {
-    const component = await mount(DropdownWrapper, {
-      props: { ...baseProps, searchable: true }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      { ...baseProps, searchable: true }
+    )
 
     const input = component.locator(selectors.input)
     await input.focus()
     await page.keyboard.type('...')
-    await expect(component.locator(selectors.menu)).toContainText('No results found')
+    await expect(component.locator(selectors.menu)).toContainText(
+      'No results found'
+    )
   })
 
   test('a single matching result will be auto selected on enter', async ({
     mount,
     page
   }) => {
-    const component = await mount(DropdownWrapper, {
-      props: { ...baseProps, searchable: true }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      { ...baseProps, searchable: true }
+    )
 
     await component.locator(selectors.input).click()
     await page.keyboard.type('pea')
@@ -343,9 +394,10 @@ test.describe(() => {
     mount,
     page
   }) => {
-    const component = await mount(DropdownWrapper, {
-      props: { ...baseProps, searchable: true }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      { ...baseProps, searchable: true }
+    )
 
     const input = component.locator(selectors.input)
     await input.focus()
@@ -368,9 +420,10 @@ test.describe(() => {
 
   /* Searchable dropdowns (multi) */
   test('multi select can be searched', async ({ mount, page }) => {
-    const component = await mount(DropdownWrapper, {
-      props: { ...baseProps, multiple: true, searchable: true }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      { ...baseProps, multiple: true, searchable: true }
+    )
 
     await component.locator(selectors.input).click()
 
@@ -390,8 +443,12 @@ test.describe(() => {
       await options.nth(i).click()
     }
 
-    await expect(component.locator(selectors.tagItem).filter({ hasText: 'Blueberries' })).toBeVisible()
-    await expect(component.locator(selectors.tagItem).filter({ hasText: 'Strawberry' })).toBeVisible()
+    await expect(
+      component.locator(selectors.tagItem).filter({ hasText: 'Blueberries' })
+    ).toBeVisible()
+    await expect(
+      component.locator(selectors.tagItem).filter({ hasText: 'Strawberry' })
+    ).toBeVisible()
     await expect(search).toHaveValue('be')
 
     await component.locator(selectors.toggle).click()
@@ -403,41 +460,44 @@ test.describe(() => {
     test.use({ viewport: { width: 480, height: 680 } })
 
     test('populates the tag list', async ({ mount }) => {
-      const component = await mount(DropdownWrapper, {
-        props: { ...baseProps, multiple: true, searchable: true }
-      })
+      const component = await mount<typeof Default>(
+        'ripple-ui-forms/RplFormDropdown/Default',
+        { ...baseProps, multiple: true, searchable: true }
+      )
 
-    const selection = [
-      'Apple',
-      'Banana',
-      'Orange',
-      'Blueberries',
-      'Peach',
-      'Lemon'
-    ]
+      const selection = [
+        'Apple',
+        'Banana',
+        'Orange',
+        'Blueberries',
+        'Peach',
+        'Lemon'
+      ]
 
-    await component.locator(selectors.input).click()
+      await component.locator(selectors.input).click()
 
-    for (const item of selection) {
-      await component.getByRole('option', { name: item, exact: true }).click()
-    }
+      for (const item of selection) {
+        await component.getByRole('option', { name: item, exact: true }).click()
+      }
 
-    // The search input should remain visible
-    const searchEl = component.locator(selectors.search)
-    const box = await searchEl.boundingBox()
-    expect(box).not.toBeNull()
-    if (box) {
-      const isVisible =
-        box.y >= 0 &&
-        box.x >= 0 &&
-        box.y + box.height <= 680 &&
-        box.x + box.width <= 480
-      expect(isVisible).toBe(true)
-    }
+      // The search input should remain visible
+      const searchEl = component.locator(selectors.search)
+      const box = await searchEl.boundingBox()
+      expect(box).not.toBeNull()
+      if (box) {
+        const isVisible =
+          box.y >= 0 &&
+          box.x >= 0 &&
+          box.y + box.height <= 680 &&
+          box.x + box.width <= 480
+        expect(isVisible).toBe(true)
+      }
 
       // The full tag list is displayed while the dropdown is open
       for (const item of selection) {
-        await expect(component.locator(selectors.tagItem).filter({ hasText: item })).toBeVisible()
+        await expect(
+          component.locator(selectors.tagItem).filter({ hasText: item })
+        ).toBeVisible()
       }
     })
   })
@@ -446,9 +506,10 @@ test.describe(() => {
     mount,
     page
   }) => {
-    const component = await mount(DropdownWrapper, {
-      props: { ...baseProps, multiple: true, searchable: true }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      { ...baseProps, multiple: true, searchable: true }
+    )
 
     await component.locator(selectors.input).click()
     await page.keyboard.type('Gra')
@@ -461,19 +522,31 @@ test.describe(() => {
     mount,
     page
   }) => {
-    const component = await mount(DropdownWrapper, {
-      props: { ...baseProps, multiple: true, searchable: true, clearSearchOnSelect: true }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      {
+        ...baseProps,
+        multiple: true,
+        searchable: true,
+        clearSearchOnSelect: true
+      }
+    )
 
     await component.locator(selectors.input).click()
     await page.keyboard.type('an')
     await component.getByRole('option', { name: 'Orange', exact: true }).click()
-    await expect(component.locator(selectors.tagItem).filter({ hasText: 'Orange' })).toBeVisible()
+    await expect(
+      component.locator(selectors.tagItem).filter({ hasText: 'Orange' })
+    ).toBeVisible()
     await expect(component.locator(selectors.search)).toHaveValue('')
 
     await page.keyboard.type('be')
-    await component.getByRole('option', { name: 'Blueberries', exact: true }).click()
-    await expect(component.locator(selectors.tagItem).filter({ hasText: 'Blueberries' })).toBeVisible()
+    await component
+      .getByRole('option', { name: 'Blueberries', exact: true })
+      .click()
+    await expect(
+      component.locator(selectors.tagItem).filter({ hasText: 'Blueberries' })
+    ).toBeVisible()
     await expect(component.locator(selectors.search)).toHaveValue('')
   })
 
@@ -481,8 +554,9 @@ test.describe(() => {
     test.use({ viewport: { width: 960, height: 680 } })
 
     test('displays correct tag count', async ({ mount }) => {
-      const component = await mount(DropdownWrapper, {
-        props: {
+      const component = await mount<typeof Default>(
+        'ripple-ui-forms/RplFormDropdown/Default',
+        {
           ...baseProps,
           multiple: true,
           searchable: true,
@@ -495,7 +569,7 @@ test.describe(() => {
             ...RplFormDropdownOptions
           ]
         }
-      })
+      )
 
       await component.locator(selectors.input).click()
       const allOptions = component.locator(selectors.option)
@@ -505,7 +579,9 @@ test.describe(() => {
       }
       await component.locator(selectors.toggle).click()
 
-      await expect(component.locator(selectors.moreLabel)).toContainText('+8 more')
+      await expect(component.locator(selectors.moreLabel)).toContainText(
+        '+8 more'
+      )
     })
   })
 
@@ -513,8 +589,9 @@ test.describe(() => {
     test.use({ viewport: { width: 746, height: 680 } })
 
     test('displays correct tag count', async ({ mount }) => {
-      const component = await mount(DropdownWrapper, {
-        props: {
+      const component = await mount<typeof Default>(
+        'ripple-ui-forms/RplFormDropdown/Default',
+        {
           ...baseProps,
           multiple: true,
           searchable: true,
@@ -527,7 +604,7 @@ test.describe(() => {
             ...RplFormDropdownOptions
           ]
         }
-      })
+      )
 
       await component.locator(selectors.input).click()
       const allOptions = component.locator(selectors.option)
@@ -537,7 +614,9 @@ test.describe(() => {
       }
       await component.locator(selectors.toggle).click()
 
-      await expect(component.locator(selectors.moreLabel)).toContainText('+10 more')
+      await expect(component.locator(selectors.moreLabel)).toContainText(
+        '+10 more'
+      )
     })
   })
 
@@ -545,8 +624,9 @@ test.describe(() => {
     test.use({ viewport: { width: 480, height: 680 } })
 
     test('displays correct tag count', async ({ mount }) => {
-      const component = await mount(DropdownWrapper, {
-        props: {
+      const component = await mount<typeof Default>(
+        'ripple-ui-forms/RplFormDropdown/Default',
+        {
           ...baseProps,
           multiple: true,
           searchable: true,
@@ -559,7 +639,7 @@ test.describe(() => {
             ...RplFormDropdownOptions
           ]
         }
-      })
+      )
 
       await component.locator(selectors.input).click()
       const allOptions = component.locator(selectors.option)
@@ -569,7 +649,9 @@ test.describe(() => {
       }
       await component.locator(selectors.toggle).click()
 
-      await expect(component.locator(selectors.moreLabel)).toContainText('+13 more')
+      await expect(component.locator(selectors.moreLabel)).toContainText(
+        '+13 more'
+      )
     })
   })
 
@@ -577,8 +659,9 @@ test.describe(() => {
     test.use({ viewport: { width: 370, height: 680 } })
 
     test('displays correct tag count', async ({ mount }) => {
-      const component = await mount(DropdownWrapper, {
-        props: {
+      const component = await mount<typeof Default>(
+        'ripple-ui-forms/RplFormDropdown/Default',
+        {
           ...baseProps,
           multiple: true,
           searchable: true,
@@ -591,7 +674,7 @@ test.describe(() => {
             ...RplFormDropdownOptions
           ]
         }
-      })
+      )
 
       await component.locator(selectors.input).click()
       const allOptions = component.locator(selectors.option)
@@ -601,14 +684,17 @@ test.describe(() => {
       }
       await component.locator(selectors.toggle).click()
 
-      await expect(component.locator(selectors.moreLabel)).toContainText('14 items')
+      await expect(component.locator(selectors.moreLabel)).toContainText(
+        '14 items'
+      )
     })
   })
 
   test('options can be managed via the tag list', async ({ mount }) => {
-    const component = await mount(DropdownWrapper, {
-      props: { ...baseProps, multiple: true, searchable: true }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      { ...baseProps, multiple: true, searchable: true }
+    )
 
     const selection = ['Apple', 'Banana', 'Orange', 'Peach']
 
@@ -623,12 +709,20 @@ test.describe(() => {
     await expect(component.locator(selectors.tagItem)).toHaveCount(4)
 
     for (const item of selection) {
-      await expect(component.locator(selectors.tagItem).filter({ hasText: item })).toBeVisible()
+      await expect(
+        component.locator(selectors.tagItem).filter({ hasText: item })
+      ).toBeVisible()
     }
 
     // Remove some options
-    await component.locator(selectors.tagItem).filter({ hasText: 'Banana' }).click()
-    await component.locator(selectors.tagItem).filter({ hasText: 'Orange' }).click()
+    await component
+      .locator(selectors.tagItem)
+      .filter({ hasText: 'Banana' })
+      .click()
+    await component
+      .locator(selectors.tagItem)
+      .filter({ hasText: 'Orange' })
+      .click()
 
     const remainingTags = component.locator(selectors.tagItem)
     const tagText = await remainingTags.allTextContents()
@@ -637,8 +731,14 @@ test.describe(() => {
     expect(tagText.join()).toContain('Apple')
     expect(tagText.join()).toContain('Peach')
 
-    await component.locator(selectors.tagItem).filter({ hasText: 'Apple' }).click()
-    await component.locator(selectors.tagItem).filter({ hasText: 'Peach' }).click()
+    await component
+      .locator(selectors.tagItem)
+      .filter({ hasText: 'Apple' })
+      .click()
+    await component
+      .locator(selectors.tagItem)
+      .filter({ hasText: 'Peach' })
+      .click()
 
     await expect(component.locator(selectors.input)).toContainText('Select')
   })
@@ -647,9 +747,10 @@ test.describe(() => {
     mount,
     page
   }) => {
-    const component = await mount(DropdownWrapper, {
-      props: { ...baseProps, searchable: true, multiple: true }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      { ...baseProps, searchable: true, multiple: true }
+    )
 
     await component.locator(selectors.input).click()
     await component.locator(selectors.option).nth(0).click()
@@ -670,9 +771,10 @@ test.describe(() => {
     mount,
     page
   }) => {
-    const component = await mount(DropdownWrapper, {
-      props: { ...baseProps, searchable: true, multiple: true }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormDropdown/Default',
+      { ...baseProps, searchable: true, multiple: true }
+    )
 
     const input = component.locator(selectors.input)
     await input.focus()

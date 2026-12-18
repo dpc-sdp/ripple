@@ -37,7 +37,8 @@
 </template>
 <script setup lang="ts">
 import { computed } from 'vue'
-import { rplEventPayload, useRippleEvent } from '@dpc-sdp/ripple-ui-core'
+import type { rplEventPayload } from '@dpc-sdp/ripple-ui-core'
+import { useRippleEvent } from '@dpc-sdp/ripple-ui-core'
 
 interface Props {
   el?: string

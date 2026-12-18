@@ -13,11 +13,17 @@ import Fill from 'ol/style/Fill'
 import Stroke from 'ol/style/Stroke'
 import markerIconDefaultSrc from './../feature-pin/icon-pin.svg?url'
 import { Style, Text } from 'ol/style'
-import { inject, nextTick, onMounted, Ref, ref, watch } from 'vue'
-import { Feature, Map } from 'ol'
+import type { Ref } from 'vue'
+import { inject, nextTick, onMounted, ref, watch } from 'vue'
+import type { Feature, Map } from 'ol'
+import type { IRplMapFeature } from '../../types'
 
 interface Props {
-  pinStyle: Function
+  pinStyle: (
+    feature: IRplMapFeature,
+    icon?: typeof Icon,
+    markerIconDefaultSrc?: string
+  ) => string | Icon
 }
 
 const props = withDefaults(defineProps<Props>(), {})
@@ -101,9 +107,9 @@ const setClusterStyle = (
 
 const overrideStyleFunction = (feature, style) => {
   const clusteredFeatures = feature.get('features')
-  const size = clusteredFeatures.length
+  const size = clusteredFeatures?.length
 
-  if (clusteredFeatures && clusteredFeatures.length > 1) {
+  if (clusteredFeatures && clusteredFeatures?.length > 1) {
     setClusterStyle(style, {
       clusterSize: size,
       clusteredFeatures

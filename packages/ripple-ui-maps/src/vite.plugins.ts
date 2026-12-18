@@ -1,5 +1,5 @@
-/* eslint-disable @typescript-eslint/ban-ts-comment */
 import svgLoader from 'vite-svg-loader'
+
 export default [
   svgLoader({
     defaultImport: 'raw',

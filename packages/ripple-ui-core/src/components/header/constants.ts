@@ -1,5 +1,5 @@
-import { IRplListItemArray } from '../list/constants'
-import { RplLink } from '../../lib/constants'
+import type { IRplListItemArray } from '../list/constants'
+import type { RplLink } from '../../lib/constants'
 
 export const RplHeaderThemes = ['default', 'reverse', 'neutral'] as const
 

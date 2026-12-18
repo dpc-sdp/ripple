@@ -12,13 +12,13 @@
 <script setup lang="ts">
 import { GeoJSON } from 'ol/format'
 import { Style, Fill, Stroke } from 'ol/style'
-import { IRplMapInstance } from '../../../types'
+import type { IRplMapInstance } from '../../../types'
 import { computed, inject, onMounted, nextTick } from 'vue'
 import type { Map } from 'ol'
 import type VectorLayer from 'ol/layer/Vector'
 import type { Vector } from 'ol/source'
 interface Props {
-  results: any[]
+  results?: any[]
   lineColor?: string | number[]
   fillColor?: string | number[]
   areaDataKey?: string

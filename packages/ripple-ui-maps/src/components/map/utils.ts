@@ -1,9 +1,10 @@
-import { boundingExtent, Extent } from 'ol/extent.js'
+import type { Extent } from 'ol/extent.js'
+import { boundingExtent } from 'ol/extent.js'
 import { transform, transformExtent } from 'ol/proj.js'
 import { getDistance } from 'ol/sphere.js'
 import { inAndOut } from 'ol/easing.js'
-import Map from 'ol/Map.js'
-import { MapDeadSpace } from '../../types'
+import type Map from 'ol/Map.js'
+import type { MapDeadSpace } from '../../types'
 
 export const haversineDistance = (coord1, coord2) => getDistance(coord1, coord2)
 

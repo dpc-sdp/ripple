@@ -1,5 +1,5 @@
-import { test, expect } from '@playwright/experimental-ct-vue'
-import FileUploadWrapper from '../../playwright/FileUploadWrapper.vue'
+import { test, expect } from '@playwright/test'
+import type { Default } from './RplFormFile.story'
 
 interface TestFile {
   name: string
@@ -39,30 +39,36 @@ test.describe(() => {
   test.use({ viewport: { width: 769, height: 680 } })
 
   test('should be disabled when disabled prop is true', async ({ mount }) => {
-    const component = await mount(FileUploadWrapper, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps,
         disabled: true
       } as any
-    })
+    )
 
     const input = component.locator(selectors.input)
     await expect(input).toBeDisabled()
   })
 
   test('allows a single file by default', async ({ mount }) => {
-    const component = await mount(FileUploadWrapper, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps
       } as any
-    })
+    )
 
     const input = component.locator(selectors.input)
     await expect(input).not.toHaveAttribute('multiple')
 
     // Select first file
     await input.setInputFiles([
-      { name: 'test1.txt', mimeType: 'text/plain', buffer: Buffer.from('test content 1') }
+      {
+        name: 'test1.txt',
+        mimeType: 'text/plain',
+        buffer: Buffer.from('test content 1')
+      }
     ])
 
     let items = component.locator(selectors.items)
@@ -86,33 +92,41 @@ test.describe(() => {
   })
 
   test('choosing a single file will replace the first', async ({ mount }) => {
-    const component = await mount(FileUploadWrapper, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps
       } as any
-    })
+    )
 
     const input = component.locator(selectors.input)
     await expect(input).not.toHaveAttribute('multiple')
 
     // Select first file
-    await input.setInputFiles([file('test1.txt', 'text/plain', 'test content 1')])
+    await input.setInputFiles([
+      file('test1.txt', 'text/plain', 'test content 1')
+    ])
 
     let items = component.locator(selectors.items)
     await expect(items).toHaveCount(1)
     await expect(items).toContainText('test1.txt')
 
     // Select second file - should replace the first
-    await input.setInputFiles([file('test2.txt', 'text/plain', 'test content 2')])
+    await input.setInputFiles([
+      file('test2.txt', 'text/plain', 'test content 2')
+    ])
 
     items = component.locator(selectors.items)
     await expect(items).toHaveCount(1)
     await expect(items).toContainText('test2.txt')
   })
 
-  test('limit allowed file types to allowedTypes using mimeType and extension', async ({ mount }) => {
-    const component = await mount(FileUploadWrapper, {
-      props: {
+  test('limit allowed file types to allowedTypes using mimeType and extension', async ({
+    mount
+  }) => {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps,
         multiple: true,
         allowedTypes: {
@@ -120,10 +134,13 @@ test.describe(() => {
           extension: 'jpg,png'
         }
       } as any
-    })
+    )
 
     const input = component.locator(selectors.input)
-    await expect(input).toHaveAttribute('accept', 'image/jpeg,image/png,.jpg,.png')
+    await expect(input).toHaveAttribute(
+      'accept',
+      'image/jpeg,image/png,.jpg,.png'
+    )
 
     const requirements = component.locator(selectors.requirements)
     await expect(requirements).toContainText('Accepted file types: JPG or PNG')
@@ -140,24 +157,31 @@ test.describe(() => {
     await expect(firstItem).toHaveAttribute('data-status', 'success')
 
     const secondItem = items.filter({ hasText: 'Test 2.txt' })
-    await expect(secondItem).toContainText('The selected file must be a JPG or PNG')
+    await expect(secondItem).toContainText(
+      'The selected file must be a JPG or PNG'
+    )
     await expect(secondItem).toHaveAttribute('data-status', 'invalid')
   })
 
-  test('limit allowed file types to allowedTypes using only extension', async ({ mount }) => {
-    const component = await mount(FileUploadWrapper, {
-      props: {
+  test('limit allowed file types to allowedTypes using only extension', async ({
+    mount
+  }) => {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps,
         multiple: true,
         allowedTypes: { extension: 'jpg,png,gif' }
       } as any
-    })
+    )
 
     const input = component.locator(selectors.input)
     await expect(input).toHaveAttribute('accept', '.jpg,.png,.gif')
 
     const requirements = component.locator(selectors.requirements)
-    await expect(requirements).toContainText('Accepted file types: JPG, PNG or GIF')
+    await expect(requirements).toContainText(
+      'Accepted file types: JPG, PNG or GIF'
+    )
 
     await input.setInputFiles([
       file('Test 1.png', 'image/png'),
@@ -185,23 +209,25 @@ test.describe(() => {
   })
 
   test('allows customisation of the placeholder text', async ({ mount }) => {
-    const component = await mount(FileUploadWrapper, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps,
         placeholder: 'Drop it!'
       } as any
-    })
+    )
 
     const dropzone = component.locator(selectors.dropzone)
     await expect(dropzone).toContainText('Drop it!')
   })
 
   test('files can be uploaded on click', async ({ mount }) => {
-    const component = await mount(FileUploadWrapper, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps
       } as any
-    })
+    )
 
     const input = component.locator(selectors.input)
     await input.setInputFiles([file('Input.txt')])
@@ -215,16 +241,21 @@ test.describe(() => {
   })
 
   test('files to be uploaded with drag and drop', async ({ mount }) => {
-    const component = await mount(FileUploadWrapper, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps,
         multiple: true
       } as any
-    })
+    )
 
     const input = component.locator(selectors.input)
     await input.setInputFiles(
-      [file('Drop.txt'), file('Another Drop.txt'), file('Yet Another Drop.txt')],
+      [
+        file('Drop.txt'),
+        file('Another Drop.txt'),
+        file('Yet Another Drop.txt')
+      ],
       { noWaitAfter: true }
     )
 
@@ -233,17 +264,28 @@ test.describe(() => {
 
     const first = items.filter({ hasText: 'Drop.txt' }).nth(0)
     await expect(first).toHaveAttribute('data-status', 'success')
-    await expect(component.getByText('Another Drop.txt', { exact: true }).locator('../../..')).toHaveAttribute('data-status', 'success')
-    await expect(component.getByText('Yet Another Drop.txt', { exact: true }).locator('../../..')).toHaveAttribute('data-status', 'success')
+    await expect(
+      component
+        .getByText('Another Drop.txt', { exact: true })
+        .locator('../../..')
+    ).toHaveAttribute('data-status', 'success')
+    await expect(
+      component
+        .getByText('Yet Another Drop.txt', { exact: true })
+        .locator('../../..')
+    ).toHaveAttribute('data-status', 'success')
   })
 
-  test('displays an error message next to the individual file when upload fails', async ({ mount }) => {
-    const component = await mount(FileUploadWrapper, {
-      props: {
+  test('displays an error message next to the individual file when upload fails', async ({
+    mount
+  }) => {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps,
         status: 'error'
       } as any
-    })
+    )
 
     const input = component.locator(selectors.input)
     await input.setInputFiles([file('Error.txt')])
@@ -253,9 +295,12 @@ test.describe(() => {
     await expect(item).toHaveAttribute('data-status', 'error')
   })
 
-  test("displays an error message next to the individual file when it's invalid", async ({ mount }) => {
-    const component = await mount(FileUploadWrapper, {
-      props: {
+  test("displays an error message next to the individual file when it's invalid", async ({
+    mount
+  }) => {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps,
         allowedTypes: {
           mimeType: 'image/png',
@@ -263,7 +308,7 @@ test.describe(() => {
         },
         status: 'error'
       } as any
-    })
+    )
 
     const input = component.locator(selectors.input)
     await input.setInputFiles([file('Test.txt')])
@@ -272,13 +317,16 @@ test.describe(() => {
     await expect(item).toContainText('The selected file must be a PNG')
   })
 
-  test('shows an error when trying to upload more files than maxFiles', async ({ mount }) => {
-    const component = await mount(FileUploadWrapper, {
-      props: {
+  test('shows an error when trying to upload more files than maxFiles', async ({
+    mount
+  }) => {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps,
         maxFiles: 2
       } as any
-    })
+    )
 
     const input = component.locator(selectors.input)
     await expect(input).toHaveAttribute('multiple')
@@ -310,12 +358,13 @@ test.describe(() => {
   })
 
   test('shows file size validation error', async ({ mount }) => {
-    const component = await mount(FileUploadWrapper, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps,
         maxSize: 0.001
       } as any
-    })
+    )
 
     const input = component.locator(selectors.input)
 
@@ -324,7 +373,9 @@ test.describe(() => {
       () => 'Some test content that is larger than 0.001MB'
     ).join(',')
 
-    await input.setInputFiles([file('Large-file.txt', 'text/plain', largeContent)])
+    await input.setInputFiles([
+      file('Large-file.txt', 'text/plain', largeContent)
+    ])
 
     const item = component.locator(selectors.items).first()
     await expect(item).toContainText('The selected file must be smaller')
@@ -333,12 +384,13 @@ test.describe(() => {
   // Playwright can't serialise function params from the spec, so the scenario
   // can be found in the wrapper component code as 'progress-bar'
   test('displays a progress bar while uploading', async ({ mount }) => {
-    const component = await mount(FileUploadWrapper, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps,
         customScenario: 'progress-bar'
       } as any
-    })
+    )
 
     const input = component.locator(selectors.input)
     await input.setInputFiles([file('Test.txt')])
@@ -354,7 +406,10 @@ test.describe(() => {
       status: 'error'
     } as any
 
-    let component = await mount(FileUploadWrapper, { props })
+    let component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      props
+    )
 
     await component.locator(selectors.input).setInputFiles([file('File-1.txt')])
 
@@ -363,28 +418,24 @@ test.describe(() => {
 
     await component.locator(selectors.itemRetry('File-1.txt')).click()
     props.status = 'success'
-    component = await mount(FileUploadWrapper, { props })
+    component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      props
+    )
     await component.locator(selectors.input).setInputFiles([file('File-1.txt')])
 
     await expect(item).toHaveAttribute('data-status', 'success')
   })
 
   test('allows users to removing successful files', async ({ mount }) => {
-    const onChangeCalls: any[] = []
-
-    const component = await mount(FileUploadWrapper, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps,
         value: null,
-        multiple: true,
-        onChange: (files: any) => onChangeCalls.push(files),
-        mockUpload: async (
-          file: File,
-          options: { id: string; fieldId: string; formId: string },
-          // onUpdate: (complete: number | boolean) => void
-        ) => ({ id: options.id, status: 'success' as const })
+        multiple: true
       } as any
-    })
+    )
 
     const input = component.locator(selectors.input)
     await input.setInputFiles([file('Test-1.txt'), file('Test-2.txt')])
@@ -406,9 +457,12 @@ test.describe(() => {
     await expect(items).toHaveCount(0)
   })
 
-  test('allows users to upload, remove, retry and mix actions', async ({ mount }) => {
-    const component = await mount(FileUploadWrapper, {
-      props: {
+  test('allows users to upload, remove, retry and mix actions', async ({
+    mount
+  }) => {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps,
         multiple: true,
         allowedTypes: {
@@ -416,7 +470,7 @@ test.describe(() => {
           extension: 'png'
         }
       } as any
-    })
+    )
 
     const input = component.locator(selectors.input)
     await input.setInputFiles([
@@ -467,8 +521,9 @@ test.describe(() => {
   })
 
   test('emits the onChange event with successful files', async ({ mount }) => {
-    const component = await mount(FileUploadWrapper, {
-      props: {
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps,
         multiple: true,
         allowedTypes: {
@@ -476,7 +531,7 @@ test.describe(() => {
           extension: 'pdf'
         }
       } as any
-    })
+    )
 
     const input = component.locator(selectors.input)
     await input.setInputFiles([file('Test-1.pdf'), file('Test-2.txt')])
@@ -500,12 +555,13 @@ test.describe(() => {
   })
 
   test('clears the display when the value prop is reset', async ({ mount }) => {
-    let component = await mount(FileUploadWrapper, {
-      props: {
+    let component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps,
         multiple: true
       } as any
-    })
+    )
 
     const input = component.locator(selectors.input)
     await input.setInputFiles([file('Test-1.txt'), file('Test-2.txt')])
@@ -513,20 +569,24 @@ test.describe(() => {
     let items = component.locator(selectors.items)
     await expect(items).toHaveCount(2)
 
-    component = await mount(FileUploadWrapper, {
-      props: {
+    component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps,
         multiple: true
       } as any
-    })
+    )
 
     items = component.locator(selectors.items)
     await expect(items).toHaveCount(0)
   })
 
-  test('updates the internal files list when the value prop changes', async ({ mount }) => {
-    let component = await mount(FileUploadWrapper, {
-      props: {
+  test('updates the internal files list when the value prop changes', async ({
+    mount
+  }) => {
+    let component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps,
         value: [
           {
@@ -542,7 +602,7 @@ test.describe(() => {
         ],
         multiple: true
       } as any
-    })
+    )
 
     let items = component.locator(selectors.items)
     await expect(items).toHaveCount(1)
@@ -554,8 +614,9 @@ test.describe(() => {
     await expect(items).toHaveCount(3)
 
     // Test prop change - remount with different value
-    component = await mount(FileUploadWrapper, {
-      props: {
+    component = await mount<typeof Default>(
+      'ripple-ui-forms/RplFormFile/Default',
+      {
         ...baseProps,
         value: [
           {
@@ -571,11 +632,10 @@ test.describe(() => {
         ],
         multiple: true
       }
-    })
+    )
 
     items = component.locator(selectors.items)
     await expect(items).toHaveCount(1)
     await expect(items.filter({ hasText: 'Test-4.jpg' })).toBeVisible()
   })
-
 })

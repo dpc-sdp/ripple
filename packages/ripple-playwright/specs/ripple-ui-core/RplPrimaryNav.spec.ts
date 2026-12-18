@@ -1,5 +1,5 @@
-import { test, expect } from '@playwright/experimental-ct-vue'
-import RplPrimaryNav from '../../../ripple-ui-core/src/components/primary-nav/RplPrimaryNav.vue'
+import { test, expect } from '@playwright/test'
+import type { Default } from './RplPrimaryNav.story'
 import { RplPrimaryNavItems } from './fixtures/primary-nav'
 
 const props = {
@@ -12,15 +12,21 @@ const props = {
 
 test.describe(() => {
   test('mounts', async ({ mount }) => {
-    const component = await mount(RplPrimaryNav, { props })
-    await expect(component).toBeAttached()
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplPrimaryNav/Default',
+      props
+    )
+    await expect(component.locator('.rpl-primary-nav')).toBeAttached()
   })
 
   test.describe('Mobile', () => {
     test.use({ viewport: { width: 576, height: 1000 } })
 
     test('toggles menu when menu button is clicked', async ({ mount }) => {
-      const component = await mount(RplPrimaryNav, { props })
+      const component = await mount<typeof Default>(
+        'ripple-ui-core/RplPrimaryNav/Default',
+        props
+      )
 
       const openMenu = component.getByLabel('Open Menu')
       await expect(openMenu).toHaveAttribute('aria-expanded', 'false')
@@ -41,12 +47,10 @@ test.describe(() => {
       mount,
       page
     }) => {
-      const component = await mount(RplPrimaryNav, {
-        props,
-        slots: {
-          userAction: '<a href="/login">Login</a>'
-        }
-      })
+      const component = await mount<typeof Default>(
+        'ripple-ui-core/RplPrimaryNav/Default',
+        { ...props, showUserAction: true }
+      )
 
       const openMenu = component.getByLabel('Open Menu')
       await expect(openMenu).toBeVisible()
@@ -76,7 +80,10 @@ test.describe(() => {
     test.use({ viewport: { width: 992, height: 1000 } })
 
     test('toggles the menu items submenu', async ({ mount }) => {
-      const component = await mount(RplPrimaryNav, { props })
+      const component = await mount<typeof Default>(
+        'ripple-ui-core/RplPrimaryNav/Default',
+        props
+      )
 
       const toggle = component
         .locator(
@@ -100,7 +107,10 @@ test.describe(() => {
     })
 
     test('navigates through mega menu sub levels', async ({ mount }) => {
-      const component = await mount(RplPrimaryNav, { props })
+      const component = await mount<typeof Default>(
+        'ripple-ui-core/RplPrimaryNav/Default',
+        props
+      )
 
       const level = (val: number) =>
         `.rpl-primary-nav__mega-menu-list--level-${val}`
@@ -128,7 +138,10 @@ test.describe(() => {
     })
 
     test('toggles the display of the search form', async ({ mount }) => {
-      const component = await mount(RplPrimaryNav, { props })
+      const component = await mount<typeof Default>(
+        'ripple-ui-core/RplPrimaryNav/Default',
+        props
+      )
 
       const openSearch = component.getByLabel('Open Search')
       await expect(openSearch).toContainText('Search')
@@ -153,7 +166,10 @@ test.describe(() => {
       mount,
       page
     }) => {
-      const component = await mount(RplPrimaryNav, { props })
+      const component = await mount<typeof Default>(
+        'ripple-ui-core/RplPrimaryNav/Default',
+        props
+      )
 
       const firstLevelA = component.getByRole('button', {
         name: 'First level A'
@@ -261,15 +277,16 @@ test.describe(() => {
       const itemsCopy = [...RplPrimaryNavItems]
       itemsCopy.pop()
 
-      const component = await mount(RplPrimaryNav, {
-        props: {
-          ...props,
-          items: itemsCopy
-        },
-        slots: {
-          userAction: '<a href="/login">Login</a>'
+      const component = await mount<typeof Default>(
+        'ripple-ui-core/RplPrimaryNav/Default',
+        {
+          ...{
+            ...props,
+            items: itemsCopy
+          },
+          showUserAction: true
         }
-      })
+      )
 
       const firstLevelA = component.getByRole('button', {
         name: 'First level A'

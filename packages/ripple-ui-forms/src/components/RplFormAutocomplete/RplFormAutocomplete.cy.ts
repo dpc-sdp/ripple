@@ -190,9 +190,7 @@ describe('RplFormAutocomplete', () => {
 
     cy.get('button').contains('Add new fruit').click()
 
-    cy.then(() => {
-      expect(onActionClick).to.have.been.called
-    })
+    cy.get('@onActionClick').should('have.been.called')
   })
 
   it('can render with custom suggestion labels and values', () => {

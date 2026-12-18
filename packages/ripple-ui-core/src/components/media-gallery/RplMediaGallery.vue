@@ -4,10 +4,8 @@ import RplImage from '../image/RplImage.vue'
 import RplSlider from '../slider/RplSlider.vue'
 import RplModal from '../modal/RplModal.vue'
 import { onMounted, onUnmounted, ref } from 'vue'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 import 'swiper/css'
 import 'swiper/css/effect-fade'
 
@@ -30,8 +28,7 @@ const props = withDefaults(defineProps<Props>(), {
 })
 
 const emit = defineEmits<{
-  (e: 'paginate', payload: rplEventPayload & { action: 'prev' | 'next' }): void
-  (e: 'swipe', payload: rplEventPayload & { action: 'prev' | 'next' }): void
+  (e: 'paginate' | 'swipe', payload: rplEventPayload & { action: 'prev' | 'next' }): void
   (
     e: 'viewFullscreen',
     payload: rplEventPayload & { action: 'enter' | 'exit' }

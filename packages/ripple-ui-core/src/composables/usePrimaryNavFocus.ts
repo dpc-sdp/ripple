@@ -1,5 +1,6 @@
-import { Ref, inject, watch, nextTick } from 'vue'
-import { IRplPrimaryNavFocusOptions } from '../components/primary-nav/constants'
+import type { Ref } from 'vue'
+import { inject, watch, nextTick } from 'vue'
+import type { IRplPrimaryNavFocusOptions } from '../components/primary-nav/constants'
 
 export function usePrimaryNavFocus(element: Ref, key: string) {
   const {

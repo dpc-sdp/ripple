@@ -2,7 +2,8 @@
 import { useBreakpoints } from '@vueuse/core'
 import { computed, type ComputedRef, ref, unref, onMounted } from 'vue'
 import { bpMin } from '../../lib/breakpoints'
-import RplDataTableRow, { extraRowContent } from './RplDataTableRow.vue'
+import type { extraRowContent } from './RplDataTableRow.vue';
+import RplDataTableRow from './RplDataTableRow.vue'
 import RplDataTableColumnOriented from './RplDataTableColumnOriented.vue'
 import type { tableColumnConfig, tableRow, HeadingType } from './types'
 
@@ -10,7 +11,7 @@ interface Props {
   caption?: string
   footer?: string
   columns: tableColumnConfig[]
-  items: tableRow[]
+  items?: tableRow[]
   showExtraContent?: boolean
   headingType?: HeadingType
   offset?: number

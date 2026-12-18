@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, ref, watch } from 'vue'
 import { useResizeObserver } from '@vueuse/core'
-import { RplFormDropdownOption } from './RplFormDropdown.vue'
+import type { RplFormDropdownOption } from './RplFormDropdown.vue'
 
 export interface MultiValueTagListProps {
   isOpen: boolean

@@ -1,33 +1,33 @@
-import { test, expect } from '@playwright/experimental-ct-vue'
-import RplAlert from '../../../ripple-ui-core/src/components/alert/RplAlert.vue'
+import { test, expect } from '@playwright/test'
+import type { Default } from './RplAlert.story'
 
 const props = {
-  variant: 'information',
-  iconName: 'icon-fire',
+  variant: 'information' as const,
+  iconName: 'icon-fire' as const,
   message: 'This is a test alert, be alert but not alarmed',
   linkText: 'Find out more',
   linkUrl: '/',
   dismissed: false,
   alertId: '1234'
-} as any
+}
 
 test.describe(() => {
   test('mounts', async ({ mount }) => {
-    const component = await mount(RplAlert, {
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplAlert/Default',
       props
-    })
-    await expect(component).toBeVisible()
+    )
+    await expect(component.locator('.rpl-alert')).toBeVisible()
   })
 
   test('fires dismiss event when cleared', async ({ mount }) => {
-    let dismissed = false
-    const onDismiss = () => (dismissed = true)
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplAlert/Default',
+      props
+    )
 
-    const component = await mount(RplAlert, {
-      props: { ...props, onDismiss } as any
-    })
-
+    await expect(component.getByTestId('dismissed')).toHaveValue('false')
     await component.locator('.rpl-alert__btn-close').click()
-    expect(dismissed).toBeTruthy()
+    await expect(component.getByTestId('dismissed')).toHaveValue('true')
   })
 })

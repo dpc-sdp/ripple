@@ -1,13 +1,11 @@
 <script setup lang="ts">
-import { RplListTypes, IRplListItemArray } from './constants'
+import type { RplListTypes, IRplListItemArray } from './constants'
 import RplListContent from './RplListContent.vue'
 import RplTextLink from '../text-link/RplTextLink.vue'
-import { RplIconPlacement } from '../icon/constants'
+import type { RplIconPlacement } from '../icon/constants'
 import { computed } from 'vue'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 
 export interface Props {
   items?: IRplListItemArray[]

@@ -24,7 +24,10 @@ import { h } from 'vue'
 import { RplIconSprite, RplLink, RplImg } from '@dpc-sdp/ripple-ui-core/vue'
 // Ensure global styles are loaded
 import '@dpc-sdp/ripple-ui-core/style'
+
 declare global {
+  // Cypress's global namespace is the supported augmentation point for Chainable.
+  // eslint-disable-next-line @typescript-eslint/no-namespace
   namespace Cypress {
     interface Chainable {
       /**

@@ -1,4 +1,5 @@
-import { inject, ref, watch, Ref } from 'vue'
+import type { Ref } from 'vue'
+import { inject, ref, watch } from 'vue'
 
 /**
  * The requirement for forms in Ripple is that validation messages only update after

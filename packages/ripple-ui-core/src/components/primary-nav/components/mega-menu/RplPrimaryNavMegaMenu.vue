@@ -8,7 +8,8 @@ import type {
   IRplPrimaryNavActiveItems,
   RplPrimaryNavToggleItemOptions
 } from '../../constants'
-import { type rplEventPayload, useRippleEvent } from '@dpc-sdp/ripple-ui-core'
+import type { rplEventPayload } from '../../../../composables/useRippleEvent'
+import { useRippleEvent } from '../../../../composables/useRippleEvent'
 
 interface Props {
   items: IRplPrimaryNavItem[]

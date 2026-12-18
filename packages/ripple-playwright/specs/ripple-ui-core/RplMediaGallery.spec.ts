@@ -1,5 +1,5 @@
-import { test, expect } from '@playwright/experimental-ct-vue'
-import RplMediaGallery from '../../../ripple-ui-core/src/components/media-gallery/RplMediaGallery.vue'
+import { test, expect } from '@playwright/test'
+import type { Default } from './RplMediaGallery.story'
 
 const props = {
   items: [
@@ -24,12 +24,18 @@ const props = {
 
 test.describe(() => {
   test('mounts', async ({ mount }) => {
-    const component = await mount(RplMediaGallery, { props })
-    await expect(component).toBeAttached()
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplMediaGallery/Default',
+      props
+    )
+    await expect(component.locator('.rpl-media-gallery')).toBeAttached()
   })
 
   test('display a gallery fullscreen', async ({ mount, page }) => {
-    const component = await mount(RplMediaGallery, { props })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplMediaGallery/Default',
+      props
+    )
 
     await component
       .locator('.rpl-media-gallery__primary-content .rpl-slider__slide')
@@ -40,7 +46,10 @@ test.describe(() => {
   })
 
   test('navigates to through items with pagination', async ({ mount }) => {
-    const component = await mount(RplMediaGallery, { props })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplMediaGallery/Default',
+      props
+    )
 
     await component.getByLabel('Go to next item').click()
     const active = component.locator(
@@ -62,7 +71,10 @@ test.describe(() => {
     mount,
     page
   }) => {
-    const component = await mount(RplMediaGallery, { props })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplMediaGallery/Default',
+      props
+    )
 
     await component.getByLabel('Go to next item').click()
 
@@ -89,7 +101,10 @@ test.describe(() => {
     mount,
     page
   }) => {
-    const component = await mount(RplMediaGallery, { props })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplMediaGallery/Default',
+      props
+    )
 
     await component
       .locator('.rpl-media-gallery__primary-content .rpl-media-gallery__button')

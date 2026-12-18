@@ -18,7 +18,7 @@ export async function getIcons(
           file: `${layer.cwd}/${path}/${file}`
         }))
       ]
-    } catch (e) {
+    } catch {
       /* no-log-needed */
     }
   }

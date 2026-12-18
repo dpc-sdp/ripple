@@ -1,7 +1,7 @@
 @import '@dpc-sdp/ripple-ui-core/style/breakpoints';
 
 .rpl-result-listing {
-  list-style: 0;
+  list-style: none;
   margin: 0;
   padding: 0;
 }

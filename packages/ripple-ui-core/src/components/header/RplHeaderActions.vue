@@ -2,13 +2,11 @@
 import RplTextLink from '../text-link/RplTextLink.vue'
 import RplIcon from '../icon/RplIcon.vue'
 import RplButton from '../button/RplButton.vue'
-import { IRplHeaderLinkExtended } from './constants'
-import { RplLink } from '../../lib/constants'
-import { RplButtonVariants } from '../button/constants'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { IRplHeaderLinkExtended } from './constants'
+import type { RplLink } from '../../lib/constants'
+import type { RplButtonVariants } from '../button/constants'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 
 interface Props {
   primary?: RplLink

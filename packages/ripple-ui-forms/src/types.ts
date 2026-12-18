@@ -1,4 +1,4 @@
-import { FormKitSchemaNode, FormKitSchemaProps } from '@formkit/core'
+import type { FormKitSchemaNode, FormKitSchemaProps } from '@formkit/core'
 import type { Ref } from 'vue'
 
 export interface IRplFormProvidedState {

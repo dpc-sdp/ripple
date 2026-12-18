@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import RplIcon from '../icon/RplIcon.vue'
-import { RplIconNames } from '../icon/constants'
-import { RplColorThemes } from '../../lib/constants'
-import { IRplDescriptionListVariant } from './constants'
+import type { RplIconNames } from '../icon/constants'
+import type { RplColorThemes } from '../../lib/constants'
+import type { IRplDescriptionListVariant } from './constants'
 
 interface Props {
   inline?: boolean

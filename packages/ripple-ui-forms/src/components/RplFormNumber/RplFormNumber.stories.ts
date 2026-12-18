@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/vue3'
 import RplForm from '../RplForm/RplForm.vue'
-import RplFormNumber from '../RplFormNumber/RplFormNumber.vue'
+import type RplFormNumber from '../RplFormNumber/RplFormNumber.vue'
 import RplFormElement from './../RplFormElement/RplFormElement.vue'
 import '@dpc-sdp/ripple-ui-core/style/components'
 

@@ -10,16 +10,15 @@ jobs:
       contents: write
       packages: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - name: Install pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
         with:
-          version: 10.33.0
           run_install: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: "pnpm"
@@ -34,7 +33,7 @@ jobs:
 
       - name: Bump versions for alpha
         run: |
-          pnpm -r --filter './packages/**' --filter '!ripple-storybook' exec sh -c 'CURRENT_VERSION=$(node -p "require(\"./package.json\").version") && NEW_VERSION="${CURRENT_VERSION}-alpha.$(git rev-parse --short HEAD)" && pnpm version "$NEW_VERSION" --no-git-tag-version'
+          pnpm -r --filter './packages/**' --filter '!ripple-storybook' exec sh -c 'CURRENT_VERSION=$(node -p "require(\"./package.json\").version") && NEW_VERSION="${CURRENT_VERSION}-alpha.$(git rev-parse --short HEAD)" && pnpm version "$NEW_VERSION" --no-git-tag-version --no-git-checks'
 
       - name: Publish alpha to GitHub Package Registry
         run: pnpm -r --filter './packages/**' --filter '!ripple-storybook' publish --tag alpha --no-git-checks

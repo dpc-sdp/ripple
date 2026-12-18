@@ -4,12 +4,10 @@ import { useAccessibleContainer } from '../../composables/useAccessibleContainer
 import RplCard from './RplCard.vue'
 import RplTextLink from '../text-link/RplTextLink.vue'
 import RplImage from '../image/RplImage.vue'
-import { RplCardElements } from './constants'
-import { IRplImageType } from '../image/constants'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { RplCardElements } from './constants'
+import type { IRplImageType } from '../image/constants'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 
 interface Props {
   el?: (typeof RplCardElements)[number]

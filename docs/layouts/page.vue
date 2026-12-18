@@ -60,6 +60,6 @@ interface Props {
 defineProps<Props>()
 
 const route = useRoute()
-const sectionSlug = route.params.slug[0]
+const sectionSlug = route.params?.slug?.[0]
 const isModuleSection = sectionSlug === 'framework'
 </script>

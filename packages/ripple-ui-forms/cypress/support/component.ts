@@ -27,8 +27,11 @@ import { plugin, defaultConfig } from '@formkit/vue'
 import { mount } from 'cypress/vue'
 import { h } from 'vue'
 import RplFauxForm from './components/RplFauxForm.vue'
-import { RplButton, RplIcon } from '@dpc-sdp/ripple-ui-core/vue'
+import { rplEventBus } from '@dpc-sdp/ripple-ui-core'
+import { RplButton, RplContent, RplIcon } from '@dpc-sdp/ripple-ui-core/vue'
 declare global {
+  // Cypress's global namespace is the supported augmentation point for Chainable.
+  // eslint-disable-next-line @typescript-eslint/no-namespace
   namespace Cypress {
     interface Chainable {
       /**
@@ -48,6 +51,11 @@ Cypress.on('uncaught:exception', (err) => {
   }
 })
 
+const globalOptions = {
+  components: { RplButton, RplContent, RplIcon },
+  provide: { $rplEvent: rplEventBus }
+}
+
 Cypress.Commands.add('mount', ((component: any, options: any = {}) => {
   return mount(
     () => {
@@ -56,16 +64,31 @@ Cypress.Commands.add('mount', ((component: any, options: any = {}) => {
     {
       ...options,
       global: {
-        plugins: [[plugin, defaultConfig]],
-        components: { RplButton, RplIcon }
+        ...options.global,
+        plugins: [[plugin, defaultConfig], ...(options.global?.plugins || [])],
+        components: {
+          ...globalOptions.components,
+          ...options.global?.components
+        },
+        provide: { ...globalOptions.provide, ...options.global?.provide }
       }
     }
   )
 }) as typeof mount)
 
 // Useful when you don't want the extra form wrapper
-Cypress.Commands.add('mountComponent', ((...args: Parameters<typeof mount>) => {
-  return mount(...args).then(({ wrapper }) => {
+Cypress.Commands.add('mountComponent', ((component: any, options: any = {}) => {
+  return mount(component, {
+    ...options,
+    global: {
+      ...options.global,
+      components: {
+        ...globalOptions.components,
+        ...options.global?.components
+      },
+      provide: { ...globalOptions.provide, ...options.global?.provide }
+    }
+  }).then(({ wrapper }) => {
     return cy.wrap(wrapper).as('vue')
   })
 }) as any)

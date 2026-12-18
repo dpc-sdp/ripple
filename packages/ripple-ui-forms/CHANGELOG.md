@@ -774,6 +774,19 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 * **@dpc-sdp/ripple-ui-forms:** :building_construction: move storybook to project root, add forms ([578f8c9](https://github.com/dpc-sdp/ripple-framework/commit/578f8c92904e5f05f24ec1d8cb0646af13a32a43))
 * **@dpc-sdp/ripple-ui-forms:** :sparkles: change form validation to be on submit ([eedc937](https://github.com/dpc-sdp/ripple-framework/commit/eedc9373cb04817c94fd095d2c564e56140064c1))
 
+## [2.56.0](https://github.com/dpc-sdp/ripple/compare/ripple-ui-forms-v2.55.0...ripple-ui-forms-v2.56.0) (2026-12-18)
+
+
+### Features
+
+* expose onBlur event for autocomplete ([#1469](https://github.com/dpc-sdp/ripple/issues/1469)) ([7167179](https://github.com/dpc-sdp/ripple/commit/7167179ed3aba951b378b04b7b2aa6859fd3618d))
+
+
+### Bug Fixes
+
+* **@dpc-sdp/ripple-ui-forms:** css for spacing between error and spacing ([#1470](https://github.com/dpc-sdp/ripple/issues/1470)) ([8cd2026](https://github.com/dpc-sdp/ripple/commit/8cd20260e84996126fc90950e67f47b1e1e20408))
+* **@dpc-sdp/ripple-ui-forms:** updated input focus colour ([#1465](https://github.com/dpc-sdp/ripple/issues/1465)) ([129c424](https://github.com/dpc-sdp/ripple/commit/129c4244fdbaa05509426fc035bb496a46cd426d))
+
 ## [2.55.0](https://github.com/dpc-sdp/ripple/compare/ripple-ui-forms-v2.54.0...ripple-ui-forms-v2.55.0) (2026-10-26)
 
 

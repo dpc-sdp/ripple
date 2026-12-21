@@ -43,8 +43,7 @@ export const optimizeSvgDef = (
     return null
   }
   const svgoConfig = options?.svgoConfig || svgoConfigDefault
-  // eslint-disable-next-line @typescript-eslint/ban-ts-comment
-  // @ts-ignore
+
   const optimizedSvg = optimize(data, svgoConfig).data
   return optimizedSvg
     .replace('<svg', `<symbol fill="currentColor" id="${id}"`)
@@ -142,9 +141,8 @@ export const optimizeSvgFolder = async (
       const svgData = await asyncReadFile(
         inputPath + '/' + iconNames[i] + '.svg'
       ).then((d) => d.toString())
-      // eslint-disable-next-line @typescript-eslint/ban-ts-comment
-      // @ts-ignore
-      const optimizedSvg = optimize(svgData, svgoConfig).data
+
+      const optimizedSvg = optimize(svgData).data
 
       if (optimizedSvg) {
         fs.writeFileSync(`${outputPath}/${iconNames[i]}.svg`, optimizedSvg)

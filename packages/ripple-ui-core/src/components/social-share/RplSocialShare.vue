@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { IRplSocialShareEmail, RplSocialShareNetworks } from './constants'
+import type { IRplSocialShareEmail} from './constants'
+import { RplSocialShareNetworks } from './constants'
 import RplSocialShareLink from './RplSocialShareLink.vue'
 import RplSocialShareEmail from './RplSocialShareEmail.vue'
 

@@ -17,7 +17,8 @@ export default defineConfig({
       targets: [
         {
           src: 'src/components/**/*.vue',
-          dest: '.'
+          dest: '.',
+          rename: { stripBase: true }
         }
       ]
     })
@@ -30,7 +31,7 @@ export default defineConfig({
   build: {
     emptyOutDir: false,
     lib: {
-      entry: path.resolve(__dirname, 'src/index.ts'),
+      entry: path.resolve(import.meta.dirname, 'src/index.ts'),
       name: 'rpl-form',
       formats: ['es'],
       fileName: (f) => `rpl-forms.${f}.js`
@@ -40,10 +41,10 @@ export default defineConfig({
     target: 'esnext',
     // Leave minification for now whilst we are non prod
     minify: false,
-    rollupOptions: {
+    rolldownOptions: {
       external: ['vue', '@dpc-sdp/ripple-ui-core/vue'],
       output: {
-        inlineDynamicImports: true,
+        codeSplitting: false,
         globals: {
           vue: 'Vue'
         }

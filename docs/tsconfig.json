@@ -3,7 +3,15 @@
   "extends": "./.nuxt/tsconfig.json",
   "compilerOptions": {
     "strict": false,
-    "types": ["@modyfi/vite-plugin-yaml/modules"]
+    "types": ["@modyfi/vite-plugin-yaml/modules", "vite/client"]
   },
-  "include": ["./**/*.ts", "./**/*.vue"]
+  "include": ["./**/*.ts", "./**/*.vue"],
+  "exclude": [
+    "**/node_modules",
+    "**/dist",
+    "**/.nuxt",
+    "**/.output",
+    ".data",
+    "public/storybook"
+  ]
 }

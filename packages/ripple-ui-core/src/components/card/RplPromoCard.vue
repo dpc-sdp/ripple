@@ -1,16 +1,15 @@
 <script setup lang="ts">
 import { computed, inject } from 'vue'
-import { RplCardElements, RplCardTitleClasses } from './constants'
+import type { RplCardElements } from './constants'
+import { RplCardTitleClasses } from './constants'
 import { useAccessibleContainer } from '../../composables/useAccessibleContainer'
 import RplImage from '../image/RplImage.vue'
 import RplCard from './RplCard.vue'
 import RplTextLink from '../text-link/RplTextLink.vue'
-import { IRplImageType } from '../image/constants'
+import type { IRplImageType } from '../image/constants'
 import type { IRplFeatureFlags } from './../../index'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 
 interface Props {
   el?: (typeof RplCardElements)[number]

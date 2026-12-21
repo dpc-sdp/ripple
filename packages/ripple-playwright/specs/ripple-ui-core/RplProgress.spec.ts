@@ -1,5 +1,5 @@
-import { test, expect } from '@playwright/experimental-ct-vue'
-import RplProgress from '../../../ripple-ui-core/src/components/progress/RplProgress.vue'
+import { test, expect } from '@playwright/test'
+import type { Default } from './RplProgress.story'
 
 const props = {
   id: 'testId',
@@ -18,11 +18,14 @@ const props = {
       label: 'Test item three'
     }
   ]
-} as any
+}
 
 test.describe(() => {
   test('mounts', async ({ mount }) => {
-    const component = await mount(RplProgress, { props })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplProgress/Default',
+      props
+    )
 
     await expect(component.locator('.rpl-progress__title')).toContainText(
       'Test title'
@@ -30,9 +33,10 @@ test.describe(() => {
   })
 
   test('allows a step to be set as the current step', async ({ mount }) => {
-    const component = await mount(RplProgress, {
-      props: { ...props, currentStepId: 'test2' }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplProgress/Default',
+      { ...props, currentStepId: 'test2' }
+    )
 
     const steps = component.locator('.rpl-progress-step')
 
@@ -54,9 +58,10 @@ test.describe(() => {
   })
 
   test('can be exanded/collapsed', async ({ mount }) => {
-    const component = await mount(RplProgress, {
-      props: { ...props, currentStepId: 'test1', expandable: true }
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplProgress/Default',
+      { ...props, currentStepId: 'test1', expandable: true }
+    )
 
     const toggle = component.locator('.rpl-progress__header')
     const panel = component.locator('.rpl-progress__steps')

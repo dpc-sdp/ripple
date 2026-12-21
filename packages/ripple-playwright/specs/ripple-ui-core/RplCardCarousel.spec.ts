@@ -1,5 +1,5 @@
-import { test, expect } from '@playwright/experimental-ct-vue'
-import RplCardCarousel from '../../../ripple-ui-core/src/components/card-carousel/RplCardCarousel.vue'
+import { test, expect } from '@playwright/test'
+import type { Default } from './RplCardCarousel.story'
 
 const items = [
   {
@@ -16,12 +16,18 @@ const items = [
 
 test.describe(() => {
   test('mounts', async ({ mount }) => {
-    const component = await mount(RplCardCarousel, { props: { items } })
-    await expect(component).toBeAttached()
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplCardCarousel/Default',
+      { items }
+    )
+    await expect(component.locator('.rpl-card-carousel')).toBeAttached()
   })
 
   test('navigates through cards with pagination', async ({ mount }) => {
-    const component = await mount(RplCardCarousel, { props: { items } })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplCardCarousel/Default',
+      { items }
+    )
 
     await component.getByLabel('Go to next item').click()
     await expect(component.locator('.swiper-slide-active')).toHaveText(
@@ -35,20 +41,15 @@ test.describe(() => {
   })
 
   test('navigates through slot provided cards', async ({ mount }) => {
-    const component = await mount(RplCardCarousel, {
-      props: { perView: 1 },
-      slots: {
-        default: items
-          .map(
-            (item: { type?: string; title?: string }) =>
-              // RplPromoCard is registered in playwright/index.ts
-              `<RplPromoCard type="${item.type}" title="${item.title} slot" />`
-          )
-          .join('')
-      } as any
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplCardCarousel/Default',
+      {
+        perView: 1,
+        slotItems: items
+      }
+    )
 
-    await expect(component).toBeAttached()
+    await expect(component.locator('.rpl-card-carousel')).toBeAttached()
 
     await component.getByLabel('Go to next item').click()
     await expect(component.locator('.swiper-slide-active')).toHaveText(

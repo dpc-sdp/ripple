@@ -1,12 +1,10 @@
 <script setup lang="ts">
 import RplVerticalNavList from './RplVerticalNavList.vue'
 import { useExpandableState } from '../../composables/useExpandableState'
-import { IRplVerticalNavItem } from './constants'
+import type { IRplVerticalNavItem } from './constants'
 import { computed } from 'vue'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 
 interface Props {
   title?: string

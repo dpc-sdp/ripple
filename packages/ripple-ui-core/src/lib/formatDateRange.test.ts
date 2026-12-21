@@ -1,5 +1,5 @@
 import { expect, describe, it, beforeEach } from 'vitest'
-import { RplDateRange } from './constants.js'
+import type { RplDateRange } from './constants.js'
 
 import { formatDateRange } from './helpers.js'
 

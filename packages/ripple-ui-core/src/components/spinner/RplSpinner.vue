@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { RplIconSizes } from '../icon/constants'
+import type { RplIconSizes } from '../icon/constants'
 import RplIcon from '../icon/RplIcon.vue'
 
 interface Props {

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 interface Props {
-  hasSidebar: boolean
+  hasSidebar?: boolean
 }
 withDefaults(defineProps<Props>(), {
   hasSidebar: false

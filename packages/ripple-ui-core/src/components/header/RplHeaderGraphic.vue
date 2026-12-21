@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { RplHeaderGraphicPlacement } from './constants'
+import type { RplHeaderGraphicPlacement } from './constants'
 import RplImage from '../image/RplImage.vue'
 import RplTrianglesTop from '../../assets/patterns/triangles-top.svg?skipsvgo'
 import RplTrianglesBottom from '../../assets/patterns/triangles-bottom.svg?skipsvgo'

@@ -1,10 +1,8 @@
 <script setup lang="ts">
 import { computed, provide, ref, useSlots, type Ref } from 'vue'
 import { useExpandableState } from '../../composables/useExpandableState'
-import {
-    rplEventPayload,
-    useRippleEvent
-} from '../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 import RplAccordionItem from './RplAccordionItem.vue'
 import type { AccordionItem } from './constants'
 
@@ -23,11 +21,7 @@ const props = withDefaults(defineProps<Props>(), {
 
 const emit = defineEmits<{
   (
-    e: 'toggleAll',
-    payload: rplEventPayload & { action: 'open' | 'close' }
-  ): void
-  (
-    e: 'toggleItem',
+    e: 'toggleAll' | 'toggleItem',
     payload: rplEventPayload & { action: 'open' | 'close' }
   ): void
 }>()

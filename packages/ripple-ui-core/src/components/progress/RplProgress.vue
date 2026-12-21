@@ -8,7 +8,7 @@ import RplExpandable from '../expandable/RplExpandable.vue'
 interface Props {
   id: string
   title?: string | null
-  currentStepId: string | null
+  currentStepId?: string | null
   steps?: IRplProgressItem[]
   expandable?: boolean
   autoExpandable?: boolean

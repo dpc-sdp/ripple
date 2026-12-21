@@ -1,16 +1,14 @@
-<script lang="ts">
-export default {
-  inheritAttrs: false
-}
-</script>
-
 <script setup lang="ts">
 import { computed, inject, ref, watch, useAttrs } from 'vue'
 import { useRippleEvent } from '@dpc-sdp/ripple-ui-core'
 import type { rplEventPayload } from '@dpc-sdp/ripple-ui-core'
 import useFormkitFriendlyEventEmitter from '../../composables/useFormkitFriendlyEventEmitter'
-import { IRplFormProvidedState } from '../../types'
+import type { IRplFormProvidedState } from '../../types'
 import { sanitisePIIField } from '../../lib/sanitisePII'
+
+defineOptions({
+  inheritAttrs: false
+})
 
 enum FileStatus {
   pending = 'pending',
@@ -273,7 +271,7 @@ const uploadFile = async (item: FileItem): Promise<FileUpload> => {
         internalFiles.value[index].progress = complete
       }
     })
-  } catch (e) {
+  } catch {
     return {
       id: item.id,
       status: FileStatus.error,

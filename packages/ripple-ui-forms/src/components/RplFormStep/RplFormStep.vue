@@ -64,7 +64,7 @@ import {
 } from '@formkit/core'
 import useFormFocus from '../../composables/useFormFocus'
 import { useEventContext } from '@dpc-sdp/ripple-ui-core'
-import { IRplFormProvidedState } from '../../types'
+import type { IRplFormProvidedState } from '../../types'
 
 interface Props {
   form: string

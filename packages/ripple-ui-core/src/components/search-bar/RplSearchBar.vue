@@ -1,28 +1,26 @@
-<script lang="ts">
-export default { inheritAttrs: false }
-</script>
-
 <script setup lang="ts">
+import type {
+  Ref
+} from 'vue'
 import {
   ref,
   watch,
   nextTick,
   computed,
   onMounted,
-  onUnmounted,
-  Ref
+  onUnmounted
 } from 'vue'
 import { onClickOutside } from '@vueuse/core'
 import RplIcon from '../icon/RplIcon.vue'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 
-const RplSearchBarVariants = ['default', 'reverse', 'menu']
+defineOptions({
+  inheritAttrs: false
+})
 
 interface Props {
-  variant?: (typeof RplSearchBarVariants)[number]
+  variant?: 'default' | 'reverse' | 'menu'
   id: string
   autoFocus?: boolean
   inputLabel?: string
@@ -36,7 +34,7 @@ interface Props {
   getSuggestionVal?: (item: any) => string
   getOptionLabel?: (item: any) => string
   getOptionId?: (item: any) => string
-  isOptionSelectable?: Function
+  isOptionSelectable?: (option: any) => boolean
   showLabel?: boolean
   isFreeText?: boolean
   iconPosition?: 'left' | 'right' | 'none'
@@ -61,7 +59,7 @@ const props = withDefaults(defineProps<Props>(), {
   getSuggestionVal: (item) => item,
   getOptionLabel: (opt) => opt,
   getOptionId: (opt) => opt,
-  isOptionSelectable: (opt) => true,
+  isOptionSelectable: () => true,
   showLabel: false,
   isFreeText: true,
   iconPosition: 'right',

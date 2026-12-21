@@ -6,7 +6,6 @@
       "features": {
         "custom-properties": false
       }
-    },
-    "postcss-each": {}
+    }
   }
 }

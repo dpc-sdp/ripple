@@ -1,10 +1,10 @@
 <script setup lang="ts">
 import { useResizeObserver } from '@vueuse/core'
 import { computed, nextTick, onMounted, ref, watch } from 'vue'
-import { RplFormDropdownOption } from './RplFormDropdown.vue'
+import type { RplFormDropdownOption } from './RplFormDropdown.vue'
 
 export interface MultiValueLabelProps {
-  selectedOptions: RplFormDropdownOption[]
+  selectedOptions?: RplFormDropdownOption[]
 }
 
 const props = withDefaults(defineProps<MultiValueLabelProps>(), {

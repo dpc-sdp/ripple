@@ -1,9 +1,3 @@
-<script lang="ts">
-export default {
-  inheritAttrs: false
-}
-</script>
-
 <script setup lang="ts">
 import { watch, ref } from 'vue'
 import { format, isMatch, isValid, parse } from 'date-fns'
@@ -12,6 +6,10 @@ import useFormkitFriendlyEventEmitter from '../../composables/useFormkitFriendly
 import { useRippleEvent } from '@dpc-sdp/ripple-ui-core'
 import type { rplEventPayload } from '@dpc-sdp/ripple-ui-core'
 import { sanitisePIIField } from '../../lib/sanitisePII'
+
+defineOptions({
+  inheritAttrs: false
+})
 
 type DatePart = 'day' | 'month' | 'year'
 interface InternalDate {

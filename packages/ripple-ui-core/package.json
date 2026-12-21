@@ -18,7 +18,10 @@
   "module": "./dist/rpl-lib.es.js",
   "types": "./dist/index.d.ts",
   "exports": {
-    ".": "./dist/rpl-lib.es.js",
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/rpl-lib.es.js"
+    },
     "./nuxt": "./src/nuxt/index.ts",
     "./vue": "./dist/rpl-vue.es.js",
     "./webcomponents": "./dist/web-components/rpl-wc.es.js",
@@ -49,38 +52,40 @@
   },
   "dependencies": {
     "@nuxt/kit": "catalog:",
+    "@nuxt/schema": "catalog:",
     "@types/node": "catalog:",
     "@vueuse/core": "catalog:",
     "@vueuse/integrations": "catalog:",
     "cypress-real-events": "catalog:",
     "date-fns": "catalog:",
-    "focus-trap": "^8.2.0",
-    "mitt": "^3.0.0",
+    "focus-trap": "^8.2.6",
+    "mitt": "^3.0.1",
     "normalize.css": "^8.0.1",
-    "postcss-each": "^1.1.0",
-    "postcss-nested": "^6.0.1",
+    "postcss-nested": "^9.0.1",
     "postcss-normalize": "^13.0.1",
-    "postcss-preset-env": "^8.1.0",
-    "svgo": "^3.3.2",
-    "swiper": "^12.1.4",
+    "postcss-preset-env": "^11.6.3",
+    "svgo": "^4.1.0",
+    "swiper": "^14.5.0",
     "vite-svg-loader": "catalog:"
   },
   "peerDependencies": {
-    "vue": "^3.5.38"
+    "vue": "catalog:"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "5.0.4",
-    "@vue/compiler-sfc": "^3.5.45",
-    "autoprefixer": "^10.4.14",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-storybook": "^0.6.13",
-    "lodash-es": "^4.18.0",
-    "pathe": "^1.1.0",
+    "@storybook/vue3": "^11.0.4",
+    "@vitejs/plugin-vue": "catalog:",
+    "@vue/compiler-sfc": "catalog:",
+    "autoprefixer": "^10.7.1",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-storybook": "^11.0.4",
+    "lodash-es": "^4.18.1",
+    "pathe": "^2.0.3",
     "rimraf": "catalog:",
-    "style-dictionary": "3.7.2",
+    "style-dictionary": "5.8.0",
+    "storybook": "^11.0.4",
     "vite": "catalog:",
     "vite-plugin-copy": "^0.1.6",
-    "yaml": "^2.2.2",
-    "vue-tsc": "catalog:"
+    "vue-tsc": "catalog:",
+    "yaml": "^2.9.1"
   }
 }

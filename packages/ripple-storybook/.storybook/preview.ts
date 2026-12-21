@@ -82,7 +82,6 @@ const preview: Preview = {
     theme: {
       name: 'Theme',
       description: 'Ripple theme',
-      defaultValue: 'default',
       toolbar: {
         icon: 'paintbrush',
         title: 'Theme',
@@ -98,7 +97,6 @@ const preview: Preview = {
     buttonTheme: {
       name: 'Button theme',
       description: 'Turn on/off neutral themed buttons across all components',
-      defaultValue: 'default',
       toolbar: {
         icon: 'button',
         title: 'Button theme',
@@ -109,7 +107,11 @@ const preview: Preview = {
         dynamicTitle: true
       }
     }
-  }
+  },
+  initialGlobals: {
+    theme: 'default',
+    buttonTheme: 'default',
+  },
 }
 
 export default preview

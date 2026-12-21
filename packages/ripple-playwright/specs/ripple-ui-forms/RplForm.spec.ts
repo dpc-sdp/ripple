@@ -1,17 +1,20 @@
-import { test, expect } from '@playwright/experimental-ct-vue'
-import RplForm from '../../../ripple-ui-forms/src/components/RplForm/RplForm.vue'
+import { test, expect } from '@playwright/test'
+import type { Default } from './RplForm.story'
 import { schema } from '../../../ripple-ui-forms/src/components/RplForm/fixtures/sample'
 
-const submissionState = (status: string) => ({ submissionState: { status } })
+const formProps = { id: 'test-form', schema }
+const submissionState = (status: 'idle' | 'submitting' | 'success') => ({
+  submissionState: { status, title: '', message: '' }
+})
 
 test.describe(() => {
   test('renders', async ({ mount }) => {
-    const component = await mount(RplForm, {
-      props: {
-        id: 'test-form',
-        schema
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplForm/Default',
+      {
+        ...formProps
       }
-    })
+    )
     await expect(component.locator('[name="name"]')).not.toBeDisabled()
     await expect(component.locator('[name="message"]')).not.toBeDisabled()
     await expect(component.locator('[name="colour"]')).not.toHaveAttribute(
@@ -25,13 +28,13 @@ test.describe(() => {
   })
 
   test('form is disabled while submitting', async ({ mount }) => {
-    const component = await mount(RplForm, {
-      props: {
-        id: 'test-form',
-        schema,
-        submissionState: { status: 'submitting' }
-      } as any
-    })
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplForm/Default',
+      {
+        ...formProps,
+        ...submissionState('submitting')
+      }
+    )
     await expect(component.locator('[name="name"]')).toBeDisabled()
     await expect(component.locator('[name="message"]')).toBeDisabled()
     await expect(component.locator('[name="colour"]')).toHaveAttribute(
@@ -45,22 +48,24 @@ test.describe(() => {
   })
 
   test('resets form values after successful submission', async ({ mount }) => {
-    const component = await mount(RplForm, {
-      props: {
-        id: 'test-form',
-        schema,
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplForm/Default',
+      {
+        ...formProps,
         ...submissionState('idle')
-      } as any
-    })
+      }
+    )
 
     await component.getByLabel('Name').fill('Jane Doe')
     await component.getByLabel('Message').fill('Hello world')
 
     await component.update({
-      props: { ...submissionState('submitting') } as any
+      ...formProps,
+      ...submissionState('submitting')
     })
     await component.update({
-      props: { ...submissionState('success') } as any
+      ...formProps,
+      ...submissionState('success')
     })
 
     await expect(component.getByLabel('Name')).toHaveValue('')
@@ -70,23 +75,27 @@ test.describe(() => {
   test('does not reset form values after successful submission when resetOnSubmit is false', async ({
     mount
   }) => {
-    const component = await mount(RplForm, {
-      props: {
-        id: 'test-form',
-        schema,
+    const component = await mount<typeof Default>(
+      'ripple-ui-forms/RplForm/Default',
+      {
+        ...formProps,
         resetOnSubmit: false,
         ...submissionState('idle')
-      } as any
-    })
+      }
+    )
 
     await component.getByLabel('Name').fill('Jane Doe')
     await component.getByLabel('Message').fill('Hello world')
 
     await component.update({
-      props: { ...submissionState('submitting') } as any
+      ...formProps,
+      resetOnSubmit: false,
+      ...submissionState('submitting')
     })
     await component.update({
-      props: { ...submissionState('success') } as any
+      ...formProps,
+      resetOnSubmit: false,
+      ...submissionState('success')
     })
 
     await expect(component.getByLabel('Name')).toHaveValue('Jane Doe')

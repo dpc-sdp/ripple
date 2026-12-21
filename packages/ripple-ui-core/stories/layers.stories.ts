@@ -1,4 +1,4 @@
-import { Meta, StoryObj } from '@storybook/vue3'
+import type { Meta, StoryObj } from '@storybook/vue3'
 // @ts-ignore: Cannot find module
 import rplLayerStyles from '../src/tokens/settings/layers.yaml'
 import sbTokenTable from './components/token-table.vue'

@@ -30,7 +30,7 @@ import { useRippleEvent } from '@dpc-sdp/ripple-ui-core'
 import type { rplEventPayload } from '@dpc-sdp/ripple-ui-core'
 import { sanitisePIIFields } from '../../lib/sanitisePII'
 import useFormFocus from '../../composables/useFormFocus'
-import { RplFormKitStepNode } from '../../types'
+import type { RplFormKitStepNode } from '../../types'
 
 interface Props {
   id: string
@@ -90,8 +90,7 @@ const props = withDefaults(defineProps<Props>(), {
 })
 
 const emit = defineEmits<{
-  (e: 'submit', payload: rplEventPayload & { action: 'submit' }): void
-  (e: 'invalid', payload: rplEventPayload & { action: 'submit' }): void
+  (e: 'submit' | 'invalid', payload: rplEventPayload & { action: 'submit' }): void
   (e: 'submitted', payload: rplEventPayload & { action: 'complete' }): void
   (e: 'start', payload: rplEventPayload): void
   (
@@ -122,7 +121,7 @@ const formSteps = computed<RplFormKitStepNode[]>(() => {
   if (!props.schema || !Array.isArray(props.schema)) return []
 
   return props.schema.filter((item: unknown) => {
-    return (<RplFormKitStepNode>item)['$step']
+    return (item as RplFormKitStepNode)['$step']
   }) as unknown as RplFormKitStepNode[]
 })
 const isLastStep = () => {

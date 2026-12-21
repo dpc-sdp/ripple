@@ -1,7 +1,7 @@
 import type { StorybookConfig } from '@storybook/vue3-vite'
 import svgLoader from 'vite-svg-loader'
 import viteYamlLoader from '@modyfi/vite-plugin-yaml'
-import nodeResolve from '@rollup/plugin-node-resolve'
+import { mergeConfig } from 'vite'
 import path from 'path'
 import { fileURLToPath } from 'url'
 
@@ -12,7 +12,6 @@ const dirname =
 
 const vitePlugins = [
   viteYamlLoader(),
-  nodeResolve(),
   svgLoader({
     defaultImport: 'raw',
     svgoConfig: {
@@ -45,6 +44,9 @@ const vitePlugins = [
 const config: StorybookConfig = {
   stories: ['./../../ripple-ui*/!(node_modules)/**/*.stories.@(js|jsx|ts|tsx)'],
   addons: ['@storybook/addon-a11y', '@storybook/addon-vitest'],
+  typescript: {
+    docgenSpecifier: 'typescript'
+  },
   framework: {
     name: '@storybook/vue3-vite',
     options: { docgen: 'vue-component-meta' }
@@ -66,14 +68,14 @@ const config: StorybookConfig = {
       config.plugins.push(...vitePlugins)
     }
 
-    if (config.resolve) {
-      config.resolve.alias = {
-        ...config.resolve.alias,
-        '~/storybook': path.resolve(dirname, './')
+    return mergeConfig(config, {
+      resolve: {
+        alias: {
+          'ripple-storybook/utils': path.resolve(dirname, '../utils/index.ts'),
+          '~/storybook': path.resolve(dirname, './')
+        }
       }
-    }
-
-    return config
+    })
   }
 }
 export default config

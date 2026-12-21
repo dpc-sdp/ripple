@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { ref, computed, inject, defineAsyncComponent } from 'vue'
-import { RplIconSizes, RplCoreIconNames } from './constants'
-import { RplColorThemes } from '../../lib/constants'
+import type { RplIconSizes} from './constants'
+import { RplCoreIconNames } from './constants'
+import type { RplColorThemes } from '../../lib/constants'
 import customIconImports from './custom.js'
 
 interface Props {
@@ -29,7 +30,7 @@ const asyncIcon = computed(() => {
       return defineAsyncComponent(
         { ...customIconImports, ...providedIcons }[props.name]
       )
-    } catch (e) {
+    } catch {
       console.error(
         `RplIcon error: Couldn't dynamically import icon with name "${props.name}"`
       )

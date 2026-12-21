@@ -35,6 +35,7 @@ export default defineNuxtConfig({
 Note: Nuxt 2 is not supported.
 
 There is no need to import the components as they will be registered globally by the nuxt module.
+The module also serves the bundled fonts at `/assets/fonts/`.
 
 ```vue
 <template>

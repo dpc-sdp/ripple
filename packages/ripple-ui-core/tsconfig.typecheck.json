@@ -1,6 +1,12 @@
 {
   // https://v3.nuxtjs.org/concepts/typescript
   "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "..",
+    "paths": {
+      "ripple-storybook/utils": ["../ripple-storybook/utils/index.ts"]
+    }
+  },
   "exclude": [
     "**/*.stories.ts",
     "**/*.stories.mdx",

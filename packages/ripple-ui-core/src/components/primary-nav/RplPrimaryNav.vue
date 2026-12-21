@@ -10,22 +10,20 @@ import {
 } from 'vue'
 import type { Ref } from 'vue'
 import { useBreakpoints, useElementBounding } from '@vueuse/core'
-import { useFocusTrap } from '@vueuse/integrations/useFocusTrap.mjs'
+import { useFocusTrap } from '@vueuse/integrations/useFocusTrap'
 import RplPrimaryNavBar from './components/nav-bar/RplPrimaryNavBar.vue'
 import RplPrimaryNavMegaMenu from './components/mega-menu/RplPrimaryNavMegaMenu.vue'
 import RplPrimaryNavSearchForm from './components/search-form/RplPrimaryNavSearchForm.vue'
 import { bpMin } from '../../lib/breakpoints'
-import {
+import type {
   IRplPrimaryNavLogo,
   IRplPrimaryNavItem,
   IRplPrimaryNavActiveItems,
   IRplPrimaryNavFocusOptions
 } from './constants'
 import RplPrimaryNavQuickExit from './components/quick-exit/RplPrimaryNavQuickExit.vue'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 import { useViewportHeight } from '../../composables/useViewportHeight'
 
 interface Props {
@@ -47,8 +45,7 @@ const props = withDefaults(defineProps<Props>(), {
 })
 
 const emit = defineEmits<{
-  (e: 'toggleMenu', payload: rplEventPayload & { action: 'open' | 'close' })
-  (e: 'toggleSearch', payload: rplEventPayload & { action: 'open' | 'close' })
+  (e: 'toggleMenu' | 'toggleSearch', payload: rplEventPayload & { action: 'open' | 'close' })
 }>()
 
 const slots = useSlots()
@@ -87,7 +84,7 @@ const handleScroll = () => {
 }
 
 const handleEscapeKey = (event) => {
-  if (event.key === 'Escape' && isExpanded) {
+  if (event.key === 'Escape' && isExpanded.value) {
     isMegaNavActive.value = false
     isSearchActive.value = false
   }

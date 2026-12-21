@@ -5,10 +5,11 @@
   "license": "Apache-2.0",
   "private": true,
   "repository": "https://github.com/dpc-sdp/ripple",
+  "type": "module",
   "scripts": {
     "start": "storybook dev -p 6006",
     "static:build": "storybook build",
-    "static:start": "http-server storybook-static --port 6006 --silent",
+    "static:start": "serve storybook-static -l 6006",
     "test": "vitest --watch --project=storybook",
     "test:ci": "vitest --run --project=storybook"
   },
@@ -16,24 +17,27 @@
     "./utils": "./utils/index.ts"
   },
   "devDependencies": {
-    "@modyfi/vite-plugin-yaml": "^1.0.4",
-    "@rollup/plugin-node-resolve": "^15.2.1",
-    "@storybook/addon-a11y": "^10.6.7",
-    "@storybook/addon-vitest": "^10.6.7",
-    "@storybook/vue3": "^10.6.2",
-    "@storybook/vue3-vite": "^10.6.2",
-    "@vitejs/plugin-vue": "^5.2.3",
-    "@vitest/browser-playwright":  "^4.1.8",
-    "@vitest/coverage-v8": "^4.1.8",
-    "chromatic": "^15.1.1",
-    "http-server": "^14.1.1",
-    "playwright": "^1.65.2",
-    "storybook": "^10.6.2",
-    "vitest": "^4.1.8",
-    "lodash.kebabcase": "^4.1.1"
+    "@modyfi/vite-plugin-yaml": "^1.1.1",
+    "@storybook/addon-a11y": "^11.0.4",
+    "@storybook/addon-vitest": "^11.0.4",
+    "@storybook/vue3": "^11.0.4",
+    "@storybook/vue3-vite": "^11.0.4",
+    "@vitejs/plugin-vue": "catalog:",
+    "@vitest/browser-playwright": "^5.1.2",
+    "@vitest/coverage-v8": "^5.1.2",
+    "chromatic": "^18.19.1",
+    "lodash.kebabcase": "^4.1.1",
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.2",
+    "serve": "^14.2.8",
+    "storybook": "^11.0.4",
+    "vite": "catalog:",
+    "vitest": "catalog:",
+    "vue": "catalog:"
   },
   "dependencies": {
     "@dpc-sdp/ripple-ui-core": "workspace:*",
+    "@dpc-sdp/ripple-ui-forms": "workspace:*",
     "@dpc-sdp/ripple-ui-maps": "workspace:*",
     "vite-svg-loader": "catalog:"
   }

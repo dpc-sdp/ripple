@@ -1,16 +1,14 @@
-<script lang="ts">
-export default {
-  inheritAttrs: false
-}
-</script>
-
 <script setup lang="ts">
 import { computed, inject } from 'vue'
 import { useDebounceFn } from '@vueuse/core'
 import { useRippleEvent } from '@dpc-sdp/ripple-ui-core'
 import type { rplEventPayload } from '@dpc-sdp/ripple-ui-core'
 import { sanitisePIIField } from '../../lib/sanitisePII'
-import { IRplFormProvidedState } from '../../types'
+import type { IRplFormProvidedState } from '../../types'
+
+defineOptions({
+  inheritAttrs: false
+})
 
 interface Props {
   id: string

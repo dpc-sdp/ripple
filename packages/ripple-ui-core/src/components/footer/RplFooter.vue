@@ -5,20 +5,12 @@ import { bpMin } from '../../lib/breakpoints'
 import RplAcknowledgement from '../acknowledgement/RplAcknowledgement.vue'
 import RplTextLink from '../text-link/RplTextLink.vue'
 import VicGovLogo from './../../assets/logos/logo-victoria-state-government.svg?component'
-import {
-  ICoreLink,
-  ILogoLink,
-  INavSectionItem,
-  RplFooterVariants,
-  vicGovHomeLabel,
-  vicGovHomeUrl
-} from './constants'
+import type { ICoreLink, ILogoLink, INavSectionItem, RplFooterVariants } from './constants'
+import { vicGovHomeLabel, vicGovHomeUrl } from './constants'
 import RplNavSection from './RplNavSection.vue'
 import RplImage from '../image/RplImage.vue'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 import type { IRplFeatureFlags } from './../../index'
 
 interface Props {

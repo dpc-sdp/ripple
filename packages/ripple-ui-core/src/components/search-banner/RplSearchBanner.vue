@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import RplSearchBar from '../search-bar/RplSearchBar.vue'
 import RplImage from '../image/RplImage.vue'
-import { IRplImageType } from '../image/constants'
+import type { IRplImageType } from '../image/constants'
 
 interface Props {
   title: string

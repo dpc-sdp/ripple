@@ -4,17 +4,15 @@ import 'swiper/css'
 import 'swiper/css/effect-fade'
 import RplImage from '../image/RplImage.vue'
 import { computed } from 'vue'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 
 interface Props {
   id: string
   title: string
   caption?: string
   image?: string
-  showFullScreen: boolean
+  showFullScreen?: boolean
 }
 
 const props = withDefaults(defineProps<Props>(), {

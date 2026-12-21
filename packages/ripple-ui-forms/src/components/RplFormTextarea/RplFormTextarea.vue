@@ -4,7 +4,7 @@ import { useRippleEvent } from '@dpc-sdp/ripple-ui-core'
 import type { rplEventPayload } from '@dpc-sdp/ripple-ui-core'
 import RplFormCounter from '../RplFormCounter/RplFormCounter.vue'
 import { sanitisePIIField } from '../../lib/sanitisePII'
-import { IRplFormProvidedState } from '../../types'
+import type { IRplFormProvidedState } from '../../types'
 
 interface Props {
   id: string

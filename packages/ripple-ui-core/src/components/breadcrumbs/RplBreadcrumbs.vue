@@ -1,10 +1,8 @@
 <script setup lang="ts">
 import { inject, ref } from 'vue'
 import RplTextLink from '../text-link/RplTextLink.vue'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 import type { IRplFeatureFlags } from './../../index'
 
 interface IRplBreadcrumbsItem {
@@ -13,7 +11,7 @@ interface IRplBreadcrumbsItem {
 }
 
 interface Props {
-  items: IRplBreadcrumbsItem[]
+  items?: IRplBreadcrumbsItem[]
   besideQuickExit?: boolean
   displayBeforeCollapse?: number
   collapse?: boolean

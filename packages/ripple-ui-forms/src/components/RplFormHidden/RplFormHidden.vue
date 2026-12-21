@@ -1,10 +1,8 @@
-<script lang="ts">
-export default {
-  inheritAttrs: false
-}
-</script>
-
 <script setup lang="ts">
+defineOptions({
+  inheritAttrs: false
+})
+
 interface Props {
   id: string
   name: string

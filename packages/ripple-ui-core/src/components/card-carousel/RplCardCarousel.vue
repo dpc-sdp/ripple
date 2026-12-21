@@ -3,13 +3,11 @@ import { computed, ref } from 'vue'
 import RplPromoCard from '../card/RplPromoCard.vue'
 import RplKeyDatesCard from '../card/RplKeyDatesCard.vue'
 import RplSlider from '../slider/RplSlider.vue'
-import { IRplCardCarouselItem } from './constants'
-import { RplSlidesPerView } from '../slider/constants'
+import type { IRplCardCarouselItem } from './constants'
+import type { RplSlidesPerView } from '../slider/constants'
 import { formatDate, formatDateRange } from '../../lib/helpers'
-import {
-  useRippleEvent,
-  rplEventPayload
-} from '../../composables/useRippleEvent'
+import type { rplEventPayload } from '../../composables/useRippleEvent'
+import { useRippleEvent } from '../../composables/useRippleEvent'
 import { useSlotChildren } from '../../composables/useSlotChildren'
 
 interface Props {
@@ -25,8 +23,7 @@ const props = withDefaults(defineProps<Props>(), {
 })
 
 const emit = defineEmits<{
-  (e: 'paginate', payload: rplEventPayload & { action: 'prev' | 'next' }): void
-  (e: 'swipe', payload: rplEventPayload & { action: 'prev' | 'next' }): void
+  (e: 'paginate' | 'swipe', payload: rplEventPayload & { action: 'prev' | 'next' }): void
 }>()
 
 const { emitRplEvent } = useRippleEvent('rpl-card-carousel', emit)

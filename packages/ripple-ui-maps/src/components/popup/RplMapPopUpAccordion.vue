@@ -13,7 +13,7 @@
 import RplMapPopUpAccordionItem from './RplMapPopUpAccordionItem.vue'
 
 interface Props {
-  features: any[]
+  features?: any[]
   getTitle: (feature: any) => string
 }
 

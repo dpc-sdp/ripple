@@ -2,7 +2,7 @@
 import { RplContent } from '@dpc-sdp/ripple-ui-core/vue'
 
 interface Props {
-  html: string
+  html?: string
 }
 
 const props = withDefaults(defineProps<Props>(), {

@@ -3,7 +3,7 @@ import { computed } from 'vue'
 
 interface Props {
   value?: string
-  type: string
+  type?: string
   invalid: boolean
   counterMin?: number
   counterMax?: number

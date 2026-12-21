@@ -1,4 +1,5 @@
-import { computed, ref, ComputedRef } from 'vue'
+import type { ComputedRef } from 'vue'
+import { computed, ref } from 'vue'
 
 interface RplStepNavigation {
   currentStep: number

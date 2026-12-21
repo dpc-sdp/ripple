@@ -11,8 +11,7 @@ const props = withDefaults(defineProps<Props>(), {
 })
 
 const emit = defineEmits<{
-  (e: 'opened'): void
-  (e: 'closed'): void
+  (e: 'opened' | 'closed'): void
 }>()
 
 const containerRef = ref(null)
@@ -25,7 +24,7 @@ function onBeforeEnter(el: any) {
 
 // called one frame after the element is inserted.
 // use this to start the entering animation.
-function onEnter(el: any, done: Function): void {
+function onEnter(el: HTMLElement, done: () => void): void {
   el.style.height = `${el.scrollHeight}px`
 
   // call the done callback to indicate transition end
@@ -46,7 +45,7 @@ function onBeforeLeave(el: any) {
 
 // called when the leave transition starts.
 // use this to start the leaving animation.
-function onLeave(el: any, done: Function) {
+function onLeave(el: HTMLElement, done: () => void) {
   el.style.height = '0px'
 
   // call the done callback to indicate transition end

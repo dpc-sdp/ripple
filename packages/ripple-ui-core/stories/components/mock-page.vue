@@ -1,6 +1,3 @@
-<script lang="ts">
-export default { name: 'MockPage' }
-</script>
 <template>
   <slot v-if="page" :name="`${componentName}Page`" v-bind="{ page, site }">
     <component :is="pageComponent" :page="page">

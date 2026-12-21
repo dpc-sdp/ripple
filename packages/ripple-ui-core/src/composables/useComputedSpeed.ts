@@ -1,4 +1,5 @@
-import { ref, onMounted, Ref } from 'vue'
+import type { Ref } from 'vue'
+import { ref, onMounted } from 'vue'
 
 // Takes a container ref and a CSS property and returns the computed speed value in ms
 export function useComputedSpeed(

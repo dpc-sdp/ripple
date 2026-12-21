@@ -21,7 +21,7 @@
   flex-grow: 1;
   overflow: hidden;
   text-align: center;
-  word-break: break-word;
+  overflow-wrap: break-word;
 
   /* Small screens always have two columns */
   /* stylelint-disable-next-line declaration-block-no-redundant-longhand-properties */

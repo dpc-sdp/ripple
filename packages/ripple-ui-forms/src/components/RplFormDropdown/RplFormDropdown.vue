@@ -1,9 +1,3 @@
-<script lang="ts">
-export default {
-  inheritAttrs: false
-}
-</script>
-
 <script setup lang="ts">
 import { computed, ref, watch, nextTick, inject } from 'vue'
 import { onClickOutside, useDebounceFn } from '@vueuse/core'
@@ -13,7 +7,11 @@ import MultiValueTagList from './MultiValueTagList.vue'
 import { useRippleEvent } from '@dpc-sdp/ripple-ui-core'
 import type { rplEventPayload } from '@dpc-sdp/ripple-ui-core'
 import { sanitisePIIField } from '../../lib/sanitisePII'
-import { IRplFormProvidedState } from '../../types'
+import type { IRplFormProvidedState } from '../../types'
+
+defineOptions({
+  inheritAttrs: false
+})
 
 export interface RplFormDropdownOption {
   id: string
@@ -33,7 +31,7 @@ export interface RplFormDropdownProps {
   required?: boolean
   invalid?: boolean
   onChange?: (value: string | string[]) => void
-  options: RplFormDropdownOption[]
+  options?: RplFormDropdownOption[]
   maxItemsDisplayed?: number
   pii?: boolean
   unselectedValue?: any
@@ -243,7 +241,7 @@ const handleSearchUpdate = (event: InputEvent) => {
   if (
     singleSearch.value &&
     props.value &&
-    (<HTMLInputElement>event.target)?.value === ''
+    (event.target as HTMLInputElement)?.value === ''
   ) {
     useFormkitFriendlyEventEmitter(props, emit, 'onChange', null)
   }

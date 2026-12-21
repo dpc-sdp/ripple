@@ -2,7 +2,7 @@ import StyleDictionary from 'style-dictionary'
 
 StyleDictionary.registerFormat({
   name: 'utilities/gridClasses',
-  formatter: function ({ dictionary }) {
+  format: function ({ dictionary }) {
     let output = `/**
  * Grid util
  *
@@ -10,7 +10,7 @@ StyleDictionary.registerFormat({
  */
 .rpl-grid {
   display: grid;
-  grid-template-columns: repeat(var(--local-grid-cols, ${dictionary.properties.steps.value}), minmax(0, 1fr));
+  grid-template-columns: repeat(var(--local-grid-cols, ${dictionary.tokens.steps.value}), minmax(0, 1fr));
   grid-template-rows: auto;
   gap: var(--rpl-sp-4);
   margin: 0;
@@ -38,7 +38,7 @@ StyleDictionary.registerFormat({
 /* Columns */
 
 `
-    for (let i = dictionary.properties.steps.value; i > 0; i--) {
+    for (let i = dictionary.tokens.steps.value; i > 0; i--) {
       output += `/* Mobile */
 .rpl-col-${i} {
   --local-grid-cols: ${i};
@@ -87,7 +87,7 @@ StyleDictionary.registerFormat({
     output += `/* Column start utility classes */
 
 `
-    for (let i = dictionary.properties.steps.value; i > 0; i--) {
+    for (let i = dictionary.tokens.steps.value; i > 0; i--) {
       output += `/* Mobile */
 .rpl-col-start-${i} {
   grid-column-start: ${i};
@@ -127,8 +127,8 @@ StyleDictionary.registerFormat({
   }
 })
 
-StyleDictionary.extend({
-  properties: {
+await new StyleDictionary({
+  tokens: {
     steps: {
       value: 12
     }

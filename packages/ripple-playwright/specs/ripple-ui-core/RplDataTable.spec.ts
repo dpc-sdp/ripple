@@ -1,12 +1,11 @@
-import { test, expect } from '@playwright/experimental-ct-vue'
-import RplDataTable from '../../../ripple-ui-core/src/components/data-table/RplDataTable.vue'
+import { test, expect } from '@playwright/test'
+import type { Default } from './RplDataTable.story'
 import {
   RplDataTableColumns,
   RplDataTableColumnsCustom,
   RplDataTableItems,
   RplDataTableItemsCustom,
   RplDataTableItemsSimple,
-  RplDataTableMixedColumns,
   RplDataTableMixedItems
 } from './fixtures/data-table'
 import { bpMin } from '@dpc-sdp/ripple-ui-core'
@@ -31,12 +30,18 @@ const values = [
 
 test.describe(() => {
   test('mounts', async ({ mount }) => {
-    const component = await mount(RplDataTable, { props })
-    await expect(component).toBeAttached()
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplDataTable/Default',
+      props
+    )
+    await expect(component.locator('.rpl-data-table')).toBeAttached()
   })
 
   test('toggles the display of more information', async ({ mount }) => {
-    const component = await mount(RplDataTable, { props })
+    const component = await mount<typeof Default>(
+      'ripple-ui-core/RplDataTable/Default',
+      props
+    )
 
     const row = component.locator('.rpl-data-table__row').first()
     const toggle = row.locator('.rpl-data-table-toggle')
@@ -57,9 +62,10 @@ test.describe(() => {
     test('sets the scope correctly for horizontal headings', async ({
       mount
     }) => {
-      const component = await mount(RplDataTable, {
-        props: { items: RplDataTableItemsSimple, columns: RplDataTableColumns }
-      })
+      const component = await mount<typeof Default>(
+        'ripple-ui-core/RplDataTable/Default',
+        { items: RplDataTableItemsSimple, columns: RplDataTableColumns }
+      )
 
       await expect(component.locator('thead th').first()).toHaveAttribute(
         'scope',
@@ -74,13 +80,14 @@ test.describe(() => {
     test('sets the scope correctly for vertical headings', async ({
       mount
     }) => {
-      const component = await mount(RplDataTable, {
-        props: {
+      const component = await mount<typeof Default>(
+        'ripple-ui-core/RplDataTable/Default',
+        {
           items: RplDataTableItemsSimple,
           columns: RplDataTableColumns,
           headingType: { vertical: true, horizontal: false }
         }
-      })
+      )
 
       await expect(component.locator('thead')).not.toBeAttached()
       await expect(component.locator('tbody th').first()).toHaveAttribute(
@@ -95,13 +102,14 @@ test.describe(() => {
     test('sets the scope correctly for vertical and horizontal headings', async ({
       mount
     }) => {
-      const component = await mount(RplDataTable, {
-        props: {
+      const component = await mount<typeof Default>(
+        'ripple-ui-core/RplDataTable/Default',
+        {
           items: RplDataTableItemsSimple,
           columns: RplDataTableColumns,
           headingType: { vertical: true, horizontal: true }
         }
-      })
+      )
 
       await expect(component.locator('thead th').first()).toHaveAttribute(
         'scope',
@@ -123,8 +131,9 @@ test.describe(() => {
     test('handles column orientation on mobile for horizontal headings', async ({
       mount
     }) => {
-      const component = await mount(RplDataTable as any, {
-        props: {
+      const component = await mount<typeof Default>(
+        'ripple-ui-core/RplDataTable/Default',
+        {
           columns: RplDataTableColumnsCustom,
           items: RplDataTableItemsCustom,
           headingType: {
@@ -133,7 +142,7 @@ test.describe(() => {
           },
           orientation: 'column'
         }
-      })
+      )
 
       const expected = [
         {
@@ -171,9 +180,10 @@ test.describe(() => {
     test('handles column orientation on mobile for vertical headings', async ({
       mount
     }) => {
-      const component = await mount(RplDataTable as any, {
-        props: {
-          columns: RplDataTableMixedColumns,
+      const component = await mount<typeof Default>(
+        'ripple-ui-core/RplDataTable/Default',
+        {
+          mixedColumns: true,
           items: RplDataTableMixedItems,
           headingType: {
             vertical: true,
@@ -181,7 +191,7 @@ test.describe(() => {
           },
           orientation: 'column'
         }
-      })
+      )
 
       for (const [index, item] of values.entries()) {
         const matched = component.locator(`tbody:nth-of-type(${index + 1})`)
@@ -201,9 +211,10 @@ test.describe(() => {
     test('handles column orientation on mobile for dual headings', async ({
       mount
     }) => {
-      const component = await mount(RplDataTable as any, {
-        props: {
-          columns: RplDataTableMixedColumns,
+      const component = await mount<typeof Default>(
+        'ripple-ui-core/RplDataTable/Default',
+        {
+          mixedColumns: true,
           items: RplDataTableMixedItems,
           headingType: {
             vertical: true,
@@ -211,7 +222,7 @@ test.describe(() => {
           },
           orientation: 'column'
         }
-      })
+      )
 
       for (const [index, item] of values.entries()) {
         const matched = component.locator(`tbody:nth-of-type(${index + 1})`)

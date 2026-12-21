@@ -7,7 +7,7 @@
     --local-table-cell-padding-inline: var(--rpl-sp-3);
 
     margin-top: 0;
-    word-break: break-word;
+    overflow-wrap: break-word;
   }
 
   tr,

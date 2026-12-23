@@ -1,4 +1,6 @@
 .rpl-slider__swiper {
+  padding: var(--rpl-sp-2) !important;
+  margin: calc(var(--rpl-sp-2) * -1);
   /* stylelint-disable selector-class-pattern */
   .swiper-wrapper {
     @media print {
@@ -11,7 +13,7 @@
 
 .rpl-slider__pagination + .rpl-slider__swiper,
 .rpl-slider__swiper + .rpl-slider__pagination {
-  margin-top: var(--rpl-sp-4);
+  margin-top: var(--rpl-sp-2);
 }
 
 .rpl-type-h2 + .rpl-card-carousel > .rpl-slider > :first-child:not(nav) {

@@ -44,7 +44,7 @@
     align-items: center;
     justify-content: flex-start;
     flex-wrap: wrap;
-    gap: var(--rpl-sp-2) var(--rpl-sp-3) ;
+    gap: var(--rpl-sp-2) var(--rpl-sp-3);
     margin-bottom: var(--rpl-sp-3);
 
     @media (--rpl-bp-l) {
@@ -225,6 +225,10 @@
     }
   }
 
+  &:active {
+    box-shadow: none;
+  }
+
   &:active .rpl-card__lower .rpl-card__cta,
   &:active .rpl-card__cta .rpl-text-link,
   &:hover .rpl-card__cta .rpl-text-link {
@@ -255,6 +259,10 @@
       text-decoration: none;
     }
 
+    &:focus .rpl-card__cta .rpl-text-link {
+      text-decoration: underline;
+    }
+
     &:active .rpl-button.rpl-button--filled.rpl-button--default,
     &:hover .rpl-button.rpl-button--filled.rpl-button--default {
       background-color: var(--rpl-clr-primary-alt);
@@ -262,6 +270,10 @@
     }
 
     &:hover .rpl-button {
+      text-decoration: underline;
+    }
+
+    &:focus .rpl-button {
       text-decoration: underline;
     }
   }

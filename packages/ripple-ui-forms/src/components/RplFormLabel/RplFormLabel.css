@@ -13,3 +13,7 @@
   font-weight: var(--rpl-type-weight-regular);
   line-height: inherit;
 }
+
+.rpl-form-label + .rpl-form-help {
+  margin-top: calc(var(--rpl-sp-3) * -1);
+}

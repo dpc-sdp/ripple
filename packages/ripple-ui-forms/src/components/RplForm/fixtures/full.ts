@@ -25,7 +25,7 @@ export const schema = [
     name: 'Text',
     label: 'Email',
     id: 'email',
-    help: '<p>Add your work email</p>',
+    //help: '<p>Add your work email</p>',
     validation: 'required'
   },
   {

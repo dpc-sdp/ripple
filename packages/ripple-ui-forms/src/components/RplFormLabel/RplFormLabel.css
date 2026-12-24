@@ -1,6 +1,6 @@
 .rpl-form-label {
   display: inline-block;
-  margin-bottom: var(--rpl-sp-3);
+  margin-bottom: var(--rpl-sp-4);
   vertical-align: middle;
 }
 
@@ -12,4 +12,8 @@
   color: var(--rpl-clr-error);
   font-weight: var(--rpl-type-weight-regular);
   line-height: inherit;
+}
+
+.rpl-form-label + .rpl-form-help {
+  margin-top: calc(var(--rpl-sp-3) * -1);
 }

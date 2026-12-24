@@ -21,6 +21,7 @@
 
 .rpl-form__outer {
   margin-bottom: var(--rpl-sp-7);
+  padding-bottom: var(--rpl-sp-2);
 
   @media (--rpl-bp-l) {
     margin-bottom: var(--rpl-sp-8);
